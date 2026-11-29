@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-11-29T10:45:30.309Z",
+  "updatedAt": "2026-11-29T18:54:11.962Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"2749d26feeab92d0175466c8365f24c9efe74a33b6d63d9853fbb3bfdf8aeb09\"",
-      "lastCheckedAt": "2026-11-29T10:45:25.357Z",
-      "lastCheckOkAt": "2026-11-29T10:45:25.357Z",
+      "etag": "W/\"248e7e37de5a5fcd9ca29810f8465583fb1e27969514bc9233611de54882a32f\"",
+      "lastCheckedAt": "2026-11-29T18:54:05.510Z",
+      "lastCheckOkAt": "2026-11-29T18:54:05.510Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -398,9 +398,9 @@
       "lastChangeAt": "2026-11-07T15:05:47.007Z"
     },
     "clash-party": {
-      "etag": "W/\"04c71244939fb0ec51263a45b3b05add2669577436f2a5447bbacf56e1f1b429\"",
-      "lastCheckedAt": "2026-11-29T10:45:26.039Z",
-      "lastCheckOkAt": "2026-11-29T10:45:26.039Z",
+      "etag": "W/\"ef0a00ca0088e6ece2fb138022acc81aefa214df21536a8d5ec30d7f4251b95d\"",
+      "lastCheckedAt": "2026-11-29T18:54:06.241Z",
+      "lastCheckOkAt": "2026-11-29T18:54:06.241Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1437,9 +1437,9 @@
       "lastChangeAt": "2026-11-20T08:25:10.779Z"
     },
     "flclash": {
-      "etag": "W/\"cceadfe4144c4755370a481c80e697f16a1e5f9cba7826591f4011b127ecf191\"",
-      "lastCheckedAt": "2026-11-29T10:45:26.588Z",
-      "lastCheckOkAt": "2026-11-29T10:45:26.588Z",
+      "etag": "W/\"feae8cb5b4a95cc0fc1904987361df5e84f773cfadc0ca21b37a7c16557f5557\"",
+      "lastCheckedAt": "2026-11-29T18:54:07.119Z",
+      "lastCheckOkAt": "2026-11-29T18:54:07.119Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1448,7 +1448,7 @@
         "tag": "v0.9.5",
         "name": "v0.9.5",
         "publishedAt": "2026-11-26T08:31:49Z",
-        "htmlUrl": "https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5",
+        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
         "assets": [
           {
             "id": 794960604,
@@ -1458,7 +1458,7 @@
             "digest": "fae678434875ef83d93ca4fd73b7ed165933f627ee36f498fb122c5baa9e2a3d",
             "updatedAt": "2026-11-26T08:31:49Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-amd64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-amd64.apk"
           },
           {
             "id": 794960607,
@@ -1468,7 +1468,7 @@
             "digest": "a5b6d3a59f307c1689b96b757086c59ecd8f3addd99cbc707999db7fba08bd06",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk"
           },
           {
             "id": 794960613,
@@ -1478,7 +1478,7 @@
             "digest": "005bdce0e528624b6e08c4d0cde77ec3036f6e91627eb26a4266117adb84a1ff",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-armv7.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-armv7.apk"
           },
           {
             "id": 794960603,
@@ -1488,7 +1488,7 @@
             "digest": "aea1c4b7646b3149512369347e80abd1a7f05e1a7340d13750a4984125a789ef",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.AppImage"
           },
           {
             "id": 794960612,
@@ -1498,7 +1498,7 @@
             "digest": "360fee8e12d3434d199e773fa3494d064695bbb6b66f3d10bec503017323ffd8",
             "updatedAt": "2026-11-26T08:31:47Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
           },
           {
             "id": 794960622,
@@ -1508,7 +1508,7 @@
             "digest": "3836c81bcd58ebb3cf555fd4b39262d013d6354a1562b8554ec33ac01a92cee2",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm"
           },
           {
             "id": 794960608,
@@ -1518,7 +1518,7 @@
             "digest": "31758bc37bbd4d86b59d7ce7a52b3bf4678a397d77649d25d4ac819f65b6e0be",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.AppImage"
           },
           {
             "id": 794960606,
@@ -1528,7 +1528,7 @@
             "digest": "dbdd83d85d150d44fbed8ce1eb946e9974dcb5d0b84ead3ad4fe61646dc3b30f",
             "updatedAt": "2026-11-26T08:31:47Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
           },
           {
             "id": 794960616,
@@ -1538,7 +1538,7 @@
             "digest": "cf4a85b63dae6d83234a67b7408d454b89cfce9bcb073702fa3de7ce9e22c13b",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.rpm"
           },
           {
             "id": 794960618,
@@ -1548,7 +1548,7 @@
             "digest": "69d68de2c4da721e554d03f9529521afb4b75334d87306be8906416e6af6fab8",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg"
           },
           {
             "id": 794960600,
@@ -1558,7 +1558,7 @@
             "digest": "0a350209c2a1ef8d181a3d0dd563ae8f86aece161f5a4e8554683caf5020bd82",
             "updatedAt": "2026-11-26T08:31:47Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg"
           },
           {
             "id": 794960599,
@@ -1568,7 +1568,7 @@
             "digest": "027ac108f6b727c7702a2bb6f193eec4675563841c4b5b38ba2fca370ab49683",
             "updatedAt": "2026-11-26T08:31:44Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-SHA256SUMS"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-SHA256SUMS"
           },
           {
             "id": 794960605,
@@ -1578,7 +1578,7 @@
             "digest": "22a8ea30a54240dd16722f2e3b02015e5758a0c5e200eb53632c468db88ab93c",
             "updatedAt": "2026-11-26T08:31:49Z",
             "contentType": "application/zip",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip"
           },
           {
             "id": 794960602,
@@ -1588,7 +1588,7 @@
             "digest": "ca4b2f19edba609bf961d01db17661eae710ff5ffec4beaa8dc5e685a9622a63",
             "updatedAt": "2026-11-26T08:31:47Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe"
           },
           {
             "id": 794960610,
@@ -1598,7 +1598,7 @@
             "digest": "f53106d5c11578bcff163dd31dc80cc35444fe4d3d3cfe0b930436240e63ea5a",
             "updatedAt": "2026-11-26T08:31:48Z",
             "contentType": "application/zip",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-portable.zip"
           },
           {
             "id": 794960601,
@@ -1608,7 +1608,7 @@
             "digest": "2c8bea498836fad4f5ad5472771bacac994f8065ddc901ee716c328bab5b6be9",
             "updatedAt": "2026-11-26T08:31:47Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-setup.exe"
           },
           {
             "id": 795495613,
@@ -1618,7 +1618,7 @@
             "digest": "fae678434875ef83d93ca4fd73b7ed165933f627ee36f498fb122c5baa9e2a3d",
             "updatedAt": "2026-11-26T11:04:52Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-amd64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-amd64.apk"
           },
           {
             "id": 795495620,
@@ -1628,7 +1628,7 @@
             "digest": "a5b6d3a59f307c1689b96b757086c59ecd8f3addd99cbc707999db7fba08bd06",
             "updatedAt": "2026-11-26T11:04:51Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-arm64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-arm64.apk"
           },
           {
             "id": 795495594,
@@ -1638,7 +1638,7 @@
             "digest": "005bdce0e528624b6e08c4d0cde77ec3036f6e91627eb26a4266117adb84a1ff",
             "updatedAt": "2026-11-26T11:04:52Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-armv7.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-armv7.apk"
           },
           {
             "id": 795495617,
@@ -1648,7 +1648,7 @@
             "digest": "6682341ea264a048bd1a22355d1a30ef80732c8e8ee9f21b6d0d23745357fb39",
             "updatedAt": "2026-11-26T11:03:56Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-SHA256SUMS"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-SHA256SUMS"
           },
           {
             "id": 795495625,
@@ -1658,7 +1658,7 @@
             "digest": "ca4b2f19edba609bf961d01db17661eae710ff5ffec4beaa8dc5e685a9622a63",
             "updatedAt": "2026-11-26T11:04:42Z",
             "contentType": "application/x-msdownload",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-amd64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-amd64-setup.exe"
           },
           {
             "id": 795495729,
@@ -1668,7 +1668,7 @@
             "digest": "2c8bea498836fad4f5ad5472771bacac994f8065ddc901ee716c328bab5b6be9",
             "updatedAt": "2026-11-26T11:04:17Z",
             "contentType": "application/x-msdownload",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-arm64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-arm64-setup.exe"
           },
           {
             "id": 794960621,
@@ -1678,7 +1678,7 @@
             "digest": "e78f71d4efdcb6f7a6a46f37cf1bbde6653d6585ea68b9a6c04301e5159b950c",
             "updatedAt": "2026-11-26T08:31:44Z",
             "contentType": "application/json",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/manifest.json"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/manifest.json"
           }
         ]
       },
@@ -1687,14 +1687,14 @@
           "tag": "v0.9.5-rs.2+1",
           "name": "v0.9.5-rs.2+1",
           "publishedAt": "2026-11-25T12:24:03Z",
-          "htmlUrl": "https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.2%2B1",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.2%2B1",
           "heuristic": false
         },
         {
           "tag": "v0.9.5-rs.1",
           "name": "v0.9.5-rs.1",
           "publishedAt": "2026-11-23T10:07:36Z",
-          "htmlUrl": "https://github.com/Vialibrex/FlClash/releases/tag/v0.9.5-rs.1",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.1",
           "heuristic": false
         }
       ],
@@ -1891,9 +1891,9 @@
       "lastChangeAt": "2026-11-26T15:20:09.662Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"37892d403b1f2c18173c536f3a5894660260be98e8cd5b46dc1a6b6af6fac246\"",
-      "lastCheckedAt": "2026-11-29T10:45:27.112Z",
-      "lastCheckOkAt": "2026-11-29T10:45:27.112Z",
+      "etag": "W/\"074ca2d5638b9834465342773466ef42d85feb536b32637c8800daa0dd09a3f3\"",
+      "lastCheckedAt": "2026-11-29T18:54:07.694Z",
+      "lastCheckOkAt": "2026-11-29T18:54:07.694Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2468,9 +2468,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"e5231421b50aef87660107ea5d26e69999e7a92f62c2d48f24f7119bd77a909c\"",
-      "lastCheckedAt": "2026-11-29T10:45:27.671Z",
-      "lastCheckOkAt": "2026-11-29T10:45:27.671Z",
+      "etag": "W/\"0b320aa6b0281c513d487848c950349ca36f066b43507bb33d1c8441d3aa0445\"",
+      "lastCheckedAt": "2026-11-29T18:54:08.340Z",
+      "lastCheckOkAt": "2026-11-29T18:54:08.340Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3049,9 +3049,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"e14ca3ee87a4216d4764ebeae10f846353089b9efb50bc46888a83dae64f0aba\"",
-      "lastCheckedAt": "2026-11-29T10:45:28.039Z",
-      "lastCheckOkAt": "2026-11-29T10:45:28.039Z",
+      "etag": "W/\"a1c1df950f1ddfd55ef2c49c9887ff2e04b667ad9918d9647970d16cd543f3b3\"",
+      "lastCheckedAt": "2026-11-29T18:54:08.822Z",
+      "lastCheckOkAt": "2026-11-29T18:54:08.822Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3390,9 +3390,9 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"8958e54a6c820fcc58bb9bcf203d791929622d4e110f48ce86c12e1715676ed3\"",
-      "lastCheckedAt": "2026-11-29T10:45:28.308Z",
-      "lastCheckOkAt": "2026-11-29T10:45:28.308Z",
+      "etag": "W/\"8550f72eca163854e0dba352c470e2cc8321b39ecfd7d2fe7ec60ff5b8d905a0\"",
+      "lastCheckedAt": "2026-11-29T18:54:09.401Z",
+      "lastCheckOkAt": "2026-11-29T18:54:09.401Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3587,9 +3587,9 @@
       "lastChangeAt": "2026-11-11T07:01:53.786Z"
     },
     "nekobox": {
-      "etag": "W/\"c5140ec963382e78f0288020fb6d33c6fbda4e5b8bda54789c11e641e725d8f8\"",
-      "lastCheckedAt": "2026-11-29T10:45:28.605Z",
-      "lastCheckOkAt": "2026-11-29T10:45:28.605Z",
+      "etag": "W/\"ce71b46787c4aa9e02d37d6c8dc7339a6bf9826aafc25d8277c3c033c0871c96\"",
+      "lastCheckedAt": "2026-11-29T18:54:09.688Z",
+      "lastCheckOkAt": "2026-11-29T18:54:09.688Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3751,9 +3751,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"bcb391309192f99b1ec6306bea7060747886281e078fbfd33727cdeeaf9c1867\"",
-      "lastCheckedAt": "2026-11-29T10:45:29.617Z",
-      "lastCheckOkAt": "2026-11-29T10:45:29.617Z",
+      "etag": "W/\"0725fa9dee96dba227eb2a0951d53f597cc20c5b70cd2dcfbeab26d19e4346d4\"",
+      "lastCheckedAt": "2026-11-29T18:54:10.778Z",
+      "lastCheckOkAt": "2026-11-29T18:54:10.778Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5662,9 +5662,9 @@
       "lastChangeAt": "2026-11-28T04:59:00.095Z"
     },
     "hiddify": {
-      "etag": "W/\"7ee515a326020f5f78971ab5486a0bd9c62a505614dd2b7284ee4bb87104bfdc\"",
-      "lastCheckedAt": "2026-11-29T10:45:29.961Z",
-      "lastCheckOkAt": "2026-11-29T10:45:29.961Z",
+      "etag": "W/\"b6673fbee1e1c35fd4176c7adf4f50309d7a95087cbd8a6d3e06aac4b123ce30\"",
+      "lastCheckedAt": "2026-11-29T18:54:11.211Z",
+      "lastCheckOkAt": "2026-11-29T18:54:11.211Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5897,9 +5897,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"1dcfb03bc21a360c206270eab38fcd62827f9e6371a70df9117e779c713b5d0b\"",
-      "lastCheckedAt": "2026-11-29T10:45:30.293Z",
-      "lastCheckOkAt": "2026-11-29T10:45:30.293Z",
+      "etag": "W/\"c9ff773e341f0d960116c589662afcf56394e05ad41564898c3e7ffb34066438\"",
+      "lastCheckedAt": "2026-11-29T18:54:11.954Z",
+      "lastCheckOkAt": "2026-11-29T18:54:11.954Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6229,29 +6229,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-11-20T08:25:09.216Z",
-      "finishedAt": "2026-11-20T08:25:15.486Z",
-      "durationMs": 6270,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-11-20T17:04:07.113Z",
@@ -6901,6 +6878,29 @@
       "startedAt": "2026-11-29T10:45:24.834Z",
       "finishedAt": "2026-11-29T10:45:30.308Z",
       "durationMs": 5474,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-11-29T18:54:04.789Z",
+      "finishedAt": "2026-11-29T18:54:11.961Z",
+      "durationMs": 7172,
       "projects": 11,
       "collect": {
         "ok": 11,
