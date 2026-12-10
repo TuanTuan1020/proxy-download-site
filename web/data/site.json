@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:11:34.305Z",
+  "generatedAt": "2026-12-10T07:39:09.230Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -101,8 +101,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:26.752Z",
-      "checkOkAt": "2026-12-09T18:11:26.752Z",
+      "checkedAt": "2026-12-10T07:39:02.882Z",
+      "checkOkAt": "2026-12-10T07:39:02.882Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -301,8 +301,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2026-12-09T18:11:27.694Z",
-      "checkOkAt": "2026-12-09T18:11:27.694Z",
+      "checkedAt": "2026-12-10T07:39:03.681Z",
+      "checkOkAt": "2026-12-10T07:39:03.681Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -502,6 +502,13 @@
       },
       "prereleases": [
         {
+          "tag": "v0.9.6-pre.2",
+          "name": "v0.9.6-pre.2",
+          "publishedAt": "2026-12-10T03:26:48Z",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6-pre.2",
+          "heuristic": false
+        },
+        {
           "tag": "v0.9.6-pre.1+2",
           "name": "v0.9.6-pre.1+2",
           "publishedAt": "2026-12-09T13:18:08Z",
@@ -514,17 +521,10 @@
           "publishedAt": "2026-11-25T12:24:03Z",
           "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.2%2B1",
           "heuristic": false
-        },
-        {
-          "tag": "v0.9.5-rs.1",
-          "name": "v0.9.5-rs.1",
-          "publishedAt": "2026-11-23T10:07:36Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.1",
-          "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:28.528Z",
-      "checkOkAt": "2026-12-09T18:11:28.528Z",
+      "checkedAt": "2026-12-10T07:39:04.327Z",
+      "checkOkAt": "2026-12-10T07:39:04.327Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -687,8 +687,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:29.451Z",
-      "checkOkAt": "2026-12-09T18:11:29.451Z",
+      "checkedAt": "2026-12-10T07:39:04.984Z",
+      "checkOkAt": "2026-12-10T07:39:04.984Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -955,8 +955,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:30.421Z",
-      "checkOkAt": "2026-12-09T18:11:30.421Z",
+      "checkedAt": "2026-12-10T07:39:05.904Z",
+      "checkOkAt": "2026-12-10T07:39:05.904Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1175,8 +1175,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:30.891Z",
-      "checkOkAt": "2026-12-09T18:11:30.891Z",
+      "checkedAt": "2026-12-10T07:39:06.391Z",
+      "checkOkAt": "2026-12-10T07:39:06.391Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": null,
       "syncError": null,
@@ -1331,8 +1331,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:31.422Z",
-      "checkOkAt": "2026-12-09T18:11:31.422Z",
+      "checkedAt": "2026-12-10T07:39:06.773Z",
+      "checkOkAt": "2026-12-10T07:39:06.773Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1517,8 +1517,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:31.850Z",
-      "checkOkAt": "2026-12-09T18:11:31.850Z",
+      "checkedAt": "2026-12-10T07:39:07.094Z",
+      "checkOkAt": "2026-12-10T07:39:07.094Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1690,8 +1690,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:33.106Z",
-      "checkOkAt": "2026-12-09T18:11:33.106Z",
+      "checkedAt": "2026-12-10T07:39:08.450Z",
+      "checkOkAt": "2026-12-10T07:39:08.450Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1986,8 +1986,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:33.697Z",
-      "checkOkAt": "2026-12-09T18:11:33.697Z",
+      "checkedAt": "2026-12-10T07:39:08.892Z",
+      "checkOkAt": "2026-12-10T07:39:08.892Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2258,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-09T18:11:34.299Z",
-      "checkOkAt": "2026-12-09T18:11:34.299Z",
+      "checkedAt": "2026-12-10T07:39:09.225Z",
+      "checkOkAt": "2026-12-10T07:39:09.225Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,
