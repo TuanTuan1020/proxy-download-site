@@ -1,251 +1,251 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-14T16:41:46.424Z",
+  "updatedAt": "2026-12-15T13:02:19.753Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"0ed39ad5a31536089f4fc7a72a8ace4c2528e49aa13c6f4169692c35cc6bbd1b\"",
-      "lastCheckedAt": "2026-12-14T16:41:40.779Z",
-      "lastCheckOkAt": "2026-12-14T16:41:40.779Z",
+      "etag": "W/\"1bf89082ea489bca449debafd29d67f690460cb76638d29e5c443dd12e790d36\"",
+      "lastCheckedAt": "2026-12-15T13:02:13.967Z",
+      "lastCheckOkAt": "2026-12-15T13:02:13.967Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 432493733,
-        "tag": "v2.5.10",
-        "name": "Clash Verge Rev v2.5.10",
-        "publishedAt": "2026-11-03T10:04:21Z",
-        "htmlUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10",
+        "id": 482960186,
+        "tag": "v2.6.0",
+        "name": "Clash Verge Rev v2.6.0",
+        "publishedAt": "2026-12-15T10:03:04Z",
+        "htmlUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0",
         "assets": [
           {
-            "id": 705089312,
-            "name": "Clash.Verge-2.5.10-1.aarch64.rpm",
-            "size": 99578034,
+            "id": 884392470,
+            "name": "Clash.Verge-2.6.0-1.aarch64.rpm",
+            "size": 101896044,
             "sizeExact": true,
-            "digest": "d5e430094ceef8d2bad065f761e5fb3b8f19d34e3d09cb62a8ffe0933191ecb9",
-            "updatedAt": "2026-11-03T09:49:01Z",
+            "digest": "8e04ed23ec0e6dd1b9abbca2d911f111eb0991781a388b9e008f2c0cc64080d8",
+            "updatedAt": "2026-12-15T09:43:47Z",
             "contentType": "application/x-rpm",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.aarch64.rpm"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge-2.6.0-1.aarch64.rpm"
           },
           {
-            "id": 705086604,
-            "name": "Clash.Verge-2.5.10-1.armhfp.rpm",
-            "size": 103733756,
+            "id": 884398427,
+            "name": "Clash.Verge-2.6.0-1.armhfp.rpm",
+            "size": 106135643,
             "sizeExact": true,
-            "digest": "a0b6fc60ae459af63293d17254e7ec1db875199e8b1b74c86644bfe3feaf22c8",
-            "updatedAt": "2026-11-03T09:47:50Z",
+            "digest": "a679697ecce8f771b135172a8ddcbaac71b8945a0a27f4bcb999bd8fd2d4c39c",
+            "updatedAt": "2026-12-15T09:45:17Z",
             "contentType": "application/x-rpm",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.armhfp.rpm"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge-2.6.0-1.armhfp.rpm"
           },
           {
-            "id": 705083100,
-            "name": "Clash.Verge-2.5.10-1.x86_64.rpm",
-            "size": 103401106,
+            "id": 884411042,
+            "name": "Clash.Verge-2.6.0-1.x86_64.rpm",
+            "size": 105629955,
             "sizeExact": true,
-            "digest": "8ae1e802da51fd56e3dcaec694fa17bc6d2c5aeaf13521f4492c0ec5a1d109aa",
-            "updatedAt": "2026-11-03T09:46:22Z",
+            "digest": "b288a51174198785c8b97f5589094a3a9dd53a75a473f56a4209c0954f856c0a",
+            "updatedAt": "2026-12-15T09:48:12Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.x86_64.rpm"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge-2.6.0-1.x86_64.rpm"
           },
           {
-            "id": 705083241,
-            "name": "Clash.Verge-2.5.10-1.x86_64.rpm.sig",
-            "size": 444,
-            "sizeExact": true,
-            "digest": "6699bf873138f78d1e2029f297e47010fc4e6647262a9572cd9b5fe20557174f",
-            "updatedAt": "2026-11-03T09:46:23Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.x86_64.rpm.sig"
-          },
-          {
-            "id": 705104659,
-            "name": "Clash.Verge_2.5.10_aarch64.app.tar.gz",
-            "size": 82623790,
-            "sizeExact": true,
-            "digest": "1c7583766decb0cf9a77033676f155630cdb37e1b66324f824c3a68ebb7f97a1",
-            "updatedAt": "2026-11-03T09:54:47Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.app.tar.gz"
-          },
-          {
-            "id": 705104795,
-            "name": "Clash.Verge_2.5.10_aarch64.app.tar.gz.sig",
-            "size": 432,
-            "sizeExact": true,
-            "digest": "ad6637d9cbe8157f99e9aaf0685641df789b329d8f88b3cb2f8c682d6d30495d",
-            "updatedAt": "2026-11-03T09:54:47Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.app.tar.gz.sig"
-          },
-          {
-            "id": 705104347,
-            "name": "Clash.Verge_2.5.10_aarch64.dmg",
-            "size": 80769307,
-            "sizeExact": true,
-            "digest": "40d4a7da4543d75f573a5cfcc31543b0b4bf7e02caa122a9ca50654859585839",
-            "updatedAt": "2026-11-03T09:54:43Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.dmg"
-          },
-          {
-            "id": 705082914,
-            "name": "Clash.Verge_2.5.10_amd64.deb",
-            "size": 103408266,
-            "sizeExact": true,
-            "digest": "add8564811ba4d2305da443288d23a26c5ed19674b676a0bb58b99ec4f7d13cf",
-            "updatedAt": "2026-11-03T09:46:19Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb"
-          },
-          {
-            "id": 705083080,
-            "name": "Clash.Verge_2.5.10_amd64.deb.sig",
+            "id": 884411363,
+            "name": "Clash.Verge-2.6.0-1.x86_64.rpm.sig",
             "size": 440,
             "sizeExact": true,
-            "digest": "9463677380415e89ebbeb2227dba49b22bf0306a188b32080d7f7a61ca3e2474",
-            "updatedAt": "2026-11-03T09:46:19Z",
+            "digest": "e1f6b3a8bb78a20f0eb128edab9a338098954d2e5377bfe53e7cd92cd796cbbb",
+            "updatedAt": "2026-12-15T09:48:13Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb.sig"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge-2.6.0-1.x86_64.rpm.sig"
           },
           {
-            "id": 705104731,
-            "name": "Clash.Verge_2.5.10_arm64-setup.exe",
-            "size": 53759493,
+            "id": 884461804,
+            "name": "Clash.Verge_2.6.0_aarch64.app.tar.gz",
+            "size": 83165792,
             "sizeExact": true,
-            "digest": "800a2f49103c1aa2695db5a8e90644f96053db9ad2cc618e0bbc4d76c3cc7333",
-            "updatedAt": "2026-11-03T09:54:49Z",
+            "digest": "1fff1a82af79237d9f93e424660a59cf032c067e53f711fada74717757e8eb7b",
+            "updatedAt": "2026-12-15T10:01:53Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64-setup.exe"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_aarch64.app.tar.gz"
           },
           {
-            "id": 705104883,
-            "name": "Clash.Verge_2.5.10_arm64-setup.exe.sig",
-            "size": 448,
+            "id": 884462034,
+            "name": "Clash.Verge_2.6.0_aarch64.app.tar.gz.sig",
+            "size": 428,
             "sizeExact": true,
-            "digest": "2834419c362aacb330c03e1c9516bbdd3de244ed15c1c46a871fcb3a4519324b",
-            "updatedAt": "2026-11-03T09:54:49Z",
+            "digest": "4e82f7e68466abc666f0fcfb2c51fdd1036771eba37f94814b6ff5cb41722b59",
+            "updatedAt": "2026-12-15T10:01:54Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64-setup.exe.sig"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_aarch64.app.tar.gz.sig"
           },
           {
-            "id": 705089314,
-            "name": "Clash.Verge_2.5.10_arm64.deb",
-            "size": 99580912,
+            "id": 884461526,
+            "name": "Clash.Verge_2.6.0_aarch64.dmg",
+            "size": 81234346,
             "sizeExact": true,
-            "digest": "729c3bdc84207984fd894cc0ff14e6451fc9335060b5c7efbe378a9f4dbdf8fd",
-            "updatedAt": "2026-11-03T09:49:01Z",
-            "contentType": "application/x-debian-package",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64.deb"
-          },
-          {
-            "id": 705128909,
-            "name": "Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe",
-            "size": 232404200,
-            "sizeExact": true,
-            "digest": "00a8267b886b183a4ee51b397da03dfddfd52824ac41ec5cdf2a1e9416862e22",
-            "updatedAt": "2026-11-03T10:03:59Z",
-            "contentType": "application/x-msdownload",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe"
-          },
-          {
-            "id": 705128910,
-            "name": "Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe.sig",
-            "size": 448,
-            "sizeExact": true,
-            "digest": "1918b6fd6f7fddd6436f04547c7eb9a4c827cb3789cf02b4f6be8d78c4d33900",
-            "updatedAt": "2026-11-03T10:03:50Z",
-            "contentType": "application/octet-stream",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe.sig"
-          },
-          {
-            "id": 705086605,
-            "name": "Clash.Verge_2.5.10_armhf.deb",
-            "size": 103730238,
-            "sizeExact": true,
-            "digest": "346d9f2c621e093c0c63dc25234e88916923e7680ccaae887ce8b4acf73e5569",
-            "updatedAt": "2026-11-03T09:47:51Z",
-            "contentType": "application/x-debian-package",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_armhf.deb"
-          },
-          {
-            "id": 705116233,
-            "name": "Clash.Verge_2.5.10_x64-setup.exe",
-            "size": 60045702,
-            "sizeExact": true,
-            "digest": "929da9303b643b80ce309ab29f618e37a5562f515d1fa55ebf5b86c822504450",
-            "updatedAt": "2026-11-03T09:59:04Z",
+            "digest": "e0360833025103b036bd9b2f3480290f977046139e97f82926602da943c13bd4",
+            "updatedAt": "2026-12-15T10:01:49Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_aarch64.dmg"
           },
           {
-            "id": 705116334,
-            "name": "Clash.Verge_2.5.10_x64-setup.exe.sig",
+            "id": 884410578,
+            "name": "Clash.Verge_2.6.0_amd64.deb",
+            "size": 105622680,
+            "sizeExact": true,
+            "digest": "0b2f77abbb1fd0c4bbf9069b5caa537e43fc78511175da7fbfc6de6de3d46e6d",
+            "updatedAt": "2026-12-15T09:48:07Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_amd64.deb"
+          },
+          {
+            "id": 884410979,
+            "name": "Clash.Verge_2.6.0_amd64.deb.sig",
+            "size": 436,
+            "sizeExact": true,
+            "digest": "9ea43fd4c11670cf99c956eebebb7c97ee9d17ac14068a9d9ac428b1c28f81b7",
+            "updatedAt": "2026-12-15T09:48:08Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_amd64.deb.sig"
+          },
+          {
+            "id": 884461826,
+            "name": "Clash.Verge_2.6.0_arm64-setup.exe",
+            "size": 54212268,
+            "sizeExact": true,
+            "digest": "301fee370702ac003f002c19caa70737e8708adc99886353adbd10fbaf35dce3",
+            "updatedAt": "2026-12-15T10:01:52Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_arm64-setup.exe"
+          },
+          {
+            "id": 884461989,
+            "name": "Clash.Verge_2.6.0_arm64-setup.exe.sig",
             "size": 444,
             "sizeExact": true,
-            "digest": "1efe0e5e147f32758020f4ae4390834c80510b2215c43b3c4cf5c6d564232ce8",
-            "updatedAt": "2026-11-03T09:59:05Z",
+            "digest": "d4dc7cd02f7feae1a8de8aeb99e0008e7fbb9107020bdd037c38dd1783ddf9e1",
+            "updatedAt": "2026-12-15T10:01:53Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe.sig"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_arm64-setup.exe.sig"
           },
           {
-            "id": 705117518,
-            "name": "Clash.Verge_2.5.10_x64.app.tar.gz",
-            "size": 88095155,
+            "id": 884392473,
+            "name": "Clash.Verge_2.6.0_arm64.deb",
+            "size": 101884244,
             "sizeExact": true,
-            "digest": "5d72465f401e78e9b6238cf9ce8a32dfdd16d7d7c3389d1584085a4d2835e59e",
-            "updatedAt": "2026-11-03T09:59:34Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.app.tar.gz"
+            "digest": "10036704c2c4d2c59534098648757abda34abd10d1f59a9f710371f23e874262",
+            "updatedAt": "2026-12-15T09:43:48Z",
+            "contentType": "application/x-debian-package",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_arm64.deb"
           },
           {
-            "id": 705117720,
-            "name": "Clash.Verge_2.5.10_x64.app.tar.gz.sig",
-            "size": 432,
+            "id": 884435472,
+            "name": "Clash.Verge_2.6.0_arm64_fixed_webview2-setup.exe",
+            "size": 232735894,
             "sizeExact": true,
-            "digest": "50f65323a73a7098c50d6a3fc76102cd0f6cb4b6679f5c06dbd9a80fa63eaf42",
-            "updatedAt": "2026-11-03T09:59:35Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.app.tar.gz.sig"
-          },
-          {
-            "id": 705117246,
-            "name": "Clash.Verge_2.5.10_x64.dmg",
-            "size": 86532364,
-            "sizeExact": true,
-            "digest": "b1d6938680f3e411b5961e56591faaa92c95e9676f54ebfdfa98b7eab374023e",
-            "updatedAt": "2026-11-03T09:59:30Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg"
-          },
-          {
-            "id": 705127874,
-            "name": "Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe",
-            "size": 250213903,
-            "sizeExact": true,
-            "digest": "63332fbcba7d29bd5c4cb70e944e60a8053979581db7d95911982a9c28db9fa4",
-            "updatedAt": "2026-11-03T10:03:32Z",
+            "digest": "73ca0b69b7d5be4408dda04af1d39efc4cb8ade554630d9bcc6e09baeeb3fe83",
+            "updatedAt": "2026-12-15T09:54:46Z",
             "contentType": "application/x-msdownload",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_arm64_fixed_webview2-setup.exe"
           },
           {
-            "id": 705127872,
-            "name": "Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe.sig",
+            "id": 884435470,
+            "name": "Clash.Verge_2.6.0_arm64_fixed_webview2-setup.exe.sig",
             "size": 444,
             "sizeExact": true,
-            "digest": "e61f7ad5a4495d1c7283c654e7c76a644060e3e9acc5d3c64449d1e76be84f26",
-            "updatedAt": "2026-11-03T10:03:25Z",
+            "digest": "f6d3e3cffec07d81012a526cfd4a8dd09f50a21183e01a8867b34782713e5c53",
+            "updatedAt": "2026-12-15T09:54:40Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe.sig"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_arm64_fixed_webview2-setup.exe.sig"
           },
           {
-            "id": 705117827,
+            "id": 884398424,
+            "name": "Clash.Verge_2.6.0_armhf.deb",
+            "size": 106128892,
+            "sizeExact": true,
+            "digest": "707f496248df2db5438b4d4f91f56ff160b64620b6158d4fe33a21b0a63f707b",
+            "updatedAt": "2026-12-15T09:45:19Z",
+            "contentType": "application/x-debian-package",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_armhf.deb"
+          },
+          {
+            "id": 884432048,
+            "name": "Clash.Verge_2.6.0_x64-setup.exe",
+            "size": 60556305,
+            "sizeExact": true,
+            "digest": "11c0acb973993910d49c85a6f8d3039372f4c88ddb64417005afc056656e93c0",
+            "updatedAt": "2026-12-15T09:53:53Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe"
+          },
+          {
+            "id": 884432231,
+            "name": "Clash.Verge_2.6.0_x64-setup.exe.sig",
+            "size": 440,
+            "sizeExact": true,
+            "digest": "8fcbec53e219a0e26b5b30395365fee49470ee70d61587e28dc2efd53afc7ab8",
+            "updatedAt": "2026-12-15T09:53:54Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe.sig"
+          },
+          {
+            "id": 884450029,
+            "name": "Clash.Verge_2.6.0_x64.app.tar.gz",
+            "size": 88705775,
+            "sizeExact": true,
+            "digest": "d3652181361ad891d1464856edbd3865f80285e16999d493ad77fe53e7f52228",
+            "updatedAt": "2026-12-15T09:58:39Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.app.tar.gz"
+          },
+          {
+            "id": 884450399,
+            "name": "Clash.Verge_2.6.0_x64.app.tar.gz.sig",
+            "size": 428,
+            "sizeExact": true,
+            "digest": "64ce871c8c2db8d5107e69aa2f9800be3de0026e8031d21e1ebc6456f4935e7b",
+            "updatedAt": "2026-12-15T09:58:40Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.app.tar.gz.sig"
+          },
+          {
+            "id": 884449777,
+            "name": "Clash.Verge_2.6.0_x64.dmg",
+            "size": 87024181,
+            "sizeExact": true,
+            "digest": "bae56dc12ee370f5ed1871fe84dc9fba0a77b13edf75aaf367f0b9811baf57b5",
+            "updatedAt": "2026-12-15T09:58:33Z",
+            "contentType": "application/zip",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.dmg"
+          },
+          {
+            "id": 884448982,
+            "name": "Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe",
+            "size": 250599788,
+            "sizeExact": true,
+            "digest": "8ca95eab6999d12b1277a6aa716d4bf18815546dc2c2ac1b823ee67cdae3f800",
+            "updatedAt": "2026-12-15T09:58:25Z",
+            "contentType": "application/x-msdownload",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe"
+          },
+          {
+            "id": 884448981,
+            "name": "Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe.sig",
+            "size": 440,
+            "sizeExact": true,
+            "digest": "1ea295b9a23a2cc9e3f5f7989b40805b90b2f8bde8d81e70547c22b86bd29b0e",
+            "updatedAt": "2026-12-15T09:58:17Z",
+            "contentType": "application/octet-stream",
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe.sig"
+          },
+          {
+            "id": 884462153,
             "name": "latest.json",
-            "size": 6712,
+            "size": 1311,
             "sizeExact": true,
-            "digest": "f1a55f966257d38fa45e54714abeef5ce8a83aaac7040fb4fa92691f4f216f92",
-            "updatedAt": "2026-11-03T09:59:37Z",
+            "digest": "4a92c4b2d3920977bf4da0d718440ca866ea0bd05f19eb6cb4f63199f6a6804b",
+            "updatedAt": "2026-12-15T10:01:56Z",
             "contentType": "application/zip",
-            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/latest.json"
+            "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/latest.json"
           }
         ]
       },
@@ -402,12 +402,12 @@
       "lastSyncedAt": "2026-11-07T16:01:23.574Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-11-07T15:05:47.007Z"
+      "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"ad47f2646e96d57206f10a8dc615f57dc61ab5335063af98b6ddb2d0c15f62c2\"",
-      "lastCheckedAt": "2026-12-14T16:41:41.411Z",
-      "lastCheckOkAt": "2026-12-14T16:41:41.411Z",
+      "etag": "W/\"8d797e03bd4335b8362622517e6e00c86fad81dabe8e696486f56d2556fed5fd\"",
+      "lastCheckedAt": "2026-12-15T13:02:14.699Z",
+      "lastCheckOkAt": "2026-12-15T13:02:14.699Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,271 +1444,204 @@
       "lastChangeAt": "2026-11-20T08:25:10.779Z"
     },
     "flclash": {
-      "etag": "W/\"df25e1f0c85897fe27b3c16c0b3d5c32c1a75a4336f6667f57cefe350befccb1\"",
-      "lastCheckedAt": "2026-12-14T16:41:42.158Z",
-      "lastCheckOkAt": "2026-12-14T16:41:42.158Z",
+      "etag": "W/\"e855362d9182f9a9b82b9806b520a0322171b86146189caac701cd5fc655edd0\"",
+      "lastCheckedAt": "2026-12-15T13:02:15.408Z",
+      "lastCheckOkAt": "2026-12-15T13:02:15.408Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 459135268,
-        "tag": "v0.9.5",
-        "name": "v0.9.5",
-        "publishedAt": "2026-11-26T08:31:49Z",
-        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
+        "id": 483053497,
+        "tag": "v0.9.6",
+        "name": "v0.9.6",
+        "publishedAt": "2026-12-15T10:39:25Z",
+        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6",
         "assets": [
           {
-            "id": 794960604,
-            "name": "FlClash-0.9.5-android-amd64.apk",
-            "size": 63682033,
+            "id": 884605967,
+            "name": "FlClash-0.9.6-android-amd64.apk",
+            "size": 51413531,
             "sizeExact": true,
-            "digest": "fae678434875ef83d93ca4fd73b7ed165933f627ee36f498fb122c5baa9e2a3d",
-            "updatedAt": "2026-11-26T08:31:49Z",
+            "digest": "a38c843e44191189b056dae6f61c0780b1f67ab4529ac2bdedcba15f041d7bd2",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-amd64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-amd64.apk"
           },
           {
-            "id": 794960607,
-            "name": "FlClash-0.9.5-android-arm64.apk",
-            "size": 61099059,
+            "id": 884605978,
+            "name": "FlClash-0.9.6-android-arm64.apk",
+            "size": 49437143,
             "sizeExact": true,
-            "digest": "a5b6d3a59f307c1689b96b757086c59ecd8f3addd99cbc707999db7fba08bd06",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "016b7f7d947672f3771e5f753cc9da41f345422a82f40df326c806e0fa7401c1",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk"
           },
           {
-            "id": 794960613,
-            "name": "FlClash-0.9.5-android-armv7.apk",
-            "size": 61180827,
+            "id": 884605988,
+            "name": "FlClash-0.9.6-android-armv7.apk",
+            "size": 47149755,
             "sizeExact": true,
-            "digest": "005bdce0e528624b6e08c4d0cde77ec3036f6e91627eb26a4266117adb84a1ff",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "d1d92711ecbe30fd53575aef55e86a33ba7e3c64f451bd1bbecc05138c76cf08",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-armv7.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-armv7.apk"
           },
           {
-            "id": 794960603,
-            "name": "FlClash-0.9.5-linux-amd64.AppImage",
-            "size": 69563584,
+            "id": 884605976,
+            "name": "FlClash-0.9.6-linux-amd64.AppImage",
+            "size": 57844928,
             "sizeExact": true,
-            "digest": "aea1c4b7646b3149512369347e80abd1a7f05e1a7340d13750a4984125a789ef",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "b2f4e61ab60e7a27426de3a010ead98e5d5bab2f61195e1d9a1083f4fd6510c1",
+            "updatedAt": "2026-12-15T10:39:22Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.AppImage"
           },
           {
-            "id": 794960612,
-            "name": "FlClash-0.9.5-linux-amd64.deb",
-            "size": 41080148,
+            "id": 884605987,
+            "name": "FlClash-0.9.6-linux-amd64.deb",
+            "size": 34911916,
             "sizeExact": true,
-            "digest": "360fee8e12d3434d199e773fa3494d064695bbb6b66f3d10bec503017323ffd8",
-            "updatedAt": "2026-11-26T08:31:47Z",
+            "digest": "e5ebe87a9132f01922796ca0c36bebc8f57a669e66c853ec2e5e50afaceed239",
+            "updatedAt": "2026-12-15T10:39:20Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.deb"
           },
           {
-            "id": 794960622,
-            "name": "FlClash-0.9.5-linux-amd64.rpm",
-            "size": 60640603,
+            "id": 884605972,
+            "name": "FlClash-0.9.6-linux-amd64.rpm",
+            "size": 49108656,
             "sizeExact": true,
-            "digest": "3836c81bcd58ebb3cf555fd4b39262d013d6354a1562b8554ec33ac01a92cee2",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "e47e35c48f101f5c927376e343d0e270b7ce067bf99718e9b343f3ecf1052761",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.rpm"
           },
           {
-            "id": 794960608,
-            "name": "FlClash-0.9.5-linux-arm64.AppImage",
-            "size": 66531712,
+            "id": 884605975,
+            "name": "FlClash-0.9.6-linux-arm64.AppImage",
+            "size": 55771520,
             "sizeExact": true,
-            "digest": "31758bc37bbd4d86b59d7ce7a52b3bf4678a397d77649d25d4ac819f65b6e0be",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "2511f59722806ca0e2daa76a4d00924b7510c7eaef429f0f2dcb0d4d8aff9fa4",
+            "updatedAt": "2026-12-15T10:39:22Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.AppImage"
           },
           {
-            "id": 794960606,
-            "name": "FlClash-0.9.5-linux-arm64.deb",
-            "size": 37388940,
+            "id": 884605963,
+            "name": "FlClash-0.9.6-linux-arm64.deb",
+            "size": 32025544,
             "sizeExact": true,
-            "digest": "dbdd83d85d150d44fbed8ce1eb946e9974dcb5d0b84ead3ad4fe61646dc3b30f",
-            "updatedAt": "2026-11-26T08:31:47Z",
+            "digest": "98b9624f5bcc9fd9fd41029aabc7deb620ad332d5c4f1a517f26870e3ca91aa3",
+            "updatedAt": "2026-12-15T10:39:20Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.deb"
           },
           {
-            "id": 794960616,
-            "name": "FlClash-0.9.5-linux-arm64.rpm",
-            "size": 57798936,
+            "id": 884605991,
+            "name": "FlClash-0.9.6-linux-arm64.rpm",
+            "size": 47269466,
             "sizeExact": true,
-            "digest": "cf4a85b63dae6d83234a67b7408d454b89cfce9bcb073702fa3de7ce9e22c13b",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "52f2ebb521fc966cde154faed21cef07ada2da5516113bf4606a02ea4b40825b",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.rpm"
           },
           {
-            "id": 794960618,
-            "name": "FlClash-0.9.5-macos-amd64.dmg",
-            "size": 59803256,
+            "id": 884605969,
+            "name": "FlClash-0.9.6-macos-amd64.dmg",
+            "size": 48845415,
             "sizeExact": true,
-            "digest": "69d68de2c4da721e554d03f9529521afb4b75334d87306be8906416e6af6fab8",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "f7bd5b07b863c750656603ec85830f3a8d0389a779de2c5bdbaf4152b3cce408",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-amd64.dmg"
           },
           {
-            "id": 794960600,
-            "name": "FlClash-0.9.5-macos-arm64.dmg",
-            "size": 55895604,
+            "id": 884605980,
+            "name": "FlClash-0.9.6-macos-arm64.dmg",
+            "size": 45501660,
             "sizeExact": true,
-            "digest": "0a350209c2a1ef8d181a3d0dd563ae8f86aece161f5a4e8554683caf5020bd82",
-            "updatedAt": "2026-11-26T08:31:47Z",
+            "digest": "ca57f25f2f24f5c5a1891951204a7ab1b41c4676b831ddeda8e8d27f0aa1a899",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-arm64.dmg"
           },
           {
-            "id": 794960599,
-            "name": "FlClash-0.9.5-SHA256SUMS",
+            "id": 884605979,
+            "name": "FlClash-0.9.6-SHA256SUMS",
             "size": 1494,
             "sizeExact": true,
-            "digest": "027ac108f6b727c7702a2bb6f193eec4675563841c4b5b38ba2fca370ab49683",
-            "updatedAt": "2026-11-26T08:31:44Z",
+            "digest": "616bbfb020948e80662ac4e65df39cd47de0a24fd99f72c3e0e7cc527b33d2eb",
+            "updatedAt": "2026-12-15T10:39:18Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-SHA256SUMS"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-SHA256SUMS"
           },
           {
-            "id": 794960605,
-            "name": "FlClash-0.9.5-windows-amd64-portable.zip",
-            "size": 69287213,
+            "id": 884605973,
+            "name": "FlClash-0.9.6-windows-amd64-portable.zip",
+            "size": 57592013,
             "sizeExact": true,
-            "digest": "22a8ea30a54240dd16722f2e3b02015e5758a0c5e200eb53632c468db88ab93c",
-            "updatedAt": "2026-11-26T08:31:49Z",
+            "digest": "e97f6081abb32f0ea2b9ad5a3ceb960d4b12fea7708e2df353f9a1f760826ddd",
+            "updatedAt": "2026-12-15T10:39:22Z",
             "contentType": "application/zip",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-portable.zip"
           },
           {
-            "id": 794960602,
-            "name": "FlClash-0.9.5-windows-amd64-setup.exe",
-            "size": 43310941,
+            "id": 884605984,
+            "name": "FlClash-0.9.6-windows-amd64-setup.exe",
+            "size": 37812520,
             "sizeExact": true,
-            "digest": "ca4b2f19edba609bf961d01db17661eae710ff5ffec4beaa8dc5e685a9622a63",
-            "updatedAt": "2026-11-26T08:31:47Z",
+            "digest": "06ed797ed4bfc830d8f9950813cdaeb57287fefcd3980fa9573f38fa4cb3c284",
+            "updatedAt": "2026-12-15T10:39:24Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe"
           },
           {
-            "id": 794960610,
-            "name": "FlClash-0.9.5-windows-arm64-portable.zip",
-            "size": 65565255,
+            "id": 884605971,
+            "name": "FlClash-0.9.6-windows-arm64-portable.zip",
+            "size": 54609087,
             "sizeExact": true,
-            "digest": "f53106d5c11578bcff163dd31dc80cc35444fe4d3d3cfe0b930436240e63ea5a",
-            "updatedAt": "2026-11-26T08:31:48Z",
+            "digest": "29ba7e17d39e441ff408a515e1be01839496e4bfe26ce997415304aebbd8b072",
+            "updatedAt": "2026-12-15T10:39:21Z",
             "contentType": "application/zip",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-portable.zip"
           },
           {
-            "id": 794960601,
-            "name": "FlClash-0.9.5-windows-arm64-setup.exe",
-            "size": 40261830,
+            "id": 884605968,
+            "name": "FlClash-0.9.6-windows-arm64-setup.exe",
+            "size": 35326497,
             "sizeExact": true,
-            "digest": "2c8bea498836fad4f5ad5472771bacac994f8065ddc901ee716c328bab5b6be9",
-            "updatedAt": "2026-11-26T08:31:47Z",
+            "digest": "72104bbfff7133c890badade9ed1305f9638f49715e5a43a2451ab9134d9e999",
+            "updatedAt": "2026-12-15T10:39:20Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-setup.exe"
           },
           {
-            "id": 795495613,
-            "name": "FlClash-dev-0.9.5-android-amd64.apk",
-            "size": 63682033,
-            "sizeExact": true,
-            "digest": "fae678434875ef83d93ca4fd73b7ed165933f627ee36f498fb122c5baa9e2a3d",
-            "updatedAt": "2026-11-26T11:04:52Z",
-            "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-amd64.apk"
-          },
-          {
-            "id": 795495620,
-            "name": "FlClash-dev-0.9.5-android-arm64.apk",
-            "size": 61099059,
-            "sizeExact": true,
-            "digest": "a5b6d3a59f307c1689b96b757086c59ecd8f3addd99cbc707999db7fba08bd06",
-            "updatedAt": "2026-11-26T11:04:51Z",
-            "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-arm64.apk"
-          },
-          {
-            "id": 795495594,
-            "name": "FlClash-dev-0.9.5-android-armv7.apk",
-            "size": 61180827,
-            "sizeExact": true,
-            "digest": "005bdce0e528624b6e08c4d0cde77ec3036f6e91627eb26a4266117adb84a1ff",
-            "updatedAt": "2026-11-26T11:04:52Z",
-            "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-armv7.apk"
-          },
-          {
-            "id": 795495617,
-            "name": "FlClash-dev-0.9.5-SHA256SUMS",
-            "size": 522,
-            "sizeExact": true,
-            "digest": "6682341ea264a048bd1a22355d1a30ef80732c8e8ee9f21b6d0d23745357fb39",
-            "updatedAt": "2026-11-26T11:03:56Z",
-            "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-SHA256SUMS"
-          },
-          {
-            "id": 795495625,
-            "name": "FlClash-dev-0.9.5-windows-amd64-setup.exe",
-            "size": 43310941,
-            "sizeExact": true,
-            "digest": "ca4b2f19edba609bf961d01db17661eae710ff5ffec4beaa8dc5e685a9622a63",
-            "updatedAt": "2026-11-26T11:04:42Z",
-            "contentType": "application/x-msdownload",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-amd64-setup.exe"
-          },
-          {
-            "id": 795495729,
-            "name": "FlClash-dev-0.9.5-windows-arm64-setup.exe",
-            "size": 40261830,
-            "sizeExact": true,
-            "digest": "2c8bea498836fad4f5ad5472771bacac994f8065ddc901ee716c328bab5b6be9",
-            "updatedAt": "2026-11-26T11:04:17Z",
-            "contentType": "application/x-msdownload",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-arm64-setup.exe"
-          },
-          {
-            "id": 794960621,
+            "id": 884605962,
             "name": "manifest.json",
-            "size": 5628,
+            "size": 5313,
             "sizeExact": true,
-            "digest": "e78f71d4efdcb6f7a6a46f37cf1bbde6653d6585ea68b9a6c04301e5159b950c",
-            "updatedAt": "2026-11-26T08:31:44Z",
+            "digest": "a1642c0b64bb83bea11231265c45a05a72bba44639a5857c2e3cfc02274c5798",
+            "updatedAt": "2026-12-15T10:39:17Z",
             "contentType": "application/json",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/manifest.json"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/manifest.json"
           }
         ]
       },
       "prereleases": [
         {
-          "tag": "v0.9.6-pre.4",
-          "name": "v0.9.6-pre.4",
-          "publishedAt": "2026-12-14T11:58:50Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6-pre.4",
-          "heuristic": false
-        },
-        {
-          "tag": "v0.9.6-pre.3+1",
-          "name": "v0.9.6-pre.3+1",
-          "publishedAt": "2026-12-11T17:18:13Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6-pre.3%2B1",
-          "heuristic": false
-        },
-        {
           "tag": "v0.9.5-rs.2+1",
           "name": "v0.9.5-rs.2+1",
           "publishedAt": "2026-11-25T12:24:03Z",
           "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.2%2B1",
+          "heuristic": false
+        },
+        {
+          "tag": "v0.9.5-rs.1",
+          "name": "v0.9.5-rs.1",
+          "publishedAt": "2026-11-23T10:07:36Z",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.1",
           "heuristic": false
         }
       ],
@@ -1902,12 +1835,12 @@
       "lastSyncedAt": "2026-11-07T16:02:26.426Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-11-26T15:20:09.662Z"
+      "lastChangeAt": "2026-12-15T13:02:15.408Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"b7b5bb69b72ec0e77fcf198fb1d89a4ea35dc898aa5ed0148c8f6f2ba0372bf4\"",
-      "lastCheckedAt": "2026-12-14T16:41:42.699Z",
-      "lastCheckOkAt": "2026-12-14T16:41:42.699Z",
+      "etag": "W/\"9836d298d1c5efa5a473d13656fa34b0ab364d8ad501e9ff85f24a5de3a75462\"",
+      "lastCheckedAt": "2026-12-15T13:02:16.007Z",
+      "lastCheckOkAt": "2026-12-15T13:02:16.007Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2482,9 +2415,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"88ed7849a00acda65b0f28be7dc28fd823eb7b950420d2b7f5abd2210638dc22\"",
-      "lastCheckedAt": "2026-12-14T16:41:43.281Z",
-      "lastCheckOkAt": "2026-12-14T16:41:43.281Z",
+      "etag": "W/\"4acc2c90b7308c7201870516e488bc45ca2768d8327dc9d4bcd07b41d7e2c3af\"",
+      "lastCheckedAt": "2026-12-15T13:02:16.774Z",
+      "lastCheckOkAt": "2026-12-15T13:02:16.774Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3063,9 +2996,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"5af4ea5f0e0e1a1fd030bb024f36c5ffb18596b4e58c2d41bff7638be057194b\"",
-      "lastCheckedAt": "2026-12-14T16:41:43.697Z",
-      "lastCheckOkAt": "2026-12-14T16:41:43.697Z",
+      "etag": "W/\"b92de50f824e1f3440294b605f2453d3abbddc9404588723fbe6ede522d7dab9\"",
+      "lastCheckedAt": "2026-12-15T13:02:17.228Z",
+      "lastCheckOkAt": "2026-12-15T13:02:17.228Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3404,9 +3337,9 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"5d24af33416c09cd4e0307172378e51a280dd4b69a3c955d29534ec93db8f8df\"",
-      "lastCheckedAt": "2026-12-14T16:41:44.001Z",
-      "lastCheckOkAt": "2026-12-14T16:41:44.001Z",
+      "etag": "W/\"81ff9025774412dd7b2e945377dbec13fcfe79b6a44bec9f4fe8756f4bc581ba\"",
+      "lastCheckedAt": "2026-12-15T13:02:17.567Z",
+      "lastCheckOkAt": "2026-12-15T13:02:17.567Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3601,9 +3534,9 @@
       "lastChangeAt": "2026-12-12T23:29:38.800Z"
     },
     "nekobox": {
-      "etag": "W/\"2c46706ede59cad4f73fd9e8c2058f797c0a979abdc69028f32afe645a045db3\"",
-      "lastCheckedAt": "2026-12-14T16:41:44.326Z",
-      "lastCheckOkAt": "2026-12-14T16:41:44.326Z",
+      "etag": "W/\"7a5c374c8d17937d1ffffdf6487c5eb03c501927c61527877bd4648d73e69481\"",
+      "lastCheckedAt": "2026-12-15T13:02:17.907Z",
+      "lastCheckOkAt": "2026-12-15T13:02:17.907Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3765,9 +3698,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"dca907bf2a7b829d4a0c9f170a5b056ddc6e6cca9cca12b5ffde0f401563b334\"",
-      "lastCheckedAt": "2026-12-14T16:41:45.309Z",
-      "lastCheckOkAt": "2026-12-14T16:41:45.309Z",
+      "etag": "W/\"41e0df4045ed98968fcef8b8d01eee9d954363e4ae219d3db6673682e783b4dd\"",
+      "lastCheckedAt": "2026-12-15T13:02:18.885Z",
+      "lastCheckOkAt": "2026-12-15T13:02:18.885Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5676,9 +5609,9 @@
       "lastChangeAt": "2026-12-11T15:44:14.885Z"
     },
     "hiddify": {
-      "etag": "W/\"b8c11c0f7bff258f2ff8da19429f0a8f2cff544870b0bda96ecf594c9a133762\"",
-      "lastCheckedAt": "2026-12-14T16:41:45.812Z",
-      "lastCheckOkAt": "2026-12-14T16:41:45.812Z",
+      "etag": "W/\"fb6b8a4b04e651ab214f316a00e56adec6d71a18ab9e865f89acaffaa968d6ed\"",
+      "lastCheckedAt": "2026-12-15T13:02:19.304Z",
+      "lastCheckOkAt": "2026-12-15T13:02:19.304Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5911,9 +5844,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"1075555713b077a071ffb7e505072ba20540a31aba26be0927a6102e5c3576a0\"",
-      "lastCheckedAt": "2026-12-14T16:41:46.415Z",
-      "lastCheckOkAt": "2026-12-14T16:41:46.415Z",
+      "etag": "W/\"5dbd33523e62ca19f1e65b9b1f4d7b2f82db26d4ceddd5599ed1319deb5a4546\"",
+      "lastCheckedAt": "2026-12-15T13:02:19.743Z",
+      "lastCheckOkAt": "2026-12-15T13:02:19.743Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6243,29 +6176,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-11-30T00:57:37.946Z",
-      "finishedAt": "2026-11-30T00:57:43.211Z",
-      "durationMs": 5265,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-11-30T09:24:40.969Z",
@@ -6915,6 +6825,29 @@
       "startedAt": "2026-12-14T16:41:40.170Z",
       "finishedAt": "2026-12-14T16:41:46.423Z",
       "durationMs": 6253,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-15T13:02:13.393Z",
+      "finishedAt": "2026-12-15T13:02:19.752Z",
+      "durationMs": 6359,
       "projects": 11,
       "collect": {
         "ok": 11,
