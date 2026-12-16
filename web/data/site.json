@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T13:02:19.747Z",
+  "generatedAt": "2026-12-16T06:27:56.269Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -108,8 +108,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:13.967Z",
-      "checkOkAt": "2026-12-15T13:02:13.967Z",
+      "checkedAt": "2026-12-16T06:27:51.178Z",
+      "checkOkAt": "2026-12-16T06:27:51.178Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -308,8 +308,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2026-12-15T13:02:14.699Z",
-      "checkOkAt": "2026-12-15T13:02:14.699Z",
+      "checkedAt": "2026-12-16T06:27:51.881Z",
+      "checkOkAt": "2026-12-16T06:27:51.881Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -523,8 +523,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:15.408Z",
-      "checkOkAt": "2026-12-15T13:02:15.408Z",
+      "checkedAt": "2026-12-16T06:27:52.427Z",
+      "checkOkAt": "2026-12-16T06:27:52.427Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -687,8 +687,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:16.007Z",
-      "checkOkAt": "2026-12-15T13:02:16.007Z",
+      "checkedAt": "2026-12-16T06:27:52.898Z",
+      "checkOkAt": "2026-12-16T06:27:52.898Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -955,8 +955,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:16.774Z",
-      "checkOkAt": "2026-12-15T13:02:16.774Z",
+      "checkedAt": "2026-12-16T06:27:53.522Z",
+      "checkOkAt": "2026-12-16T06:27:53.522Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1175,8 +1175,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:17.228Z",
-      "checkOkAt": "2026-12-15T13:02:17.228Z",
+      "checkedAt": "2026-12-16T06:27:53.873Z",
+      "checkOkAt": "2026-12-16T06:27:53.873Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": null,
       "syncError": null,
@@ -1331,8 +1331,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:17.567Z",
-      "checkOkAt": "2026-12-15T13:02:17.567Z",
+      "checkedAt": "2026-12-16T06:27:54.193Z",
+      "checkOkAt": "2026-12-16T06:27:54.193Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1517,8 +1517,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:17.907Z",
-      "checkOkAt": "2026-12-15T13:02:17.907Z",
+      "checkedAt": "2026-12-16T06:27:54.445Z",
+      "checkOkAt": "2026-12-16T06:27:54.445Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1690,8 +1690,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:18.885Z",
-      "checkOkAt": "2026-12-15T13:02:18.885Z",
+      "checkedAt": "2026-12-16T06:27:55.544Z",
+      "checkOkAt": "2026-12-16T06:27:55.544Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1967,7 +1967,7 @@
         {
           "tag": "draft",
           "name": "draft",
-          "publishedAt": "2026-12-06T10:18:34Z",
+          "publishedAt": "2026-12-15T17:14:24Z",
           "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/draft",
           "heuristic": false
         },
@@ -1986,8 +1986,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:19.304Z",
-      "checkOkAt": "2026-12-15T13:02:19.304Z",
+      "checkedAt": "2026-12-16T06:27:55.883Z",
+      "checkOkAt": "2026-12-16T06:27:55.883Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2258,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-15T13:02:19.743Z",
-      "checkOkAt": "2026-12-15T13:02:19.743Z",
+      "checkedAt": "2026-12-16T06:27:56.264Z",
+      "checkOkAt": "2026-12-16T06:27:56.264Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,
