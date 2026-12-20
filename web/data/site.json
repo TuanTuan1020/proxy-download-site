@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:36:43.651Z",
+  "generatedAt": "2026-12-20T22:45:53.665Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -108,8 +108,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:38.564Z",
-      "checkOkAt": "2026-12-20T19:36:38.564Z",
+      "checkedAt": "2026-12-20T22:45:48.661Z",
+      "checkOkAt": "2026-12-20T22:45:48.661Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -308,8 +308,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2026-12-20T19:36:39.300Z",
-      "checkOkAt": "2026-12-20T19:36:39.300Z",
+      "checkedAt": "2026-12-20T22:45:49.305Z",
+      "checkOkAt": "2026-12-20T22:45:49.305Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -523,8 +523,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:39.884Z",
-      "checkOkAt": "2026-12-20T19:36:39.884Z",
+      "checkedAt": "2026-12-20T22:45:49.862Z",
+      "checkOkAt": "2026-12-20T22:45:49.862Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -687,8 +687,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:40.411Z",
-      "checkOkAt": "2026-12-20T19:36:40.411Z",
+      "checkedAt": "2026-12-20T22:45:50.390Z",
+      "checkOkAt": "2026-12-20T22:45:50.390Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -955,8 +955,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:41.102Z",
-      "checkOkAt": "2026-12-20T19:36:41.102Z",
+      "checkedAt": "2026-12-20T22:45:50.969Z",
+      "checkOkAt": "2026-12-20T22:45:50.969Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1175,8 +1175,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:41.465Z",
-      "checkOkAt": "2026-12-20T19:36:41.465Z",
+      "checkedAt": "2026-12-20T22:45:51.291Z",
+      "checkOkAt": "2026-12-20T22:45:51.291Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": null,
       "syncError": null,
@@ -1331,8 +1331,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:41.729Z",
-      "checkOkAt": "2026-12-20T19:36:41.729Z",
+      "checkedAt": "2026-12-20T22:45:51.560Z",
+      "checkOkAt": "2026-12-20T22:45:51.560Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1517,8 +1517,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:41.986Z",
-      "checkOkAt": "2026-12-20T19:36:41.986Z",
+      "checkedAt": "2026-12-20T22:45:51.800Z",
+      "checkOkAt": "2026-12-20T22:45:51.800Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1690,8 +1690,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:42.941Z",
-      "checkOkAt": "2026-12-20T19:36:42.941Z",
+      "checkedAt": "2026-12-20T22:45:52.957Z",
+      "checkOkAt": "2026-12-20T22:45:52.957Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1967,8 +1967,15 @@
         {
           "tag": "draft",
           "name": "draft",
-          "publishedAt": "2026-12-19T12:53:21Z",
+          "publishedAt": "2026-12-20T22:17:43Z",
           "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/draft",
+          "heuristic": false
+        },
+        {
+          "tag": "v6.1.1",
+          "name": "v6.1.1",
+          "publishedAt": "2026-12-20T22:16:41Z",
+          "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.1.1",
           "heuristic": false
         },
         {
@@ -1977,17 +1984,10 @@
           "publishedAt": "2026-12-19T12:52:23Z",
           "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.1.0",
           "heuristic": false
-        },
-        {
-          "tag": "v6.0.0",
-          "name": "v6.0.0",
-          "publishedAt": "2026-12-06T10:17:51Z",
-          "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.0.0",
-          "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:43.343Z",
-      "checkOkAt": "2026-12-20T19:36:43.343Z",
+      "checkedAt": "2026-12-20T22:45:53.326Z",
+      "checkOkAt": "2026-12-20T22:45:53.326Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2258,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T19:36:43.646Z",
-      "checkOkAt": "2026-12-20T19:36:43.646Z",
+      "checkedAt": "2026-12-20T22:45:53.658Z",
+      "checkOkAt": "2026-12-20T22:45:53.658Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,
