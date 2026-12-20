@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:44:49.239Z",
+  "generatedAt": "2026-12-20T19:36:43.651Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -108,8 +108,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:43.233Z",
-      "checkOkAt": "2026-12-20T15:44:43.233Z",
+      "checkedAt": "2026-12-20T19:36:38.564Z",
+      "checkOkAt": "2026-12-20T19:36:38.564Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -308,8 +308,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2026-12-20T15:44:44.023Z",
-      "checkOkAt": "2026-12-20T15:44:44.023Z",
+      "checkedAt": "2026-12-20T19:36:39.300Z",
+      "checkOkAt": "2026-12-20T19:36:39.300Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -501,37 +501,30 @@
         "发布页附带 SHA256SUMS，本站会用它核对下载文件。"
       ],
       "latest": {
-        "tag": "v0.9.6",
-        "name": "v0.9.6",
-        "publishedAt": "2026-12-15T10:39:25Z",
-        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6",
+        "tag": "v0.9.7",
+        "name": "v0.9.7",
+        "publishedAt": "2026-12-20T19:27:15Z",
+        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7",
         "isPrereleaseTag": false
       },
       "prereleases": [
-        {
-          "tag": "v0.9.7-pre.2",
-          "name": "v0.9.7-pre.2",
-          "publishedAt": "2026-12-19T22:40:04Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7-pre.2",
-          "heuristic": false
-        },
-        {
-          "tag": "v0.9.7-pre.1+1",
-          "name": "v0.9.7-pre.1+1",
-          "publishedAt": "2026-12-17T13:27:20Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7-pre.1%2B1",
-          "heuristic": false
-        },
         {
           "tag": "v0.9.5-rs.2+1",
           "name": "v0.9.5-rs.2+1",
           "publishedAt": "2026-11-25T12:24:03Z",
           "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.2%2B1",
           "heuristic": false
+        },
+        {
+          "tag": "v0.9.5-rs.1",
+          "name": "v0.9.5-rs.1",
+          "publishedAt": "2026-11-23T10:07:36Z",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.1",
+          "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:44.886Z",
-      "checkOkAt": "2026-12-20T15:44:44.886Z",
+      "checkedAt": "2026-12-20T19:36:39.884Z",
+      "checkOkAt": "2026-12-20T19:36:39.884Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -550,14 +543,14 @@
               "formatLabel": "EXE",
               "variant": "installer",
               "variantLabel": "安装版",
-              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe",
-              "officialSize": 37812520,
+              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-setup.exe",
+              "officialSize": 38246079,
               "officialSizeExact": true,
-              "officialDigest": "06ed797ed4bfc830d8f9950813cdaeb57287fefcd3980fa9573f38fa4cb3c284",
+              "officialDigest": "b7049d04a152ab7b0d8649eacf803b3ea4f8257c7417828e0506f33322c4efa0",
               "status": "unavailable",
-              "version": "v0.9.6",
-              "filename": "FlClash-0.9.6-windows-amd64-setup.exe",
-              "size": 37812520,
+              "version": "v0.9.7",
+              "filename": "FlClash-0.9.7-windows-amd64-setup.exe",
+              "size": 38246079,
               "sha256": null,
               "verified": null,
               "verifiedLabel": "",
@@ -573,14 +566,14 @@
               "formatLabel": "EXE",
               "variant": "installer",
               "variantLabel": "安装版",
-              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-setup.exe",
-              "officialSize": 35326497,
+              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-arm64-setup.exe",
+              "officialSize": 35783700,
               "officialSizeExact": true,
-              "officialDigest": "72104bbfff7133c890badade9ed1305f9638f49715e5a43a2451ab9134d9e999",
+              "officialDigest": "4036df01d265d3446d492485455fac284cc8ba80aad5e5ae8a033de981406b6d",
               "status": "unavailable",
-              "version": "v0.9.6",
-              "filename": "FlClash-0.9.6-windows-arm64-setup.exe",
-              "size": 35326497,
+              "version": "v0.9.7",
+              "filename": "FlClash-0.9.7-windows-arm64-setup.exe",
+              "size": 35783700,
               "sha256": null,
               "verified": null,
               "verifiedLabel": "",
@@ -600,14 +593,14 @@
               "formatLabel": "DMG",
               "variant": "installer",
               "variantLabel": "安装版",
-              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-arm64.dmg",
-              "officialSize": 45501660,
+              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-arm64.dmg",
+              "officialSize": 46557472,
               "officialSizeExact": true,
-              "officialDigest": "ca57f25f2f24f5c5a1891951204a7ab1b41c4676b831ddeda8e8d27f0aa1a899",
+              "officialDigest": "d7af796411493b5dbdd0771d48d7eb83bb2677da3470134a8255a466c889a498",
               "status": "unavailable",
-              "version": "v0.9.6",
-              "filename": "FlClash-0.9.6-macos-arm64.dmg",
-              "size": 45501660,
+              "version": "v0.9.7",
+              "filename": "FlClash-0.9.7-macos-arm64.dmg",
+              "size": 46557472,
               "sha256": null,
               "verified": null,
               "verifiedLabel": "",
@@ -623,14 +616,14 @@
               "formatLabel": "DMG",
               "variant": "installer",
               "variantLabel": "安装版",
-              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-amd64.dmg",
-              "officialSize": 48845415,
+              "officialUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-amd64.dmg",
+              "officialSize": 49920166,
               "officialSizeExact": true,
-              "officialDigest": "f7bd5b07b863c750656603ec85830f3a8d0389a779de2c5bdbaf4152b3cce408",
+              "officialDigest": "b7cf75e422c5605ada6684858513569447968ee8c4623a4b5a0867fd2582712b",
               "status": "unavailable",
-              "version": "v0.9.6",
-              "filename": "FlClash-0.9.6-macos-amd64.dmg",
-              "size": 48845415,
+              "version": "v0.9.7",
+              "filename": "FlClash-0.9.7-macos-amd64.dmg",
+              "size": 49920166,
               "sha256": null,
               "verified": null,
               "verifiedLabel": "",
@@ -694,8 +687,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:45.415Z",
-      "checkOkAt": "2026-12-20T15:44:45.415Z",
+      "checkedAt": "2026-12-20T19:36:40.411Z",
+      "checkOkAt": "2026-12-20T19:36:40.411Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -962,8 +955,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:46.076Z",
-      "checkOkAt": "2026-12-20T15:44:46.076Z",
+      "checkedAt": "2026-12-20T19:36:41.102Z",
+      "checkOkAt": "2026-12-20T19:36:41.102Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1182,8 +1175,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:46.453Z",
-      "checkOkAt": "2026-12-20T15:44:46.453Z",
+      "checkedAt": "2026-12-20T19:36:41.465Z",
+      "checkOkAt": "2026-12-20T19:36:41.465Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": null,
       "syncError": null,
@@ -1338,8 +1331,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:46.769Z",
-      "checkOkAt": "2026-12-20T15:44:46.769Z",
+      "checkedAt": "2026-12-20T19:36:41.729Z",
+      "checkOkAt": "2026-12-20T19:36:41.729Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1524,8 +1517,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:47.146Z",
-      "checkOkAt": "2026-12-20T15:44:47.146Z",
+      "checkedAt": "2026-12-20T19:36:41.986Z",
+      "checkOkAt": "2026-12-20T19:36:41.986Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1697,8 +1690,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:48.502Z",
-      "checkOkAt": "2026-12-20T15:44:48.502Z",
+      "checkedAt": "2026-12-20T19:36:42.941Z",
+      "checkOkAt": "2026-12-20T19:36:42.941Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1993,8 +1986,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:48.864Z",
-      "checkOkAt": "2026-12-20T15:44:48.864Z",
+      "checkedAt": "2026-12-20T19:36:43.343Z",
+      "checkOkAt": "2026-12-20T19:36:43.343Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2265,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-20T15:44:49.235Z",
-      "checkOkAt": "2026-12-20T15:44:49.235Z",
+      "checkedAt": "2026-12-20T19:36:43.646Z",
+      "checkOkAt": "2026-12-20T19:36:43.646Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,

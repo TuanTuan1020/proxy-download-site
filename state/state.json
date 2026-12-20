@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-20T15:44:49.246Z",
+  "updatedAt": "2026-12-20T19:36:43.659Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"1d3461728824ca8f79c368d425cd119dbe1645f5cdcd107bc692c4af9f5ab9ba\"",
-      "lastCheckedAt": "2026-12-20T15:44:43.233Z",
-      "lastCheckOkAt": "2026-12-20T15:44:43.233Z",
+      "etag": "W/\"6f647eedb85f6ee560dd7b12b54dbbb6adec45524519519ebf89167ad5835feb\"",
+      "lastCheckedAt": "2026-12-20T19:36:38.564Z",
+      "lastCheckOkAt": "2026-12-20T19:36:38.564Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"6b20297de8bba2ca7f09312d14b4f74dd16e5258155fb23e19bac047c30e00d3\"",
-      "lastCheckedAt": "2026-12-20T15:44:44.023Z",
-      "lastCheckOkAt": "2026-12-20T15:44:44.023Z",
+      "etag": "W/\"d624e54bbde0499b39e9070d4924696496806f19283b1902edbe14b8bd069a63\"",
+      "lastCheckedAt": "2026-12-20T19:36:39.300Z",
+      "lastCheckOkAt": "2026-12-20T19:36:39.300Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,211 +1444,204 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"84b9823c37761e2546913cae49447978cdedf5db2375ca3a0f34e44ae96c19cf\"",
-      "lastCheckedAt": "2026-12-20T15:44:44.886Z",
-      "lastCheckOkAt": "2026-12-20T15:44:44.886Z",
+      "etag": "W/\"6a932dc411f1c3efe8308bb4dea74a38302d08a43d92595ac3ae4857f1ca1a21\"",
+      "lastCheckedAt": "2026-12-20T19:36:39.884Z",
+      "lastCheckOkAt": "2026-12-20T19:36:39.884Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 483053497,
-        "tag": "v0.9.6",
-        "name": "v0.9.6",
-        "publishedAt": "2026-12-15T10:39:25Z",
-        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.6",
+        "id": 490332943,
+        "tag": "v0.9.7",
+        "name": "v0.9.7",
+        "publishedAt": "2026-12-20T19:27:15Z",
+        "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7",
         "assets": [
           {
-            "id": 884605967,
-            "name": "FlClash-0.9.6-android-amd64.apk",
-            "size": 51413531,
+            "id": 912204905,
+            "name": "FlClash-0.9.7-android-amd64.apk",
+            "size": 51887588,
             "sizeExact": true,
-            "digest": "a38c843e44191189b056dae6f61c0780b1f67ab4529ac2bdedcba15f041d7bd2",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "a23b66c6728c21e57736a3078ced6ac3116ade52fdd92ee62e906143f2c669d8",
+            "updatedAt": "2026-12-20T19:27:13Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-amd64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-amd64.apk"
           },
           {
-            "id": 884605978,
-            "name": "FlClash-0.9.6-android-arm64.apk",
-            "size": 49437143,
+            "id": 912204907,
+            "name": "FlClash-0.9.7-android-arm64.apk",
+            "size": 49893320,
             "sizeExact": true,
-            "digest": "016b7f7d947672f3771e5f753cc9da41f345422a82f40df326c806e0fa7401c1",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "691d481b8d6737070501470db54590cee123d3730170466b35f1615f61a8d5ce",
+            "updatedAt": "2026-12-20T19:27:12Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk"
           },
           {
-            "id": 884605988,
-            "name": "FlClash-0.9.6-android-armv7.apk",
-            "size": 47149755,
+            "id": 912204904,
+            "name": "FlClash-0.9.7-android-armv7.apk",
+            "size": 47507360,
             "sizeExact": true,
-            "digest": "d1d92711ecbe30fd53575aef55e86a33ba7e3c64f451bd1bbecc05138c76cf08",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "300d5e708d938d876e77ee4074c222428b4522550ed0cb7979a632b976d8c5ec",
+            "updatedAt": "2026-12-20T19:27:12Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-armv7.apk"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-armv7.apk"
           },
           {
-            "id": 884605976,
-            "name": "FlClash-0.9.6-linux-amd64.AppImage",
-            "size": 57844928,
+            "id": 912204900,
+            "name": "FlClash-0.9.7-linux-amd64.AppImage",
+            "size": 58590400,
             "sizeExact": true,
-            "digest": "b2f4e61ab60e7a27426de3a010ead98e5d5bab2f61195e1d9a1083f4fd6510c1",
-            "updatedAt": "2026-12-15T10:39:22Z",
+            "digest": "d1aebb78ad5048439cd6a7db1cbe7db3bd1c472f37d2e792b8d43692db25711b",
+            "updatedAt": "2026-12-20T19:27:13Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.AppImage"
           },
           {
-            "id": 884605987,
-            "name": "FlClash-0.9.6-linux-amd64.deb",
-            "size": 34911916,
+            "id": 912204906,
+            "name": "FlClash-0.9.7-linux-amd64.deb",
+            "size": 35560296,
             "sizeExact": true,
-            "digest": "e5ebe87a9132f01922796ca0c36bebc8f57a669e66c853ec2e5e50afaceed239",
-            "updatedAt": "2026-12-15T10:39:20Z",
+            "digest": "e4a6f40e77fd4d8653c98675012f2290602e8af73bde0f6e3750c62de740a999",
+            "updatedAt": "2026-12-20T19:27:11Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.deb"
           },
           {
-            "id": 884605972,
-            "name": "FlClash-0.9.6-linux-amd64.rpm",
-            "size": 49108656,
+            "id": 912204920,
+            "name": "FlClash-0.9.7-linux-amd64.rpm",
+            "size": 49879079,
             "sizeExact": true,
-            "digest": "e47e35c48f101f5c927376e343d0e270b7ce067bf99718e9b343f3ecf1052761",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "3c011d84d799c746cb03e75124a49f8730f2cb59eb2a854c5151c0e3b775fb2a",
+            "updatedAt": "2026-12-20T19:27:12Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.rpm"
           },
           {
-            "id": 884605975,
-            "name": "FlClash-0.9.6-linux-arm64.AppImage",
-            "size": 55771520,
+            "id": 912204898,
+            "name": "FlClash-0.9.7-linux-arm64.AppImage",
+            "size": 56508800,
             "sizeExact": true,
-            "digest": "2511f59722806ca0e2daa76a4d00924b7510c7eaef429f0f2dcb0d4d8aff9fa4",
-            "updatedAt": "2026-12-15T10:39:22Z",
+            "digest": "408350b6f6961eca08686e94c16c9f68a7ae1b222e1a950385cf90d7eddd0d8c",
+            "updatedAt": "2026-12-20T19:27:13Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.AppImage"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-arm64.AppImage"
           },
           {
-            "id": 884605963,
-            "name": "FlClash-0.9.6-linux-arm64.deb",
-            "size": 32025544,
+            "id": 912204902,
+            "name": "FlClash-0.9.7-linux-arm64.deb",
+            "size": 32501900,
             "sizeExact": true,
-            "digest": "98b9624f5bcc9fd9fd41029aabc7deb620ad332d5c4f1a517f26870e3ca91aa3",
-            "updatedAt": "2026-12-15T10:39:20Z",
+            "digest": "36b2aae18cb75281251a520d6c528b2d6159a7044d1bb6153c8e5ba7a6130673",
+            "updatedAt": "2026-12-20T19:27:11Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-arm64.deb"
           },
           {
-            "id": 884605991,
-            "name": "FlClash-0.9.6-linux-arm64.rpm",
-            "size": 47269466,
+            "id": 912204896,
+            "name": "FlClash-0.9.7-linux-arm64.rpm",
+            "size": 48006752,
             "sizeExact": true,
-            "digest": "52f2ebb521fc966cde154faed21cef07ada2da5516113bf4606a02ea4b40825b",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "0da878f2ed76b1e19cf2dd356b7310c9dc03bc25f1a7abdf5207950707e3f05e",
+            "updatedAt": "2026-12-20T19:27:13Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.rpm"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-arm64.rpm"
           },
           {
-            "id": 884605969,
-            "name": "FlClash-0.9.6-macos-amd64.dmg",
-            "size": 48845415,
+            "id": 912204903,
+            "name": "FlClash-0.9.7-macos-amd64.dmg",
+            "size": 49920166,
             "sizeExact": true,
-            "digest": "f7bd5b07b863c750656603ec85830f3a8d0389a779de2c5bdbaf4152b3cce408",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "b7cf75e422c5605ada6684858513569447968ee8c4623a4b5a0867fd2582712b",
+            "updatedAt": "2026-12-20T19:27:13Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-amd64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-amd64.dmg"
           },
           {
-            "id": 884605980,
-            "name": "FlClash-0.9.6-macos-arm64.dmg",
-            "size": 45501660,
+            "id": 912204899,
+            "name": "FlClash-0.9.7-macos-arm64.dmg",
+            "size": 46557472,
             "sizeExact": true,
-            "digest": "ca57f25f2f24f5c5a1891951204a7ab1b41c4676b831ddeda8e8d27f0aa1a899",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "d7af796411493b5dbdd0771d48d7eb83bb2677da3470134a8255a466c889a498",
+            "updatedAt": "2026-12-20T19:27:12Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-arm64.dmg"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-arm64.dmg"
           },
           {
-            "id": 884605979,
-            "name": "FlClash-0.9.6-SHA256SUMS",
+            "id": 912204897,
+            "name": "FlClash-0.9.7-SHA256SUMS",
             "size": 1494,
             "sizeExact": true,
-            "digest": "616bbfb020948e80662ac4e65df39cd47de0a24fd99f72c3e0e7cc527b33d2eb",
-            "updatedAt": "2026-12-15T10:39:18Z",
+            "digest": "9eeab568c844f1069a2c0376181981bb027ebcaea84155ae13fc5957060d8256",
+            "updatedAt": "2026-12-20T19:27:08Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-SHA256SUMS"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-SHA256SUMS"
           },
           {
-            "id": 884605973,
-            "name": "FlClash-0.9.6-windows-amd64-portable.zip",
-            "size": 57592013,
+            "id": 912204901,
+            "name": "FlClash-0.9.7-windows-amd64-portable.zip",
+            "size": 58399361,
             "sizeExact": true,
-            "digest": "e97f6081abb32f0ea2b9ad5a3ceb960d4b12fea7708e2df353f9a1f760826ddd",
-            "updatedAt": "2026-12-15T10:39:22Z",
+            "digest": "701ecf2e6e26b3eb703f1adc32283a72319a1f7b1a24f49857794c94a667edad",
+            "updatedAt": "2026-12-20T19:27:15Z",
             "contentType": "application/zip",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-portable.zip"
           },
           {
-            "id": 884605984,
-            "name": "FlClash-0.9.6-windows-amd64-setup.exe",
-            "size": 37812520,
+            "id": 912204890,
+            "name": "FlClash-0.9.7-windows-amd64-setup.exe",
+            "size": 38246079,
             "sizeExact": true,
-            "digest": "06ed797ed4bfc830d8f9950813cdaeb57287fefcd3980fa9573f38fa4cb3c284",
-            "updatedAt": "2026-12-15T10:39:24Z",
+            "digest": "b7049d04a152ab7b0d8649eacf803b3ea4f8257c7417828e0506f33322c4efa0",
+            "updatedAt": "2026-12-20T19:27:11Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-setup.exe"
           },
           {
-            "id": 884605971,
-            "name": "FlClash-0.9.6-windows-arm64-portable.zip",
-            "size": 54609087,
+            "id": 912204895,
+            "name": "FlClash-0.9.7-windows-arm64-portable.zip",
+            "size": 55420581,
             "sizeExact": true,
-            "digest": "29ba7e17d39e441ff408a515e1be01839496e4bfe26ce997415304aebbd8b072",
-            "updatedAt": "2026-12-15T10:39:21Z",
+            "digest": "893e1340450c64c6a9a09e25817e1fd4dbf1f2ac9d8b57559913abea644f261d",
+            "updatedAt": "2026-12-20T19:27:12Z",
             "contentType": "application/zip",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-portable.zip"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-arm64-portable.zip"
           },
           {
-            "id": 884605968,
-            "name": "FlClash-0.9.6-windows-arm64-setup.exe",
-            "size": 35326497,
+            "id": 912204885,
+            "name": "FlClash-0.9.7-windows-arm64-setup.exe",
+            "size": 35783700,
             "sizeExact": true,
-            "digest": "72104bbfff7133c890badade9ed1305f9638f49715e5a43a2451ab9134d9e999",
-            "updatedAt": "2026-12-15T10:39:20Z",
+            "digest": "4036df01d265d3446d492485455fac284cc8ba80aad5e5ae8a033de981406b6d",
+            "updatedAt": "2026-12-20T19:27:11Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-arm64-setup.exe"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-arm64-setup.exe"
           },
           {
-            "id": 884605962,
+            "id": 912204889,
             "name": "manifest.json",
             "size": 5313,
             "sizeExact": true,
-            "digest": "a1642c0b64bb83bea11231265c45a05a72bba44639a5857c2e3cfc02274c5798",
-            "updatedAt": "2026-12-15T10:39:17Z",
+            "digest": "5cd1fab9cc9de3bdad9978ab8413071026b1c854051259c20920366f348e4d1a",
+            "updatedAt": "2026-12-20T19:27:08Z",
             "contentType": "application/json",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/manifest.json"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/manifest.json"
           }
         ]
       },
       "prereleases": [
         {
-          "tag": "v0.9.7-pre.2",
-          "name": "v0.9.7-pre.2",
-          "publishedAt": "2026-12-19T22:40:04Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7-pre.2",
-          "heuristic": false
-        },
-        {
-          "tag": "v0.9.7-pre.1+1",
-          "name": "v0.9.7-pre.1+1",
-          "publishedAt": "2026-12-17T13:27:20Z",
-          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7-pre.1%2B1",
-          "heuristic": false
-        },
-        {
           "tag": "v0.9.5-rs.2+1",
           "name": "v0.9.5-rs.2+1",
           "publishedAt": "2026-11-25T12:24:03Z",
           "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.2%2B1",
+          "heuristic": false
+        },
+        {
+          "tag": "v0.9.5-rs.1",
+          "name": "v0.9.5-rs.1",
+          "publishedAt": "2026-11-23T10:07:36Z",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5-rs.1",
           "heuristic": false
         }
       ],
@@ -1842,12 +1835,12 @@
       "lastSyncedAt": "2026-11-07T16:02:26.426Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-12-15T13:02:15.408Z"
+      "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"c9a951463b1b3cb210432c726a2bd41cfb18067c3764b976d2b64aee816d48d8\"",
-      "lastCheckedAt": "2026-12-20T15:44:45.415Z",
-      "lastCheckOkAt": "2026-12-20T15:44:45.415Z",
+      "etag": "W/\"a28678970c14753f4f06458f30d0e8eb7b6daa89574399fc7e4908d332193e99\"",
+      "lastCheckedAt": "2026-12-20T19:36:40.411Z",
+      "lastCheckOkAt": "2026-12-20T19:36:40.411Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2422,9 +2415,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"5c1247972366a9c177702be5137a1c6b89414c90daece99130001605bc180306\"",
-      "lastCheckedAt": "2026-12-20T15:44:46.076Z",
-      "lastCheckOkAt": "2026-12-20T15:44:46.076Z",
+      "etag": "W/\"7d7be517577e971b5c26b8dd6b4afd3fe518b2b196437590dd3d9ce21a2cc979\"",
+      "lastCheckedAt": "2026-12-20T19:36:41.102Z",
+      "lastCheckOkAt": "2026-12-20T19:36:41.102Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3003,9 +2996,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"48beef7f60fda383e8ecf19b87f44a5a4db4866fdc00288d8646443489cb04ef\"",
-      "lastCheckedAt": "2026-12-20T15:44:46.453Z",
-      "lastCheckOkAt": "2026-12-20T15:44:46.453Z",
+      "etag": "W/\"e1c2bb3b1de1554752885b92172d541251ea5f388aeacdd7c6bb400a35f47837\"",
+      "lastCheckedAt": "2026-12-20T19:36:41.465Z",
+      "lastCheckOkAt": "2026-12-20T19:36:41.465Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3344,9 +3337,9 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"1e5167a19ae64c30d9fc58cde918c2503466cd569197966a6df4199ab9fc24ac\"",
-      "lastCheckedAt": "2026-12-20T15:44:46.769Z",
-      "lastCheckOkAt": "2026-12-20T15:44:46.769Z",
+      "etag": "W/\"ba042f6540595842b2ab8e2e1dccd50dc9445a4b5e21aa35d6573487ede0aa0c\"",
+      "lastCheckedAt": "2026-12-20T19:36:41.729Z",
+      "lastCheckOkAt": "2026-12-20T19:36:41.729Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3541,9 +3534,9 @@
       "lastChangeAt": "2026-12-12T23:29:38.800Z"
     },
     "nekobox": {
-      "etag": "W/\"1aaa0b27767178f907ac0604c6af87d68faccda955d50a4e7f06ea4fed53128b\"",
-      "lastCheckedAt": "2026-12-20T15:44:47.146Z",
-      "lastCheckOkAt": "2026-12-20T15:44:47.146Z",
+      "etag": "W/\"31dd8a1e139a4657729b15f4b22c7a8b679f6d98040696d61f0691ab64533055\"",
+      "lastCheckedAt": "2026-12-20T19:36:41.986Z",
+      "lastCheckOkAt": "2026-12-20T19:36:41.986Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3705,9 +3698,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"85a7d2c1439ff91ff5816e7349260db496bcbdf9da24dd54574a0170255109ff\"",
-      "lastCheckedAt": "2026-12-20T15:44:48.502Z",
-      "lastCheckOkAt": "2026-12-20T15:44:48.502Z",
+      "etag": "W/\"851bd1d949f5117ebbae35b36fcb2dfed8b76e72f6e9816dbd6fc87e26391b72\"",
+      "lastCheckedAt": "2026-12-20T19:36:42.941Z",
+      "lastCheckOkAt": "2026-12-20T19:36:42.941Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5576,9 +5569,9 @@
       "lastChangeAt": "2026-12-18T09:27:40.039Z"
     },
     "hiddify": {
-      "etag": "W/\"5ef6b76d5a556334460bc9c5e366be8f250c799732f11ec3e853d59c19cd9bd8\"",
-      "lastCheckedAt": "2026-12-20T15:44:48.864Z",
-      "lastCheckOkAt": "2026-12-20T15:44:48.864Z",
+      "etag": "W/\"59fbe727271847ea40f67291b09f3885d9c8d1fa3c3b7575c7833690d021aaf3\"",
+      "lastCheckedAt": "2026-12-20T19:36:43.343Z",
+      "lastCheckOkAt": "2026-12-20T19:36:43.343Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5811,9 +5804,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"6393b2edf4955fbc267dbd5729a18ecaab02e4f4ba70e7a21f2f3dc9575c5eae\"",
-      "lastCheckedAt": "2026-12-20T15:44:49.235Z",
-      "lastCheckOkAt": "2026-12-20T15:44:49.235Z",
+      "etag": "W/\"f828ff5ad186586c936b11b195228616c3576da36e4b660a165562c55aa3d036\"",
+      "lastCheckedAt": "2026-12-20T19:36:43.646Z",
+      "lastCheckOkAt": "2026-12-20T19:36:43.646Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6103,29 +6096,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-11T00:38:09.073Z",
-      "finishedAt": "2026-12-11T00:38:16.441Z",
-      "durationMs": 7368,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-11T15:44:09.219Z",
@@ -6775,6 +6745,29 @@
       "startedAt": "2026-12-20T15:44:42.524Z",
       "finishedAt": "2026-12-20T15:44:49.245Z",
       "durationMs": 6721,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-20T19:36:38.022Z",
+      "finishedAt": "2026-12-20T19:36:43.657Z",
+      "durationMs": 5635,
       "projects": 11,
       "collect": {
         "ok": 11,
