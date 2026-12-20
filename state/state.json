@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-20T04:46:36.422Z",
+  "updatedAt": "2026-12-20T10:26:50.734Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"893b5ad38e2943164bc13f3ba7166fc67f81142cee23421a392abc9259c3ae86\"",
-      "lastCheckedAt": "2026-12-20T04:46:30.865Z",
-      "lastCheckOkAt": "2026-12-20T04:46:30.865Z",
+      "etag": "W/\"86b7afd7805f21956744571bfe5a4e54e8207a901bb1d53c6f7cd38905c38946\"",
+      "lastCheckedAt": "2026-12-20T10:26:45.030Z",
+      "lastCheckOkAt": "2026-12-20T10:26:45.030Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,908 +405,908 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"3228e074cc04652e2c2697556c94bb2742f954c8d9feb99cdca33f4c156e2ffd\"",
-      "lastCheckedAt": "2026-12-20T04:46:31.535Z",
-      "lastCheckOkAt": "2026-12-20T04:46:31.535Z",
+      "etag": "W/\"275480760e669e286ae02ab9300708680143e4c32ef42dee24320cfb71369529\"",
+      "lastCheckedAt": "2026-12-20T10:26:45.721Z",
+      "lastCheckOkAt": "2026-12-20T10:26:45.721Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 452256257,
-        "tag": "v2.0.5",
-        "name": "v2.0.5",
-        "publishedAt": "2026-11-20T04:09:45Z",
-        "htmlUrl": "https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5",
+        "id": 489848317,
+        "tag": "v2.0.6",
+        "name": "v2.0.6",
+        "publishedAt": "2026-12-20T08:49:58Z",
+        "htmlUrl": "https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.6",
         "assets": [
           {
-            "id": 770397618,
-            "name": "clash-party-catalina-2.0.5-arm64.pkg",
-            "size": 222472089,
+            "id": 909797149,
+            "name": "clash-party-catalina-2.0.6-arm64.pkg",
+            "size": 218694609,
             "sizeExact": true,
-            "digest": "59a34a0edaea7b8177cfab3f2d0afceb8cacd25631c440511948d0a236055541",
-            "updatedAt": "2026-11-20T04:09:50Z",
+            "digest": "db9f567a4f165a7eeb3af64e8cf367c2cdfdf0c5d7394eadf7dad6e8b871e2ff",
+            "updatedAt": "2026-12-20T08:50:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-arm64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-arm64.pkg"
           },
           {
-            "id": 770397615,
-            "name": "clash-party-catalina-2.0.5-arm64.pkg.sha256",
+            "id": 909797143,
+            "name": "clash-party-catalina-2.0.6-arm64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "74a5bcdb6f1e41e527b97161a1eaf4e7a2fb8308d28d6fd412ad26b7c6e6b8eb",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "753eeaca08e6e630bf1858f10a847353f846aeb29db19c292895e18fcadb85a5",
+            "updatedAt": "2026-12-20T08:50:40Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-arm64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-arm64.pkg.sha256"
           },
           {
-            "id": 770398983,
-            "name": "clash-party-catalina-2.0.5-x64.pkg",
-            "size": 240715320,
+            "id": 909798319,
+            "name": "clash-party-catalina-2.0.6-x64.pkg",
+            "size": 237209739,
             "sizeExact": true,
-            "digest": "be18e15b905ddfac0f8c22fe266ccd74e28e6cb71e8b9f930f904b547a38535e",
-            "updatedAt": "2026-11-20T04:10:20Z",
+            "digest": "1b89134726617f50525a8d9a61f54e386451441dd2e8f2ec356d7e4a7595d851",
+            "updatedAt": "2026-12-20T08:51:19Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-x64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-x64.pkg"
           },
           {
-            "id": 770398995,
-            "name": "clash-party-catalina-2.0.5-x64.pkg.sha256",
+            "id": 909798317,
+            "name": "clash-party-catalina-2.0.6-x64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "b7b785ad854c146f6d117c54c652cd2625aa9df1eb0d502d3c5395d5a3e36ad9",
-            "updatedAt": "2026-11-20T04:10:06Z",
+            "digest": "740cfe6c58738e8122eced7147285f2c0fc37fa4169277f02a9a1c1d82ed793f",
+            "updatedAt": "2026-12-20T08:51:08Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-catalina-2.0.5-x64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-catalina-2.0.6-x64.pkg.sha256"
           },
           {
-            "id": 770407732,
-            "name": "clash-party-linux-2.0.5-aarch64.pkg.tar.zst",
-            "size": 237754982,
+            "id": 909808790,
+            "name": "clash-party-linux-2.0.6-aarch64.pkg.tar.zst",
+            "size": 235646974,
             "sizeExact": true,
-            "digest": "53844030146df774acc22751fcee56aa2a013bdd13cc20688feec3396fdf3f81",
-            "updatedAt": "2026-11-20T04:13:19Z",
+            "digest": "3cd4ffecef08dd2ce0545ff7094c36503f9b8d3ebaa1c0935987d29bf4ab0a8f",
+            "updatedAt": "2026-12-20T08:54:26Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.pkg.tar.zst"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.pkg.tar.zst"
           },
           {
-            "id": 770407718,
-            "name": "clash-party-linux-2.0.5-aarch64.pkg.tar.zst.sha256",
+            "id": 909808780,
+            "name": "clash-party-linux-2.0.6-aarch64.pkg.tar.zst.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "fe02324ae875fb12efd82fea16c521bdadeb7132720e0d6a877494aaf0a06234",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "b1e07dace90d6244af7637f5fd7fb241983d878d41057eb33661baa1b1663742",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.pkg.tar.zst.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.pkg.tar.zst.sha256"
           },
           {
-            "id": 770407721,
-            "name": "clash-party-linux-2.0.5-aarch64.rpm",
-            "size": 155581235,
+            "id": 909808787,
+            "name": "clash-party-linux-2.0.6-aarch64.rpm",
+            "size": 153191569,
             "sizeExact": true,
-            "digest": "2c8bfd0ed262570f8b723914a45a3c4f456be32ffb5cccf18890661153b98ea1",
-            "updatedAt": "2026-11-20T04:13:15Z",
+            "digest": "e3d82e36f25295a944686002bab185161ab913be2fa7c05e67de0c7b782b083a",
+            "updatedAt": "2026-12-20T08:54:23Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.rpm"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.rpm"
           },
           {
-            "id": 770407734,
-            "name": "clash-party-linux-2.0.5-aarch64.rpm.sha256",
+            "id": 909808784,
+            "name": "clash-party-linux-2.0.6-aarch64.rpm.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c32bc859e1d47e4def1bb037536a51b00d725005ab8ec3bec189cd477b6fdb1e",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "042ff16ad3899bc2b55bfd724cc8a606cf818f0e5f614127de6e751f21282bdd",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-aarch64.rpm.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-aarch64.rpm.sha256"
           },
           {
-            "id": 770408652,
-            "name": "clash-party-linux-2.0.5-amd64.deb",
-            "size": 204913880,
+            "id": 909812264,
+            "name": "clash-party-linux-2.0.6-amd64.deb",
+            "size": 204393024,
             "sizeExact": true,
-            "digest": "277a9cd9d41c946dc1a1b52231a6b32d88fd874d041371518f7da02874b4cdc6",
-            "updatedAt": "2026-11-20T04:13:41Z",
+            "digest": "fa193b553f90bc1d547db0c5cd4c8cd44f47f234e63c37b20ad769788b18901d",
+            "updatedAt": "2026-12-20T08:55:28Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-amd64.deb"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-amd64.deb"
           },
           {
-            "id": 770408635,
-            "name": "clash-party-linux-2.0.5-amd64.deb.sha256",
+            "id": 909812265,
+            "name": "clash-party-linux-2.0.6-amd64.deb.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "a0eccd6abaa98f75a6994379276c40002d85f7fba6e99a11e8c5d52a5dc79ae7",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "7a6d904717bdf8bd38c892c9fc994d2ad99ba27161e94832bc545023265eda7f",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-amd64.deb.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-amd64.deb.sha256"
           },
           {
-            "id": 770407726,
-            "name": "clash-party-linux-2.0.5-arm64.deb",
-            "size": 190623596,
+            "id": 909808786,
+            "name": "clash-party-linux-2.0.6-arm64.deb",
+            "size": 188934532,
             "sizeExact": true,
-            "digest": "e82979aff40897c864f477e1c095017c19f411213ea63491a28310207c807268",
-            "updatedAt": "2026-11-20T04:13:17Z",
+            "digest": "6414c3cde0c422ac09be8671eb62b72ff078cd715a54f151b894940cda7cdaff",
+            "updatedAt": "2026-12-20T08:54:24Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.deb"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.deb"
           },
           {
-            "id": 770407729,
-            "name": "clash-party-linux-2.0.5-arm64.deb.sha256",
+            "id": 909808778,
+            "name": "clash-party-linux-2.0.6-arm64.deb.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "fb431f7178fac5c4b38b81b4ee7f5a75162c65f85c9c79fec1fc824afb053334",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "ac94a4c3478c27e52173eb2a805b088972bb9b18987f6140b9cf01403ab375f6",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.deb.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.deb.sha256"
           },
           {
-            "id": 770407728,
-            "name": "clash-party-linux-2.0.5-arm64.tar.gz",
-            "size": 237681923,
+            "id": 909808792,
+            "name": "clash-party-linux-2.0.6-arm64.tar.gz",
+            "size": 234044895,
             "sizeExact": true,
-            "digest": "f7afd750539299bb081faafc2613ea134669406b437e0ecb011c0f1585f6fb09",
-            "updatedAt": "2026-11-20T04:13:21Z",
+            "digest": "0834f376114f61a885efb5724df690363a5f847f7e0aec9faf258d067843d264",
+            "updatedAt": "2026-12-20T08:54:26Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.tar.gz"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.tar.gz"
           },
           {
-            "id": 770407719,
-            "name": "clash-party-linux-2.0.5-arm64.tar.gz.sha256",
+            "id": 909808783,
+            "name": "clash-party-linux-2.0.6-arm64.tar.gz.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "360ea0481237e4704a6e43ac91ecab2bfc93c50a437998fc5e26d5ef1d64d10a",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "e215f3d49c886efcfa6155532d6d3418d881b50e00e8f0370ba057958ede4627",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-arm64.tar.gz.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-arm64.tar.gz.sha256"
           },
           {
-            "id": 770408646,
-            "name": "clash-party-linux-2.0.5-x64.pkg.tar.zst",
-            "size": 245626266,
+            "id": 909812269,
+            "name": "clash-party-linux-2.0.6-x64.pkg.tar.zst",
+            "size": 244747648,
             "sizeExact": true,
-            "digest": "84d16fd30addd0f6aacbc31540d009b0b0b6986d8413eeec47480d7525e023be",
-            "updatedAt": "2026-11-20T04:13:42Z",
+            "digest": "a5e83a9daf48e0929d88089c720511e86f1c4abaaa8ce2ff825b37220c12dd4b",
+            "updatedAt": "2026-12-20T08:55:28Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.pkg.tar.zst"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.pkg.tar.zst"
           },
           {
-            "id": 770408639,
-            "name": "clash-party-linux-2.0.5-x64.pkg.tar.zst.sha256",
+            "id": 909812255,
+            "name": "clash-party-linux-2.0.6-x64.pkg.tar.zst.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "f7d2b28f77e1cf350c0b5ac2841f7cc0105e0b4771c460dfba432e52c52aac07",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "5a1e7dd271d064c35c3307c22fcb019ace59d6b650c1e064c4f79d87781f0461",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.pkg.tar.zst.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.pkg.tar.zst.sha256"
           },
           {
-            "id": 770408648,
-            "name": "clash-party-linux-2.0.5-x64.tar.gz",
-            "size": 245693770,
+            "id": 909812273,
+            "name": "clash-party-linux-2.0.6-x64.tar.gz",
+            "size": 243150652,
             "sizeExact": true,
-            "digest": "cf61df234356c6c1b918b7c24ada5d4d5b7cab86e792de5bcc074f838cc72d5c",
-            "updatedAt": "2026-11-20T04:13:41Z",
+            "digest": "b8d65f3ed155276421d08144bbfb51d75df7018cf6a522a580bc5ba215e15f1f",
+            "updatedAt": "2026-12-20T08:55:27Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.tar.gz"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.tar.gz"
           },
           {
-            "id": 770408643,
-            "name": "clash-party-linux-2.0.5-x64.tar.gz.sha256",
+            "id": 909812260,
+            "name": "clash-party-linux-2.0.6-x64.tar.gz.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c90c28ce86620dabcab508a85a702cab895c7807ee262b937feea980f553d416",
-            "updatedAt": "2026-11-20T04:13:29Z",
+            "digest": "b73fb91b326552992db0c34b4180a2fac6c996a9a93c370206f0f13e24f9d82b",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x64.tar.gz.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x64.tar.gz.sha256"
           },
           {
-            "id": 770408654,
-            "name": "clash-party-linux-2.0.5-x86_64.rpm",
-            "size": 167849047,
+            "id": 909812266,
+            "name": "clash-party-linux-2.0.6-x86_64.rpm",
+            "size": 171304177,
             "sizeExact": true,
-            "digest": "915b56227533964a153b25b5ca0d4c3300a4f66bb04802ce373f2110dbc1cd5f",
-            "updatedAt": "2026-11-20T04:13:38Z",
+            "digest": "b4ee88b8018ec6c912f90c9e2c416baec66c0dff3d79ee2fdfb958ffee4ce0b2",
+            "updatedAt": "2026-12-20T08:55:25Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x86_64.rpm"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x86_64.rpm"
           },
           {
-            "id": 770408638,
-            "name": "clash-party-linux-2.0.5-x86_64.rpm.sha256",
+            "id": 909812254,
+            "name": "clash-party-linux-2.0.6-x86_64.rpm.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "5316159ec7c8da367e96f70e1b8f52fafde4765548cc4b8ee4b9e364230a6384",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "a01b6e3cf4438f9648372938fcf3e30ab15819c15df514adaded26d607386520",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-linux-2.0.5-x86_64.rpm.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-linux-2.0.6-x86_64.rpm.sha256"
           },
           {
-            "id": 770402586,
-            "name": "clash-party-macos-2.0.5-arm64.pkg",
-            "size": 246082466,
+            "id": 909796423,
+            "name": "clash-party-macos-2.0.6-arm64.pkg",
+            "size": 242487032,
             "sizeExact": true,
-            "digest": "3c2c595d7ac7c3df295da6c32ab6b970d31d2aa9c746b489daabc2851114d080",
-            "updatedAt": "2026-11-20T04:11:32Z",
+            "digest": "ebfdda1ce16f1784c23c35c44f014a09142bb4a64f584bcb1981cf4cd8290840",
+            "updatedAt": "2026-12-20T08:50:36Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-arm64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-arm64.pkg"
           },
           {
-            "id": 770402581,
-            "name": "clash-party-macos-2.0.5-arm64.pkg.sha256",
+            "id": 909796419,
+            "name": "clash-party-macos-2.0.6-arm64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "9558e6e4ba2f753a594828b314fc2d5a3a9385a78ddb26e34d56290feb70e18f",
-            "updatedAt": "2026-11-20T04:11:20Z",
+            "digest": "c208211ba9e110111e057855b5b7da49de8feb72ab7e8838e8e42cd7d2e25f06",
+            "updatedAt": "2026-12-20T08:50:24Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-arm64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-arm64.pkg.sha256"
           },
           {
-            "id": 770404599,
-            "name": "clash-party-macos-2.0.5-x64.pkg",
-            "size": 264392791,
+            "id": 909798443,
+            "name": "clash-party-macos-2.0.6-x64.pkg",
+            "size": 261152321,
             "sizeExact": true,
-            "digest": "c12c59b82191a151df9e16248c2d3033a3c54b188da96b4aa1ba24c16008f2ca",
-            "updatedAt": "2026-11-20T04:12:01Z",
+            "digest": "a6a92500c455d9f9876b94a6f70fa84fd9f2758a59c136270021042ce6683bca",
+            "updatedAt": "2026-12-20T08:51:22Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-x64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-x64.pkg"
           },
           {
-            "id": 770404600,
-            "name": "clash-party-macos-2.0.5-x64.pkg.sha256",
+            "id": 909798441,
+            "name": "clash-party-macos-2.0.6-x64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "96dd61e6cd10cb6804f35e777692cc26503dc13af39ec256b1468573040022ae",
-            "updatedAt": "2026-11-20T04:11:50Z",
+            "digest": "72452720379c1ead2eef8aa3725d7adac33555ce0efab441480cee055bdae5e6",
+            "updatedAt": "2026-12-20T08:51:11Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-macos-2.0.5-x64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-macos-2.0.6-x64.pkg.sha256"
           },
           {
-            "id": 770398466,
-            "name": "clash-party-win7-2.0.5-ia32-portable.7z",
-            "size": 136651449,
+            "id": 909800026,
+            "name": "clash-party-win7-2.0.6-ia32-portable.7z",
+            "size": 136977234,
             "sizeExact": true,
-            "digest": "02385fa3f58be0374bf4a299f6123c03b97513ffca9b746709eb7f8a9b89102e",
-            "updatedAt": "2026-11-20T04:10:00Z",
+            "digest": "c85f75f40db7301dfd5e9243fbc211cdcdd0bf8757b79917effead543ca858f9",
+            "updatedAt": "2026-12-20T08:51:49Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-portable.7z"
           },
           {
-            "id": 770398458,
-            "name": "clash-party-win7-2.0.5-ia32-portable.7z.sha256",
+            "id": 909800022,
+            "name": "clash-party-win7-2.0.6-ia32-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "8861c983a90c864e48060fc56b18acbeafa76176c63b72817eb3535193ba5cc6",
-            "updatedAt": "2026-11-20T04:09:54Z",
+            "digest": "aef31f512284479dcf10344b6a3056442cf27dfea282394de4102fc9ace5b7a9",
+            "updatedAt": "2026-12-20T08:51:43Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-portable.7z.sha256"
           },
           {
-            "id": 770398463,
-            "name": "clash-party-win7-2.0.5-ia32-setup.exe",
-            "size": 164410002,
+            "id": 909800025,
+            "name": "clash-party-win7-2.0.6-ia32-setup.exe",
+            "size": 162950203,
             "sizeExact": true,
-            "digest": "f187451cbe64536b312ae3bd6153c2aa9cc66227b2663811d90246c08f425f9c",
-            "updatedAt": "2026-11-20T04:10:00Z",
+            "digest": "5ca48bef871c3fe58e319a1bf2a025e39b8c4183fea0ea2f2ea03c691dc1b0a2",
+            "updatedAt": "2026-12-20T08:51:50Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-setup.exe"
           },
           {
-            "id": 770398462,
-            "name": "clash-party-win7-2.0.5-ia32-setup.exe.sha256",
+            "id": 909800021,
+            "name": "clash-party-win7-2.0.6-ia32-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "6808e258af95d235362d21d71b26deec84dbd54569cd386dc24f4df7ad9cc9e9",
-            "updatedAt": "2026-11-20T04:09:54Z",
+            "digest": "1ce35dba3e28b75f39dbc3139a7d165c75eea3b86d30f64890adb98884267202",
+            "updatedAt": "2026-12-20T08:51:44Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-ia32-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-ia32-setup.exe.sha256"
           },
           {
-            "id": 770401789,
-            "name": "clash-party-win7-2.0.5-x64-portable.7z",
-            "size": 145605760,
+            "id": 909797928,
+            "name": "clash-party-win7-2.0.6-x64-portable.7z",
+            "size": 146506901,
             "sizeExact": true,
-            "digest": "254a8ef83d68e1980877e068874e6bf40843556a592f2d95eefe470cf2b9aebd",
-            "updatedAt": "2026-11-20T04:11:10Z",
+            "digest": "e3ede321d6d48601da1aecab369912af3100335cbb06497e55598d59fd41c4c6",
+            "updatedAt": "2026-12-20T08:51:03Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-portable.7z"
           },
           {
-            "id": 770401781,
-            "name": "clash-party-win7-2.0.5-x64-portable.7z.sha256",
+            "id": 909797927,
+            "name": "clash-party-win7-2.0.6-x64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "307387fc06aa4b645b344baa6b0983666931a9c05b9f90b7b07efac685a3bc2f",
-            "updatedAt": "2026-11-20T04:11:04Z",
+            "digest": "e464e9a38c95abcb24432c8860f2336cc7affe766cbf1a2cddac7a27cd95bd20",
+            "updatedAt": "2026-12-20T08:50:59Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-portable.7z.sha256"
           },
           {
-            "id": 770401793,
-            "name": "clash-party-win7-2.0.5-x64-setup.exe",
-            "size": 172006822,
+            "id": 909797937,
+            "name": "clash-party-win7-2.0.6-x64-setup.exe",
+            "size": 170615460,
             "sizeExact": true,
-            "digest": "081d02fb094e5cad7f485d982be5449eda22c63cf6454680753da0114f74edb7",
-            "updatedAt": "2026-11-20T04:11:11Z",
+            "digest": "efe9fb22342191bc65e197094932ab7db032fd83544a492f0aecbca02fcb26d4",
+            "updatedAt": "2026-12-20T08:51:04Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-setup.exe"
           },
           {
-            "id": 770401787,
-            "name": "clash-party-win7-2.0.5-x64-setup.exe.sha256",
+            "id": 909797925,
+            "name": "clash-party-win7-2.0.6-x64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "0ace64b7f943acb5b71b11797b773efcb82109de370063b0a577c56a09cd5191",
-            "updatedAt": "2026-11-20T04:11:04Z",
+            "digest": "9c6aade825b77f868c9757e8ba97da3e28343374627492edf7f4f93259d37de0",
+            "updatedAt": "2026-12-20T08:50:59Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-win7-2.0.5-x64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-win7-2.0.6-x64-setup.exe.sha256"
           },
           {
-            "id": 770397611,
-            "name": "clash-party-windows-2.0.5-arm64-portable.7z",
-            "size": 148512834,
+            "id": 909801316,
+            "name": "clash-party-windows-2.0.6-arm64-portable.7z",
+            "size": 148759261,
             "sizeExact": true,
-            "digest": "645d2e9737f1f5fcf8806dad5d2ea855977eb4df5b922a255b2cc7baac4480db",
-            "updatedAt": "2026-11-20T04:09:42Z",
+            "digest": "8087f8ca5e7c4523c09271559480eeaf7a6dce94b99495656460140725887e7a",
+            "updatedAt": "2026-12-20T08:52:13Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-portable.7z"
           },
           {
-            "id": 770397604,
-            "name": "clash-party-windows-2.0.5-arm64-portable.7z.sha256",
+            "id": 909801318,
+            "name": "clash-party-windows-2.0.6-arm64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c5df04a90f60189242b09b56b5ef3718c75966be1d882b5d698919ce2da781f8",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "d593781097c938652ec7e6cd592c4e5ea07943004b76ab947ffe6955f4ad657a",
+            "updatedAt": "2026-12-20T08:52:06Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-portable.7z.sha256"
           },
           {
-            "id": 770397603,
-            "name": "clash-party-windows-2.0.5-arm64-setup.exe",
-            "size": 196768791,
+            "id": 909801313,
+            "name": "clash-party-windows-2.0.6-arm64-setup.exe",
+            "size": 195175323,
             "sizeExact": true,
-            "digest": "168fe8c774aeb850d57a57522d2e47ce56976cc671d87031a62929153f6f333c",
-            "updatedAt": "2026-11-20T04:09:45Z",
+            "digest": "f4ee9728198a57c4103f827331cfb24ec54b8494f29a2d13a01194c34cbaebc3",
+            "updatedAt": "2026-12-20T08:52:14Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-setup.exe"
           },
           {
-            "id": 770397602,
-            "name": "clash-party-windows-2.0.5-arm64-setup.exe.sha256",
+            "id": 909801312,
+            "name": "clash-party-windows-2.0.6-arm64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "5ca9e740008bbe846d4baf8a408c56417a4520f14a69a7763bf55329c7d681f4",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "1a67b43a7d05026081454e9e436557aaf8d5c4b405bd71d9f3a2c1304a926dcf",
+            "updatedAt": "2026-12-20T08:52:06Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-arm64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-arm64-setup.exe.sha256"
           },
           {
-            "id": 770401940,
-            "name": "clash-party-windows-2.0.5-ia32-portable.7z",
-            "size": 159896008,
+            "id": 909794561,
+            "name": "clash-party-windows-2.0.6-ia32-portable.7z",
+            "size": 160202353,
             "sizeExact": true,
-            "digest": "6bd93fee9741cb12f5dace0809973aefd952297f8dc2497563cbd22ed96a11d7",
-            "updatedAt": "2026-11-20T04:11:15Z",
+            "digest": "5eee5a5f98ad8bd48a9aeac2b623745bc0250059a24c8bdbad584aec412b8189",
+            "updatedAt": "2026-12-20T08:49:56Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-portable.7z"
           },
           {
-            "id": 770401946,
-            "name": "clash-party-windows-2.0.5-ia32-portable.7z.sha256",
+            "id": 909794549,
+            "name": "clash-party-windows-2.0.6-ia32-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "214ac6037c83d47a7ea94e9bef1e5795eb09448712ba5e372fa7d11a8e3442f8",
-            "updatedAt": "2026-11-20T04:11:05Z",
+            "digest": "2259d4114cc997d8c4f72a06d7edf9e345e393978ebed23a46456e5643bd77f5",
+            "updatedAt": "2026-12-20T08:49:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-portable.7z.sha256"
           },
           {
-            "id": 770401938,
-            "name": "clash-party-windows-2.0.5-ia32-setup.exe",
-            "size": 192570040,
+            "id": 909794562,
+            "name": "clash-party-windows-2.0.6-ia32-setup.exe",
+            "size": 191225719,
             "sizeExact": true,
-            "digest": "1f396b5f9c1e98706c3672fefe643b083447453dbac8f636e128726f2a2bc908",
-            "updatedAt": "2026-11-20T04:11:16Z",
+            "digest": "7632d9f3385941fc507be932defc4b6cd225fc6ce9cce85c144d39c34ac7784e",
+            "updatedAt": "2026-12-20T08:49:57Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-setup.exe"
           },
           {
-            "id": 770401942,
-            "name": "clash-party-windows-2.0.5-ia32-setup.exe.sha256",
+            "id": 909794552,
+            "name": "clash-party-windows-2.0.6-ia32-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c7636fc1ae57cc5fd323aecc8e4082a2aa27eded196d5b8d8343ed2518aee0ef",
-            "updatedAt": "2026-11-20T04:11:05Z",
+            "digest": "9755a800032c6493323387a83d29786f0704b4f783eeabe30b20dd2fbe54530c",
+            "updatedAt": "2026-12-20T08:49:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-ia32-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-ia32-setup.exe.sha256"
           },
           {
-            "id": 770405664,
-            "name": "clash-party-windows-2.0.5-x64-portable.7z",
-            "size": 177057188,
+            "id": 909805697,
+            "name": "clash-party-windows-2.0.6-x64-portable.7z",
+            "size": 178010880,
             "sizeExact": true,
-            "digest": "1d06b90dcf7bfd0e75dd97392629e68fc96b3096f1213b4c37cc943d82e666f2",
-            "updatedAt": "2026-11-20T04:12:22Z",
+            "digest": "4e88c2d0aef548eef74c902992deb647436ec6a3711e27f5bc1205b384f518df",
+            "updatedAt": "2026-12-20T08:53:23Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-portable.7z"
           },
           {
-            "id": 770405646,
-            "name": "clash-party-windows-2.0.5-x64-portable.7z.sha256",
+            "id": 909805696,
+            "name": "clash-party-windows-2.0.6-x64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "ce53af1896631ecd5af50948be371e4bcaf72afa2803adac084a39c21730bf05",
-            "updatedAt": "2026-11-20T04:12:14Z",
+            "digest": "30ca5a408660a7c215607132ab8248b0aa34727d4e8ae5ef02fce4bc9d763fad",
+            "updatedAt": "2026-12-20T08:53:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-portable.7z.sha256"
           },
           {
-            "id": 770405644,
-            "name": "clash-party-windows-2.0.5-x64-setup.exe",
-            "size": 209864254,
+            "id": 909805692,
+            "name": "clash-party-windows-2.0.6-x64-setup.exe",
+            "size": 208676899,
             "sizeExact": true,
-            "digest": "f496eb22f3af1f65e99b447b25d287d3e95d31e7838c4d6e3c3475b41f79c48c",
-            "updatedAt": "2026-11-20T04:12:23Z",
+            "digest": "6ae9dada62538ab3f0e2f71c937bc957def48f3c60d72867f500b4599bd804f1",
+            "updatedAt": "2026-12-20T08:53:23Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-setup.exe"
           },
           {
-            "id": 770405654,
-            "name": "clash-party-windows-2.0.5-x64-setup.exe.sha256",
+            "id": 909805693,
+            "name": "clash-party-windows-2.0.6-x64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "f5ea8c115beccd5b1d02d73474b0562cd79eff56383b3c037e881a24cdcde130",
-            "updatedAt": "2026-11-20T04:12:14Z",
+            "digest": "a0eb251028344d8f44e6a7e588354bba42b0e4fd23b3fac8e49cd2582efec1bd",
+            "updatedAt": "2026-12-20T08:53:15Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/clash-party-windows-2.0.5-x64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/clash-party-windows-2.0.6-x64-setup.exe.sha256"
           },
           {
-            "id": 770411655,
+            "id": 909817497,
             "name": "latest.yml",
-            "size": 1900,
+            "size": 2009,
             "sizeExact": true,
-            "digest": "ebaa0ebc6661e33eaed208f4a643b0592dd8d31efcbabb612edcbb2acdc6cb9d",
-            "updatedAt": "2026-11-20T04:14:30Z",
+            "digest": "48a12a2c6b1b8d459ebb5fb94f5ac6895c42fd47bede0b44880b6d70157f2bfe",
+            "updatedAt": "2026-12-20T08:56:52Z",
             "contentType": "text/yaml",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/latest.yml"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/latest.yml"
           },
           {
-            "id": 770397620,
-            "name": "mihomo-party-catalina-2.0.5-arm64.pkg",
-            "size": 222472089,
+            "id": 909797148,
+            "name": "mihomo-party-catalina-2.0.6-arm64.pkg",
+            "size": 218694609,
             "sizeExact": true,
-            "digest": "59a34a0edaea7b8177cfab3f2d0afceb8cacd25631c440511948d0a236055541",
-            "updatedAt": "2026-11-20T04:09:50Z",
+            "digest": "db9f567a4f165a7eeb3af64e8cf367c2cdfdf0c5d7394eadf7dad6e8b871e2ff",
+            "updatedAt": "2026-12-20T08:50:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-catalina-2.0.5-arm64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-catalina-2.0.6-arm64.pkg"
           },
           {
-            "id": 770397617,
-            "name": "mihomo-party-catalina-2.0.5-arm64.pkg.sha256",
+            "id": 909797147,
+            "name": "mihomo-party-catalina-2.0.6-arm64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "74a5bcdb6f1e41e527b97161a1eaf4e7a2fb8308d28d6fd412ad26b7c6e6b8eb",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "753eeaca08e6e630bf1858f10a847353f846aeb29db19c292895e18fcadb85a5",
+            "updatedAt": "2026-12-20T08:50:40Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-catalina-2.0.5-arm64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-catalina-2.0.6-arm64.pkg.sha256"
           },
           {
-            "id": 770398994,
-            "name": "mihomo-party-catalina-2.0.5-x64.pkg",
-            "size": 240715320,
+            "id": 909798321,
+            "name": "mihomo-party-catalina-2.0.6-x64.pkg",
+            "size": 237209739,
             "sizeExact": true,
-            "digest": "be18e15b905ddfac0f8c22fe266ccd74e28e6cb71e8b9f930f904b547a38535e",
-            "updatedAt": "2026-11-20T04:10:18Z",
+            "digest": "1b89134726617f50525a8d9a61f54e386451441dd2e8f2ec356d7e4a7595d851",
+            "updatedAt": "2026-12-20T08:51:19Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-catalina-2.0.5-x64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-catalina-2.0.6-x64.pkg"
           },
           {
-            "id": 770398989,
-            "name": "mihomo-party-catalina-2.0.5-x64.pkg.sha256",
+            "id": 909798322,
+            "name": "mihomo-party-catalina-2.0.6-x64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "b7b785ad854c146f6d117c54c652cd2625aa9df1eb0d502d3c5395d5a3e36ad9",
-            "updatedAt": "2026-11-20T04:10:06Z",
+            "digest": "740cfe6c58738e8122eced7147285f2c0fc37fa4169277f02a9a1c1d82ed793f",
+            "updatedAt": "2026-12-20T08:51:08Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-catalina-2.0.5-x64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-catalina-2.0.6-x64.pkg.sha256"
           },
           {
-            "id": 770407731,
-            "name": "mihomo-party-linux-2.0.5-aarch64.pkg.tar.zst",
-            "size": 237754982,
+            "id": 909808793,
+            "name": "mihomo-party-linux-2.0.6-aarch64.pkg.tar.zst",
+            "size": 235646974,
             "sizeExact": true,
-            "digest": "53844030146df774acc22751fcee56aa2a013bdd13cc20688feec3396fdf3f81",
-            "updatedAt": "2026-11-20T04:13:21Z",
+            "digest": "3cd4ffecef08dd2ce0545ff7094c36503f9b8d3ebaa1c0935987d29bf4ab0a8f",
+            "updatedAt": "2026-12-20T08:54:26Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-aarch64.pkg.tar.zst"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-aarch64.pkg.tar.zst"
           },
           {
-            "id": 770407730,
-            "name": "mihomo-party-linux-2.0.5-aarch64.pkg.tar.zst.sha256",
+            "id": 909808776,
+            "name": "mihomo-party-linux-2.0.6-aarch64.pkg.tar.zst.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "fe02324ae875fb12efd82fea16c521bdadeb7132720e0d6a877494aaf0a06234",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "b1e07dace90d6244af7637f5fd7fb241983d878d41057eb33661baa1b1663742",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-aarch64.pkg.tar.zst.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-aarch64.pkg.tar.zst.sha256"
           },
           {
-            "id": 770407733,
-            "name": "mihomo-party-linux-2.0.5-aarch64.rpm",
-            "size": 155581235,
+            "id": 909808785,
+            "name": "mihomo-party-linux-2.0.6-aarch64.rpm",
+            "size": 153191569,
             "sizeExact": true,
-            "digest": "2c8bfd0ed262570f8b723914a45a3c4f456be32ffb5cccf18890661153b98ea1",
-            "updatedAt": "2026-11-20T04:13:15Z",
+            "digest": "e3d82e36f25295a944686002bab185161ab913be2fa7c05e67de0c7b782b083a",
+            "updatedAt": "2026-12-20T08:54:23Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-aarch64.rpm"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-aarch64.rpm"
           },
           {
-            "id": 770407713,
-            "name": "mihomo-party-linux-2.0.5-aarch64.rpm.sha256",
+            "id": 909808773,
+            "name": "mihomo-party-linux-2.0.6-aarch64.rpm.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c32bc859e1d47e4def1bb037536a51b00d725005ab8ec3bec189cd477b6fdb1e",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "042ff16ad3899bc2b55bfd724cc8a606cf818f0e5f614127de6e751f21282bdd",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-aarch64.rpm.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-aarch64.rpm.sha256"
           },
           {
-            "id": 770408651,
-            "name": "mihomo-party-linux-2.0.5-amd64.deb",
-            "size": 204913880,
+            "id": 909812257,
+            "name": "mihomo-party-linux-2.0.6-amd64.deb",
+            "size": 204393024,
             "sizeExact": true,
-            "digest": "277a9cd9d41c946dc1a1b52231a6b32d88fd874d041371518f7da02874b4cdc6",
-            "updatedAt": "2026-11-20T04:13:39Z",
+            "digest": "fa193b553f90bc1d547db0c5cd4c8cd44f47f234e63c37b20ad769788b18901d",
+            "updatedAt": "2026-12-20T08:55:45Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-amd64.deb"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-amd64.deb"
           },
           {
-            "id": 770408636,
-            "name": "mihomo-party-linux-2.0.5-amd64.deb.sha256",
+            "id": 909812261,
+            "name": "mihomo-party-linux-2.0.6-amd64.deb.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "a0eccd6abaa98f75a6994379276c40002d85f7fba6e99a11e8c5d52a5dc79ae7",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "7a6d904717bdf8bd38c892c9fc994d2ad99ba27161e94832bc545023265eda7f",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-amd64.deb.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-amd64.deb.sha256"
           },
           {
-            "id": 770407720,
-            "name": "mihomo-party-linux-2.0.5-arm64.deb",
-            "size": 190623596,
+            "id": 909808789,
+            "name": "mihomo-party-linux-2.0.6-arm64.deb",
+            "size": 188934532,
             "sizeExact": true,
-            "digest": "e82979aff40897c864f477e1c095017c19f411213ea63491a28310207c807268",
-            "updatedAt": "2026-11-20T04:13:18Z",
+            "digest": "6414c3cde0c422ac09be8671eb62b72ff078cd715a54f151b894940cda7cdaff",
+            "updatedAt": "2026-12-20T08:54:25Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-arm64.deb"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-arm64.deb"
           },
           {
-            "id": 770407714,
-            "name": "mihomo-party-linux-2.0.5-arm64.deb.sha256",
+            "id": 909808777,
+            "name": "mihomo-party-linux-2.0.6-arm64.deb.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "fb431f7178fac5c4b38b81b4ee7f5a75162c65f85c9c79fec1fc824afb053334",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "ac94a4c3478c27e52173eb2a805b088972bb9b18987f6140b9cf01403ab375f6",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-arm64.deb.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-arm64.deb.sha256"
           },
           {
-            "id": 770407725,
-            "name": "mihomo-party-linux-2.0.5-arm64.tar.gz",
-            "size": 237681923,
+            "id": 909808795,
+            "name": "mihomo-party-linux-2.0.6-arm64.tar.gz",
+            "size": 234044895,
             "sizeExact": true,
-            "digest": "f7afd750539299bb081faafc2613ea134669406b437e0ecb011c0f1585f6fb09",
-            "updatedAt": "2026-11-20T04:13:20Z",
+            "digest": "0834f376114f61a885efb5724df690363a5f847f7e0aec9faf258d067843d264",
+            "updatedAt": "2026-12-20T08:54:28Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-arm64.tar.gz"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-arm64.tar.gz"
           },
           {
-            "id": 770407727,
-            "name": "mihomo-party-linux-2.0.5-arm64.tar.gz.sha256",
+            "id": 909808779,
+            "name": "mihomo-party-linux-2.0.6-arm64.tar.gz.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "360ea0481237e4704a6e43ac91ecab2bfc93c50a437998fc5e26d5ef1d64d10a",
-            "updatedAt": "2026-11-20T04:13:06Z",
+            "digest": "e215f3d49c886efcfa6155532d6d3418d881b50e00e8f0370ba057958ede4627",
+            "updatedAt": "2026-12-20T08:54:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-arm64.tar.gz.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-arm64.tar.gz.sha256"
           },
           {
-            "id": 770408653,
-            "name": "mihomo-party-linux-2.0.5-x64.pkg.tar.zst",
-            "size": 245626266,
+            "id": 909812267,
+            "name": "mihomo-party-linux-2.0.6-x64.pkg.tar.zst",
+            "size": 244747648,
             "sizeExact": true,
-            "digest": "84d16fd30addd0f6aacbc31540d009b0b0b6986d8413eeec47480d7525e023be",
-            "updatedAt": "2026-11-20T04:13:41Z",
+            "digest": "a5e83a9daf48e0929d88089c720511e86f1c4abaaa8ce2ff825b37220c12dd4b",
+            "updatedAt": "2026-12-20T08:55:28Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x64.pkg.tar.zst"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x64.pkg.tar.zst"
           },
           {
-            "id": 770408640,
-            "name": "mihomo-party-linux-2.0.5-x64.pkg.tar.zst.sha256",
+            "id": 909812256,
+            "name": "mihomo-party-linux-2.0.6-x64.pkg.tar.zst.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "f7d2b28f77e1cf350c0b5ac2841f7cc0105e0b4771c460dfba432e52c52aac07",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "5a1e7dd271d064c35c3307c22fcb019ace59d6b650c1e064c4f79d87781f0461",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x64.pkg.tar.zst.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x64.pkg.tar.zst.sha256"
           },
           {
-            "id": 770408650,
-            "name": "mihomo-party-linux-2.0.5-x64.tar.gz",
-            "size": 245693770,
+            "id": 909812270,
+            "name": "mihomo-party-linux-2.0.6-x64.tar.gz",
+            "size": 243150652,
             "sizeExact": true,
-            "digest": "cf61df234356c6c1b918b7c24ada5d4d5b7cab86e792de5bcc074f838cc72d5c",
-            "updatedAt": "2026-11-20T04:13:42Z",
+            "digest": "b8d65f3ed155276421d08144bbfb51d75df7018cf6a522a580bc5ba215e15f1f",
+            "updatedAt": "2026-12-20T08:55:28Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x64.tar.gz"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x64.tar.gz"
           },
           {
-            "id": 770408642,
-            "name": "mihomo-party-linux-2.0.5-x64.tar.gz.sha256",
+            "id": 909812258,
+            "name": "mihomo-party-linux-2.0.6-x64.tar.gz.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c90c28ce86620dabcab508a85a702cab895c7807ee262b937feea980f553d416",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "b73fb91b326552992db0c34b4180a2fac6c996a9a93c370206f0f13e24f9d82b",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x64.tar.gz.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x64.tar.gz.sha256"
           },
           {
-            "id": 770408647,
-            "name": "mihomo-party-linux-2.0.5-x86_64.rpm",
-            "size": 167849047,
+            "id": 909812268,
+            "name": "mihomo-party-linux-2.0.6-x86_64.rpm",
+            "size": 171304177,
             "sizeExact": true,
-            "digest": "915b56227533964a153b25b5ca0d4c3300a4f66bb04802ce373f2110dbc1cd5f",
-            "updatedAt": "2026-11-20T04:13:40Z",
+            "digest": "b4ee88b8018ec6c912f90c9e2c416baec66c0dff3d79ee2fdfb958ffee4ce0b2",
+            "updatedAt": "2026-12-20T08:55:25Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x86_64.rpm"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x86_64.rpm"
           },
           {
-            "id": 770408645,
-            "name": "mihomo-party-linux-2.0.5-x86_64.rpm.sha256",
+            "id": 909812259,
+            "name": "mihomo-party-linux-2.0.6-x86_64.rpm.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "5316159ec7c8da367e96f70e1b8f52fafde4765548cc4b8ee4b9e364230a6384",
-            "updatedAt": "2026-11-20T04:13:28Z",
+            "digest": "a01b6e3cf4438f9648372938fcf3e30ab15819c15df514adaded26d607386520",
+            "updatedAt": "2026-12-20T08:55:17Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-linux-2.0.5-x86_64.rpm.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x86_64.rpm.sha256"
           },
           {
-            "id": 770402583,
-            "name": "mihomo-party-macos-2.0.5-arm64.pkg",
-            "size": 246082466,
+            "id": 909796422,
+            "name": "mihomo-party-macos-2.0.6-arm64.pkg",
+            "size": 242487032,
             "sizeExact": true,
-            "digest": "3c2c595d7ac7c3df295da6c32ab6b970d31d2aa9c746b489daabc2851114d080",
-            "updatedAt": "2026-11-20T04:11:30Z",
+            "digest": "ebfdda1ce16f1784c23c35c44f014a09142bb4a64f584bcb1981cf4cd8290840",
+            "updatedAt": "2026-12-20T08:50:36Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-macos-2.0.5-arm64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-macos-2.0.6-arm64.pkg"
           },
           {
-            "id": 770402590,
-            "name": "mihomo-party-macos-2.0.5-arm64.pkg.sha256",
+            "id": 909796418,
+            "name": "mihomo-party-macos-2.0.6-arm64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "9558e6e4ba2f753a594828b314fc2d5a3a9385a78ddb26e34d56290feb70e18f",
-            "updatedAt": "2026-11-20T04:11:20Z",
+            "digest": "c208211ba9e110111e057855b5b7da49de8feb72ab7e8838e8e42cd7d2e25f06",
+            "updatedAt": "2026-12-20T08:50:24Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-macos-2.0.5-arm64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-macos-2.0.6-arm64.pkg.sha256"
           },
           {
-            "id": 770404593,
-            "name": "mihomo-party-macos-2.0.5-x64.pkg",
-            "size": 264392791,
+            "id": 909798444,
+            "name": "mihomo-party-macos-2.0.6-x64.pkg",
+            "size": 261152321,
             "sizeExact": true,
-            "digest": "c12c59b82191a151df9e16248c2d3033a3c54b188da96b4aa1ba24c16008f2ca",
-            "updatedAt": "2026-11-20T04:12:03Z",
+            "digest": "a6a92500c455d9f9876b94a6f70fa84fd9f2758a59c136270021042ce6683bca",
+            "updatedAt": "2026-12-20T08:51:22Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-macos-2.0.5-x64.pkg"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-macos-2.0.6-x64.pkg"
           },
           {
-            "id": 770404594,
-            "name": "mihomo-party-macos-2.0.5-x64.pkg.sha256",
+            "id": 909798442,
+            "name": "mihomo-party-macos-2.0.6-x64.pkg.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "96dd61e6cd10cb6804f35e777692cc26503dc13af39ec256b1468573040022ae",
-            "updatedAt": "2026-11-20T04:11:50Z",
+            "digest": "72452720379c1ead2eef8aa3725d7adac33555ce0efab441480cee055bdae5e6",
+            "updatedAt": "2026-12-20T08:51:11Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-macos-2.0.5-x64.pkg.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-macos-2.0.6-x64.pkg.sha256"
           },
           {
-            "id": 770398465,
-            "name": "mihomo-party-win7-2.0.5-ia32-portable.7z",
-            "size": 136651449,
+            "id": 909800024,
+            "name": "mihomo-party-win7-2.0.6-ia32-portable.7z",
+            "size": 136977234,
             "sizeExact": true,
-            "digest": "02385fa3f58be0374bf4a299f6123c03b97513ffca9b746709eb7f8a9b89102e",
-            "updatedAt": "2026-11-20T04:09:59Z",
+            "digest": "c85f75f40db7301dfd5e9243fbc211cdcdd0bf8757b79917effead543ca858f9",
+            "updatedAt": "2026-12-20T08:51:49Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-ia32-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-ia32-portable.7z"
           },
           {
-            "id": 770398459,
-            "name": "mihomo-party-win7-2.0.5-ia32-portable.7z.sha256",
+            "id": 909800020,
+            "name": "mihomo-party-win7-2.0.6-ia32-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "8861c983a90c864e48060fc56b18acbeafa76176c63b72817eb3535193ba5cc6",
-            "updatedAt": "2026-11-20T04:09:54Z",
+            "digest": "aef31f512284479dcf10344b6a3056442cf27dfea282394de4102fc9ace5b7a9",
+            "updatedAt": "2026-12-20T08:51:43Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-ia32-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-ia32-portable.7z.sha256"
           },
           {
-            "id": 770398461,
-            "name": "mihomo-party-win7-2.0.5-ia32-setup.exe",
-            "size": 164410002,
+            "id": 909800028,
+            "name": "mihomo-party-win7-2.0.6-ia32-setup.exe",
+            "size": 162950203,
             "sizeExact": true,
-            "digest": "f187451cbe64536b312ae3bd6153c2aa9cc66227b2663811d90246c08f425f9c",
-            "updatedAt": "2026-11-20T04:10:00Z",
+            "digest": "5ca48bef871c3fe58e319a1bf2a025e39b8c4183fea0ea2f2ea03c691dc1b0a2",
+            "updatedAt": "2026-12-20T08:51:50Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-ia32-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-ia32-setup.exe"
           },
           {
-            "id": 770398460,
-            "name": "mihomo-party-win7-2.0.5-ia32-setup.exe.sha256",
+            "id": 909800023,
+            "name": "mihomo-party-win7-2.0.6-ia32-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "6808e258af95d235362d21d71b26deec84dbd54569cd386dc24f4df7ad9cc9e9",
-            "updatedAt": "2026-11-20T04:09:54Z",
+            "digest": "1ce35dba3e28b75f39dbc3139a7d165c75eea3b86d30f64890adb98884267202",
+            "updatedAt": "2026-12-20T08:51:44Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-ia32-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-ia32-setup.exe.sha256"
           },
           {
-            "id": 770401786,
-            "name": "mihomo-party-win7-2.0.5-x64-portable.7z",
-            "size": 145605760,
+            "id": 909797930,
+            "name": "mihomo-party-win7-2.0.6-x64-portable.7z",
+            "size": 146506901,
             "sizeExact": true,
-            "digest": "254a8ef83d68e1980877e068874e6bf40843556a592f2d95eefe470cf2b9aebd",
-            "updatedAt": "2026-11-20T04:11:10Z",
+            "digest": "e3ede321d6d48601da1aecab369912af3100335cbb06497e55598d59fd41c4c6",
+            "updatedAt": "2026-12-20T08:51:04Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-x64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-x64-portable.7z"
           },
           {
-            "id": 770401788,
-            "name": "mihomo-party-win7-2.0.5-x64-portable.7z.sha256",
+            "id": 909797936,
+            "name": "mihomo-party-win7-2.0.6-x64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "307387fc06aa4b645b344baa6b0983666931a9c05b9f90b7b07efac685a3bc2f",
-            "updatedAt": "2026-11-20T04:11:04Z",
+            "digest": "e464e9a38c95abcb24432c8860f2336cc7affe766cbf1a2cddac7a27cd95bd20",
+            "updatedAt": "2026-12-20T08:50:59Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-x64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-x64-portable.7z.sha256"
           },
           {
-            "id": 770401790,
-            "name": "mihomo-party-win7-2.0.5-x64-setup.exe",
-            "size": 172006822,
+            "id": 909797929,
+            "name": "mihomo-party-win7-2.0.6-x64-setup.exe",
+            "size": 170615460,
             "sizeExact": true,
-            "digest": "081d02fb094e5cad7f485d982be5449eda22c63cf6454680753da0114f74edb7",
-            "updatedAt": "2026-11-20T04:11:10Z",
+            "digest": "efe9fb22342191bc65e197094932ab7db032fd83544a492f0aecbca02fcb26d4",
+            "updatedAt": "2026-12-20T08:51:05Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-x64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-x64-setup.exe"
           },
           {
-            "id": 770401782,
-            "name": "mihomo-party-win7-2.0.5-x64-setup.exe.sha256",
+            "id": 909797931,
+            "name": "mihomo-party-win7-2.0.6-x64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "0ace64b7f943acb5b71b11797b773efcb82109de370063b0a577c56a09cd5191",
-            "updatedAt": "2026-11-20T04:11:04Z",
+            "digest": "9c6aade825b77f868c9757e8ba97da3e28343374627492edf7f4f93259d37de0",
+            "updatedAt": "2026-12-20T08:50:59Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-win7-2.0.5-x64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-win7-2.0.6-x64-setup.exe.sha256"
           },
           {
-            "id": 770397606,
-            "name": "mihomo-party-windows-2.0.5-arm64-portable.7z",
-            "size": 148512834,
+            "id": 909801320,
+            "name": "mihomo-party-windows-2.0.6-arm64-portable.7z",
+            "size": 148759261,
             "sizeExact": true,
-            "digest": "645d2e9737f1f5fcf8806dad5d2ea855977eb4df5b922a255b2cc7baac4480db",
-            "updatedAt": "2026-11-20T04:09:42Z",
+            "digest": "8087f8ca5e7c4523c09271559480eeaf7a6dce94b99495656460140725887e7a",
+            "updatedAt": "2026-12-20T08:52:13Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-arm64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-arm64-portable.7z"
           },
           {
-            "id": 770397607,
-            "name": "mihomo-party-windows-2.0.5-arm64-portable.7z.sha256",
+            "id": 909801311,
+            "name": "mihomo-party-windows-2.0.6-arm64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c5df04a90f60189242b09b56b5ef3718c75966be1d882b5d698919ce2da781f8",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "d593781097c938652ec7e6cd592c4e5ea07943004b76ab947ffe6955f4ad657a",
+            "updatedAt": "2026-12-20T08:52:06Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-arm64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-arm64-portable.7z.sha256"
           },
           {
-            "id": 770397605,
-            "name": "mihomo-party-windows-2.0.5-arm64-setup.exe",
-            "size": 196768791,
+            "id": 909801315,
+            "name": "mihomo-party-windows-2.0.6-arm64-setup.exe",
+            "size": 195175323,
             "sizeExact": true,
-            "digest": "168fe8c774aeb850d57a57522d2e47ce56976cc671d87031a62929153f6f333c",
-            "updatedAt": "2026-11-20T04:09:45Z",
+            "digest": "f4ee9728198a57c4103f827331cfb24ec54b8494f29a2d13a01194c34cbaebc3",
+            "updatedAt": "2026-12-20T08:52:16Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-arm64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-arm64-setup.exe"
           },
           {
-            "id": 770397608,
-            "name": "mihomo-party-windows-2.0.5-arm64-setup.exe.sha256",
+            "id": 909801317,
+            "name": "mihomo-party-windows-2.0.6-arm64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "5ca9e740008bbe846d4baf8a408c56417a4520f14a69a7763bf55329c7d681f4",
-            "updatedAt": "2026-11-20T04:09:38Z",
+            "digest": "1a67b43a7d05026081454e9e436557aaf8d5c4b405bd71d9f3a2c1304a926dcf",
+            "updatedAt": "2026-12-20T08:52:06Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-arm64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-arm64-setup.exe.sha256"
           },
           {
-            "id": 770401939,
-            "name": "mihomo-party-windows-2.0.5-ia32-portable.7z",
-            "size": 159896008,
+            "id": 909794560,
+            "name": "mihomo-party-windows-2.0.6-ia32-portable.7z",
+            "size": 160202353,
             "sizeExact": true,
-            "digest": "6bd93fee9741cb12f5dace0809973aefd952297f8dc2497563cbd22ed96a11d7",
-            "updatedAt": "2026-11-20T04:11:14Z",
+            "digest": "5eee5a5f98ad8bd48a9aeac2b623745bc0250059a24c8bdbad584aec412b8189",
+            "updatedAt": "2026-12-20T08:49:56Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-ia32-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-ia32-portable.7z"
           },
           {
-            "id": 770401945,
-            "name": "mihomo-party-windows-2.0.5-ia32-portable.7z.sha256",
+            "id": 909794551,
+            "name": "mihomo-party-windows-2.0.6-ia32-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "214ac6037c83d47a7ea94e9bef1e5795eb09448712ba5e372fa7d11a8e3442f8",
-            "updatedAt": "2026-11-20T04:11:05Z",
+            "digest": "2259d4114cc997d8c4f72a06d7edf9e345e393978ebed23a46456e5643bd77f5",
+            "updatedAt": "2026-12-20T08:49:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-ia32-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-ia32-portable.7z.sha256"
           },
           {
-            "id": 770401950,
-            "name": "mihomo-party-windows-2.0.5-ia32-setup.exe",
-            "size": 192570040,
+            "id": 909794557,
+            "name": "mihomo-party-windows-2.0.6-ia32-setup.exe",
+            "size": 191225719,
             "sizeExact": true,
-            "digest": "1f396b5f9c1e98706c3672fefe643b083447453dbac8f636e128726f2a2bc908",
-            "updatedAt": "2026-11-20T04:11:16Z",
+            "digest": "7632d9f3385941fc507be932defc4b6cd225fc6ce9cce85c144d39c34ac7784e",
+            "updatedAt": "2026-12-20T08:49:57Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-ia32-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-ia32-setup.exe"
           },
           {
-            "id": 770401936,
-            "name": "mihomo-party-windows-2.0.5-ia32-setup.exe.sha256",
+            "id": 909794550,
+            "name": "mihomo-party-windows-2.0.6-ia32-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "c7636fc1ae57cc5fd323aecc8e4082a2aa27eded196d5b8d8343ed2518aee0ef",
-            "updatedAt": "2026-11-20T04:11:05Z",
+            "digest": "9755a800032c6493323387a83d29786f0704b4f783eeabe30b20dd2fbe54530c",
+            "updatedAt": "2026-12-20T08:49:50Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-ia32-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-ia32-setup.exe.sha256"
           },
           {
-            "id": 770405665,
-            "name": "mihomo-party-windows-2.0.5-x64-portable.7z",
-            "size": 177057188,
+            "id": 909805695,
+            "name": "mihomo-party-windows-2.0.6-x64-portable.7z",
+            "size": 178010880,
             "sizeExact": true,
-            "digest": "1d06b90dcf7bfd0e75dd97392629e68fc96b3096f1213b4c37cc943d82e666f2",
-            "updatedAt": "2026-11-20T04:12:22Z",
+            "digest": "4e88c2d0aef548eef74c902992deb647436ec6a3711e27f5bc1205b384f518df",
+            "updatedAt": "2026-12-20T08:53:22Z",
             "contentType": "application/x-7z-compressed",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-x64-portable.7z"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-x64-portable.7z"
           },
           {
-            "id": 770405642,
-            "name": "mihomo-party-windows-2.0.5-x64-portable.7z.sha256",
+            "id": 909805691,
+            "name": "mihomo-party-windows-2.0.6-x64-portable.7z.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "ce53af1896631ecd5af50948be371e4bcaf72afa2803adac084a39c21730bf05",
-            "updatedAt": "2026-11-20T04:12:14Z",
+            "digest": "30ca5a408660a7c215607132ab8248b0aa34727d4e8ae5ef02fce4bc9d763fad",
+            "updatedAt": "2026-12-20T08:53:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-x64-portable.7z.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-x64-portable.7z.sha256"
           },
           {
-            "id": 770405655,
-            "name": "mihomo-party-windows-2.0.5-x64-setup.exe",
-            "size": 209864254,
+            "id": 909805700,
+            "name": "mihomo-party-windows-2.0.6-x64-setup.exe",
+            "size": 208676899,
             "sizeExact": true,
-            "digest": "f496eb22f3af1f65e99b447b25d287d3e95d31e7838c4d6e3c3475b41f79c48c",
-            "updatedAt": "2026-11-20T04:12:27Z",
+            "digest": "6ae9dada62538ab3f0e2f71c937bc957def48f3c60d72867f500b4599bd804f1",
+            "updatedAt": "2026-12-20T08:53:23Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-x64-setup.exe"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-x64-setup.exe"
           },
           {
-            "id": 770405643,
-            "name": "mihomo-party-windows-2.0.5-x64-setup.exe.sha256",
+            "id": 909805694,
+            "name": "mihomo-party-windows-2.0.6-x64-setup.exe.sha256",
             "size": 64,
             "sizeExact": true,
-            "digest": "f5ea8c115beccd5b1d02d73474b0562cd79eff56383b3c037e881a24cdcde130",
-            "updatedAt": "2026-11-20T04:12:14Z",
+            "digest": "a0eb251028344d8f44e6a7e588354bba42b0e4fd23b3fac8e49cd2582efec1bd",
+            "updatedAt": "2026-12-20T08:53:16Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.5/mihomo-party-windows-2.0.5-x64-setup.exe.sha256"
+            "url": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-x64-setup.exe.sha256"
           }
         ]
       },
@@ -1441,12 +1441,12 @@
       "lastSyncedAt": "2026-11-07T16:01:43.452Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-11-20T08:25:10.779Z"
+      "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"daaff90e3038a62efcce3886fc3e3af54080a059fd7013305f7796496f9b32d7\"",
-      "lastCheckedAt": "2026-12-20T04:46:32.388Z",
-      "lastCheckOkAt": "2026-12-20T04:46:32.388Z",
+      "etag": "W/\"9889fb362aef3fd663c5f870b1becd1ab5091bfa70a05fd99d3b6d01c960bc65\"",
+      "lastCheckedAt": "2026-12-20T10:26:46.548Z",
+      "lastCheckOkAt": "2026-12-20T10:26:46.548Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1845,9 +1845,9 @@
       "lastChangeAt": "2026-12-15T13:02:15.408Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"9cafac396f4c31b403c0ade0558780d1518eed3432998a3435a42294f4e2346b\"",
-      "lastCheckedAt": "2026-12-20T04:46:32.930Z",
-      "lastCheckOkAt": "2026-12-20T04:46:32.930Z",
+      "etag": "W/\"91cc2ae84d98b5d6d7868f6e641c405e8a0f8de6004d76d7288abac6c5f5f60d\"",
+      "lastCheckedAt": "2026-12-20T10:26:47.081Z",
+      "lastCheckOkAt": "2026-12-20T10:26:47.081Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2422,9 +2422,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"9dad1a0eee33ad032ca99189f7fdb14397f14a7e46b5076e26ee35fb84ef1909\"",
-      "lastCheckedAt": "2026-12-20T04:46:33.494Z",
-      "lastCheckOkAt": "2026-12-20T04:46:33.494Z",
+      "etag": "W/\"652ad8c83348a551ab6086c3dcbe49d076942b46a2dc336582636f3b00b84db4\"",
+      "lastCheckedAt": "2026-12-20T10:26:47.657Z",
+      "lastCheckOkAt": "2026-12-20T10:26:47.657Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3003,9 +3003,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"bbe7b479ce9e38d7512fd46411c2818c0eda5885acd28f17ecc50c484f5e3ba1\"",
-      "lastCheckedAt": "2026-12-20T04:46:33.844Z",
-      "lastCheckOkAt": "2026-12-20T04:46:33.844Z",
+      "etag": "W/\"d258d9aff59a5789a0cc991af970dd35222c7c06751e0df3d9a62c888512613b\"",
+      "lastCheckedAt": "2026-12-20T10:26:48.075Z",
+      "lastCheckOkAt": "2026-12-20T10:26:48.075Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3344,9 +3344,9 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"de6527c81508f17ee309830669f6d2e4f14a378b0b9e26ff7d98cad7cb73cace\"",
-      "lastCheckedAt": "2026-12-20T04:46:34.177Z",
-      "lastCheckOkAt": "2026-12-20T04:46:34.177Z",
+      "etag": "W/\"e618f23ec38b1730e538dc6753fd9e06cd2ad65a3adb0a95a5ebae9f576ea8e2\"",
+      "lastCheckedAt": "2026-12-20T10:26:48.383Z",
+      "lastCheckOkAt": "2026-12-20T10:26:48.383Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3541,9 +3541,9 @@
       "lastChangeAt": "2026-12-12T23:29:38.800Z"
     },
     "nekobox": {
-      "etag": "W/\"7e05f31b3ff0dd6ae92510f240f14d4abf95a6a734386854314c2c1d236bdb93\"",
-      "lastCheckedAt": "2026-12-20T04:46:34.499Z",
-      "lastCheckOkAt": "2026-12-20T04:46:34.499Z",
+      "etag": "W/\"7f25404b8e2d94b646b170be9632f0325adf48753e0a073e394554479bb94481\"",
+      "lastCheckedAt": "2026-12-20T10:26:48.710Z",
+      "lastCheckOkAt": "2026-12-20T10:26:48.710Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3705,9 +3705,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"ce18814242796a06ee8bafba948c8f0ac1695bbf6fd018fde7413f8f68d48e67\"",
-      "lastCheckedAt": "2026-12-20T04:46:35.625Z",
-      "lastCheckOkAt": "2026-12-20T04:46:35.625Z",
+      "etag": "W/\"3aa57d6ee56ec41bbb5a8edc63a1e57ab2ca0e505fa5b8525f4784dd8ac44a8b\"",
+      "lastCheckedAt": "2026-12-20T10:26:49.913Z",
+      "lastCheckOkAt": "2026-12-20T10:26:49.913Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5576,9 +5576,9 @@
       "lastChangeAt": "2026-12-18T09:27:40.039Z"
     },
     "hiddify": {
-      "etag": "W/\"8bf921dd94c1b9ae9de2cf1a60f862df9baa7db7a710117b0c2ef5d788514a8e\"",
-      "lastCheckedAt": "2026-12-20T04:46:36.035Z",
-      "lastCheckOkAt": "2026-12-20T04:46:36.035Z",
+      "etag": "W/\"77eb87d3671978fc138554684359ffa21153890f98bd9f6bb62d4a4b3d1aa2bd\"",
+      "lastCheckedAt": "2026-12-20T10:26:50.275Z",
+      "lastCheckOkAt": "2026-12-20T10:26:50.275Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5811,9 +5811,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"d7b2e1ae3661c1c8522a026b379af1b5fa1f42d270902be722fad03485f08b79\"",
-      "lastCheckedAt": "2026-12-20T04:46:36.409Z",
-      "lastCheckOkAt": "2026-12-20T04:46:36.409Z",
+      "etag": "W/\"626e2dbdc24d8a0b64f5bcbaf37d4ed0485f1453a4357991273006fee3aed52f\"",
+      "lastCheckedAt": "2026-12-20T10:26:50.720Z",
+      "lastCheckOkAt": "2026-12-20T10:26:50.720Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6103,29 +6103,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-09T18:11:25.915Z",
-      "finishedAt": "2026-12-09T18:11:34.314Z",
-      "durationMs": 8399,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-10T07:39:02.303Z",
@@ -6775,6 +6752,29 @@
       "startedAt": "2026-12-20T04:46:30.218Z",
       "finishedAt": "2026-12-20T04:46:36.421Z",
       "durationMs": 6203,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-20T10:26:44.323Z",
+      "finishedAt": "2026-12-20T10:26:50.732Z",
+      "durationMs": 6409,
       "projects": 11,
       "collect": {
         "ok": 11,
