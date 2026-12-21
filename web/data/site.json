@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:16:34.351Z",
+  "generatedAt": "2026-12-21T23:36:56.565Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -108,8 +108,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:27.857Z",
-      "checkOkAt": "2026-12-21T17:16:27.857Z",
+      "checkedAt": "2026-12-21T23:36:51.286Z",
+      "checkOkAt": "2026-12-21T23:36:51.286Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -308,8 +308,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2026-12-21T17:16:28.758Z",
-      "checkOkAt": "2026-12-21T17:16:28.758Z",
+      "checkedAt": "2026-12-21T23:36:51.999Z",
+      "checkOkAt": "2026-12-21T23:36:51.999Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -523,8 +523,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:29.657Z",
-      "checkOkAt": "2026-12-21T17:16:29.657Z",
+      "checkedAt": "2026-12-21T23:36:52.633Z",
+      "checkOkAt": "2026-12-21T23:36:52.633Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -687,8 +687,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:30.327Z",
-      "checkOkAt": "2026-12-21T17:16:30.327Z",
+      "checkedAt": "2026-12-21T23:36:53.161Z",
+      "checkOkAt": "2026-12-21T23:36:53.161Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -955,8 +955,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:30.994Z",
-      "checkOkAt": "2026-12-21T17:16:30.994Z",
+      "checkedAt": "2026-12-21T23:36:53.672Z",
+      "checkOkAt": "2026-12-21T23:36:53.672Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1175,8 +1175,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:31.490Z",
-      "checkOkAt": "2026-12-21T17:16:31.490Z",
+      "checkedAt": "2026-12-21T23:36:54.111Z",
+      "checkOkAt": "2026-12-21T23:36:54.111Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": null,
       "syncError": null,
@@ -1331,8 +1331,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:31.860Z",
-      "checkOkAt": "2026-12-21T17:16:31.860Z",
+      "checkedAt": "2026-12-21T23:36:54.404Z",
+      "checkOkAt": "2026-12-21T23:36:54.404Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1517,8 +1517,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:32.218Z",
-      "checkOkAt": "2026-12-21T17:16:32.218Z",
+      "checkedAt": "2026-12-21T23:36:54.719Z",
+      "checkOkAt": "2026-12-21T23:36:54.719Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1690,8 +1690,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:33.489Z",
-      "checkOkAt": "2026-12-21T17:16:33.489Z",
+      "checkedAt": "2026-12-21T23:36:55.759Z",
+      "checkOkAt": "2026-12-21T23:36:55.759Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1986,8 +1986,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:33.960Z",
-      "checkOkAt": "2026-12-21T17:16:33.960Z",
+      "checkedAt": "2026-12-21T23:36:56.170Z",
+      "checkOkAt": "2026-12-21T23:36:56.170Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2258,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2026-12-21T17:16:34.346Z",
-      "checkOkAt": "2026-12-21T17:16:34.346Z",
+      "checkedAt": "2026-12-21T23:36:56.560Z",
+      "checkOkAt": "2026-12-21T23:36:56.560Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,
