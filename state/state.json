@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-24T01:57:14.183Z",
+  "updatedAt": "2026-12-24T08:11:39.337Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"b4f482324c42f4ab56fed2de81f2cbcff2c091c7f7f64e8230d64a9a197eacc1\"",
-      "lastCheckedAt": "2026-12-24T01:57:08.614Z",
-      "lastCheckOkAt": "2026-12-24T01:57:08.614Z",
+      "etag": "W/\"0b51f0417d9813017a07b8edaac1fb4f9e59d581eee1a0c7977b8bd62ecb20ac\"",
+      "lastCheckedAt": "2026-12-24T08:11:34.495Z",
+      "lastCheckOkAt": "2026-12-24T08:11:34.495Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"41f740091df9636a8ff9a3ca8d866171225750448391e52a2708d2a4c05446f9\"",
-      "lastCheckedAt": "2026-12-24T01:57:09.336Z",
-      "lastCheckOkAt": "2026-12-24T01:57:09.336Z",
+      "etag": "W/\"e8d1aea54201e0edc1ee8fcaa73461e329f84c83747b3ba281e1acd5763475ff\"",
+      "lastCheckedAt": "2026-12-24T08:11:35.242Z",
+      "lastCheckOkAt": "2026-12-24T08:11:35.242Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,9 +1444,9 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"41941b8fdad6bdfacabd12564006648d958b9a5fb6ea70ceaeb1cbac959979fd\"",
-      "lastCheckedAt": "2026-12-24T01:57:10.110Z",
-      "lastCheckOkAt": "2026-12-24T01:57:10.110Z",
+      "etag": "W/\"07b0925fb6deb38208ec3a50c06da032a240a63cb4a1dec038a98575223a315f\"",
+      "lastCheckedAt": "2026-12-24T08:11:35.798Z",
+      "lastCheckOkAt": "2026-12-24T08:11:35.798Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1838,9 +1838,9 @@
       "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"42ce9daad308bedfc4833961953716f8be5ac42a9d91d930806731f63c2a1a23\"",
-      "lastCheckedAt": "2026-12-24T01:57:10.621Z",
-      "lastCheckOkAt": "2026-12-24T01:57:10.621Z",
+      "etag": "W/\"9f74eb3e97f8211695af5c52eca1fabc3a6d9407e1f5841238e45e65a8c7ff93\"",
+      "lastCheckedAt": "2026-12-24T08:11:36.253Z",
+      "lastCheckOkAt": "2026-12-24T08:11:36.253Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2415,9 +2415,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"9bc2538ec7a8c1451d33daa572dd13af3da97d653715891759a2206c3396c4ca\"",
-      "lastCheckedAt": "2026-12-24T01:57:11.322Z",
-      "lastCheckOkAt": "2026-12-24T01:57:11.322Z",
+      "etag": "W/\"5fbad74590270bad46096004a6cfe598b5b9a86b7f3ceaade156c07c53f75d5e\"",
+      "lastCheckedAt": "2026-12-24T08:11:36.830Z",
+      "lastCheckOkAt": "2026-12-24T08:11:36.830Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2996,9 +2996,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"a36e0b0005d87e87b4e4e88cf1bc2d575e49be5706baa063a74dd1d78feba0be\"",
-      "lastCheckedAt": "2026-12-24T01:57:11.724Z",
-      "lastCheckOkAt": "2026-12-24T01:57:11.724Z",
+      "etag": "W/\"8c094bed712e8cc5bdd468fbe941e2b9ca8764127ac51a95cff12d7a23f5be40\"",
+      "lastCheckedAt": "2026-12-24T08:11:37.207Z",
+      "lastCheckOkAt": "2026-12-24T08:11:37.207Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3337,9 +3337,9 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"61dfd5eb3281d37eaa303d693ea99057f6dd193f4b9b10935058e134a41d62dd\"",
-      "lastCheckedAt": "2026-12-24T01:57:12.062Z",
-      "lastCheckOkAt": "2026-12-24T01:57:12.062Z",
+      "etag": "W/\"267d6e8f3f1bbd3323b60276f533eead0a72da35876af8023bbf47eeffd19f4e\"",
+      "lastCheckedAt": "2026-12-24T08:11:37.469Z",
+      "lastCheckOkAt": "2026-12-24T08:11:37.469Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3534,9 +3534,9 @@
       "lastChangeAt": "2026-12-12T23:29:38.800Z"
     },
     "nekobox": {
-      "etag": "W/\"0be49b1057697021b471b00d2b3b69ebd2d6c1e1f6fd071bedf56a9842811a27\"",
-      "lastCheckedAt": "2026-12-24T01:57:12.362Z",
-      "lastCheckOkAt": "2026-12-24T01:57:12.362Z",
+      "etag": "W/\"d951548a05b937df6b6d3b4f0725177799dd323b163de93a406e877e2ec554f6\"",
+      "lastCheckedAt": "2026-12-24T08:11:37.695Z",
+      "lastCheckOkAt": "2026-12-24T08:11:37.695Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3698,9 +3698,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"13c52fabbfd07df9e2728b30a4b829783dfcf21dc9f2b9034c01fb97b8ebf8ad\"",
-      "lastCheckedAt": "2026-12-24T01:57:13.425Z",
-      "lastCheckOkAt": "2026-12-24T01:57:13.425Z",
+      "etag": "W/\"af4067c3030b4d37b2d865927dc3fc4627c518453dda35ed94d5c3f7afc022af\"",
+      "lastCheckedAt": "2026-12-24T08:11:38.608Z",
+      "lastCheckOkAt": "2026-12-24T08:11:38.608Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5569,9 +5569,9 @@
       "lastChangeAt": "2026-12-23T16:53:48.185Z"
     },
     "hiddify": {
-      "etag": "W/\"2804d09ca29be1461b941437070ea76c46a0df75a39aabb978a5c71b6225c9e9\"",
-      "lastCheckedAt": "2026-12-24T01:57:13.816Z",
-      "lastCheckOkAt": "2026-12-24T01:57:13.816Z",
+      "etag": "W/\"cd35264c6931ce2b7b44d74ef6c9c53e1f1856a83d133fe5d5fe8dc8a8e2dab4\"",
+      "lastCheckedAt": "2026-12-24T08:11:38.955Z",
+      "lastCheckOkAt": "2026-12-24T08:11:38.955Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5804,9 +5804,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"a246c2773c1f37dc06ecc606ee1f559bc224b77465615f87ab1c57905afb81ad\"",
-      "lastCheckedAt": "2026-12-24T01:57:14.173Z",
-      "lastCheckOkAt": "2026-12-24T01:57:14.173Z",
+      "etag": "W/\"13d14bef8c3969aefdded76d06a6844bc4c3371ad77ac7d3775f9c00b61d103d\"",
+      "lastCheckedAt": "2026-12-24T08:11:39.322Z",
+      "lastCheckOkAt": "2026-12-24T08:11:39.322Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6096,29 +6096,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-17T23:54:37.086Z",
-      "finishedAt": "2026-12-17T23:54:43.594Z",
-      "durationMs": 6508,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-18T03:08:58.583Z",
@@ -6768,6 +6745,29 @@
       "startedAt": "2026-12-24T01:57:08.049Z",
       "finishedAt": "2026-12-24T01:57:14.182Z",
       "durationMs": 6133,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-24T08:11:34.019Z",
+      "finishedAt": "2026-12-24T08:11:39.335Z",
+      "durationMs": 5316,
       "projects": 11,
       "collect": {
         "ok": 11,
