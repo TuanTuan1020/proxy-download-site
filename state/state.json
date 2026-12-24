@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-24T08:11:39.337Z",
+  "updatedAt": "2026-12-24T15:43:19.276Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"0b51f0417d9813017a07b8edaac1fb4f9e59d581eee1a0c7977b8bd62ecb20ac\"",
-      "lastCheckedAt": "2026-12-24T08:11:34.495Z",
-      "lastCheckOkAt": "2026-12-24T08:11:34.495Z",
+      "etag": "W/\"3b669ce0af4b80a6b6f7f72a17b2f504d8eef2fc0b4fbfa761967ddcad6781f3\"",
+      "lastCheckedAt": "2026-12-24T15:43:14.172Z",
+      "lastCheckOkAt": "2026-12-24T15:43:14.172Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"e8d1aea54201e0edc1ee8fcaa73461e329f84c83747b3ba281e1acd5763475ff\"",
-      "lastCheckedAt": "2026-12-24T08:11:35.242Z",
-      "lastCheckOkAt": "2026-12-24T08:11:35.242Z",
+      "etag": "W/\"17d60d5f3d4a1a6d87ea99cf520f259551f9bdcd94204bf8a8294ef9e98e34b4\"",
+      "lastCheckedAt": "2026-12-24T15:43:14.718Z",
+      "lastCheckOkAt": "2026-12-24T15:43:14.718Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,9 +1444,9 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"07b0925fb6deb38208ec3a50c06da032a240a63cb4a1dec038a98575223a315f\"",
-      "lastCheckedAt": "2026-12-24T08:11:35.798Z",
-      "lastCheckOkAt": "2026-12-24T08:11:35.798Z",
+      "etag": "W/\"9b667621ffc041e96bde89457b86d2c1ecf758b8ce048d58626eb73a284f4a00\"",
+      "lastCheckedAt": "2026-12-24T15:43:15.374Z",
+      "lastCheckOkAt": "2026-12-24T15:43:15.374Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1838,9 +1838,9 @@
       "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"9f74eb3e97f8211695af5c52eca1fabc3a6d9407e1f5841238e45e65a8c7ff93\"",
-      "lastCheckedAt": "2026-12-24T08:11:36.253Z",
-      "lastCheckOkAt": "2026-12-24T08:11:36.253Z",
+      "etag": "W/\"400faf863df5aa32572813b0193b0babec9d3ea77dbfa041bc79d2903b53818f\"",
+      "lastCheckedAt": "2026-12-24T15:43:15.846Z",
+      "lastCheckOkAt": "2026-12-24T15:43:15.846Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2415,9 +2415,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"5fbad74590270bad46096004a6cfe598b5b9a86b7f3ceaade156c07c53f75d5e\"",
-      "lastCheckedAt": "2026-12-24T08:11:36.830Z",
-      "lastCheckOkAt": "2026-12-24T08:11:36.830Z",
+      "etag": "W/\"353728f9ccc9ae227e734a9b4628efd3b3f93c78578758032927d8d0383986e0\"",
+      "lastCheckedAt": "2026-12-24T15:43:16.583Z",
+      "lastCheckOkAt": "2026-12-24T15:43:16.583Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2996,9 +2996,9 @@
       "lastChangeAt": "2026-11-07T15:07:38.921Z"
     },
     "v2rayng": {
-      "etag": "W/\"8c094bed712e8cc5bdd468fbe941e2b9ca8764127ac51a95cff12d7a23f5be40\"",
-      "lastCheckedAt": "2026-12-24T08:11:37.207Z",
-      "lastCheckOkAt": "2026-12-24T08:11:37.207Z",
+      "etag": "W/\"d0974bac41d74e3d942126a15f2ba58d14b880914e75795058ba6710cb2d7c8b\"",
+      "lastCheckedAt": "2026-12-24T15:43:16.961Z",
+      "lastCheckOkAt": "2026-12-24T15:43:16.961Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3337,78 +3337,78 @@
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"267d6e8f3f1bbd3323b60276f533eead0a72da35876af8023bbf47eeffd19f4e\"",
-      "lastCheckedAt": "2026-12-24T08:11:37.469Z",
-      "lastCheckOkAt": "2026-12-24T08:11:37.469Z",
+      "etag": "W/\"da44c2b5b646afcb4667511ff6774dad89ffae5e197de457388fe049283f1488\"",
+      "lastCheckedAt": "2026-12-24T15:43:17.278Z",
+      "lastCheckOkAt": "2026-12-24T15:43:17.278Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 479344220,
-        "tag": "v2.11.38",
-        "name": "v2.11.38",
-        "publishedAt": "2026-12-12T09:38:44Z",
-        "htmlUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
+        "id": 496159458,
+        "tag": "v2.11.39",
+        "name": "v2.11.39",
+        "publishedAt": "2026-12-24T13:35:55Z",
+        "htmlUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39",
         "assets": [
           {
-            "id": 869466573,
-            "name": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
-            "size": 47842472,
+            "id": 934714485,
+            "name": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+            "size": 50107935,
             "sizeExact": true,
-            "digest": "8bb175599698c65590a16f58a0398e9ceef7c356a9cc6ba6b75edca007ea72ca",
-            "updatedAt": "2026-12-12T09:38:42Z",
+            "digest": "1c35ee84dde491883e0a9df8200bb76a29481156333c3328ebe3c7b26033736b",
+            "updatedAt": "2026-12-24T13:35:54Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-arm64-v8a-release.apk"
           },
           {
-            "id": 869466568,
-            "name": "cmfa-2.11.38-meta-armeabi-v7a-release.apk",
-            "size": 47807725,
+            "id": 934714476,
+            "name": "cmfa-2.11.39-meta-armeabi-v7a-release.apk",
+            "size": 50113159,
             "sizeExact": true,
-            "digest": "b6e40035e4745f66cf9fe26ccba36f7d5d2df08b82bfab4ba09550567b3b24c8",
-            "updatedAt": "2026-12-12T09:38:42Z",
+            "digest": "77b8802286a6a7e20bd069a556075ae2056826f7e1a46e36609409d922e2c683",
+            "updatedAt": "2026-12-24T13:35:39Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-armeabi-v7a-release.apk"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-armeabi-v7a-release.apk"
           },
           {
-            "id": 869466576,
-            "name": "cmfa-2.11.38-meta-universal-release.apk",
-            "size": 123124556,
+            "id": 934714484,
+            "name": "cmfa-2.11.39-meta-universal-release.apk",
+            "size": 131599159,
             "sizeExact": true,
-            "digest": "197b331c0b15288e6cfc7515ed83c24863ff3b094e69a2c5942ef67016547a11",
-            "updatedAt": "2026-12-12T09:38:44Z",
+            "digest": "a67c69c290692f3b9fb6e97671e8b61d0b7e31c8acdaccfcc038f3f077149149",
+            "updatedAt": "2026-12-24T13:35:41Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-universal-release.apk"
           },
           {
-            "id": 869466572,
-            "name": "cmfa-2.11.38-meta-x86-release.apk",
-            "size": 50008817,
+            "id": 934714489,
+            "name": "cmfa-2.11.39-meta-x86-release.apk",
+            "size": 52445024,
             "sizeExact": true,
-            "digest": "dd92a6556bf6be88e846bc0274d55e2678397872845c28bd0c4ba696f9326199",
-            "updatedAt": "2026-12-12T09:38:42Z",
+            "digest": "5b9a7985acceba853a41d89ec98a3f4edf313a3e959006606665a35451db4787",
+            "updatedAt": "2026-12-24T13:35:39Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-x86-release.apk"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-x86-release.apk"
           },
           {
-            "id": 869466569,
-            "name": "cmfa-2.11.38-meta-x86_64-release.apk",
-            "size": 49768600,
+            "id": 934714482,
+            "name": "cmfa-2.11.39-meta-x86_64-release.apk",
+            "size": 52161460,
             "sizeExact": true,
-            "digest": "24880b9b776097e2c302c41b05d56d8c629a688fb103de1615eaa929dc46ef4d",
-            "updatedAt": "2026-12-12T09:38:42Z",
+            "digest": "ca9e0dbd2f6534ebc856e252b7b9ae18f33728d6fa0fcc14c39635401ef0d0e7",
+            "updatedAt": "2026-12-24T13:35:54Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-x86_64-release.apk"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-x86_64-release.apk"
           },
           {
-            "id": 869466571,
+            "id": 934714483,
             "name": "output-metadata.json",
             "size": 2552,
             "sizeExact": true,
-            "digest": "edd8c52477182dbc801fd9da88c37b103d4d3921bd14f2da863db543bd45b31c",
-            "updatedAt": "2026-12-12T09:38:40Z",
+            "digest": "2894484d41731b89ef28ac5b0534ccf115dc424eba0af8027e0d371770ef6eec",
+            "updatedAt": "2026-12-24T13:35:37Z",
             "contentType": "application/json",
-            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/output-metadata.json"
+            "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/output-metadata.json"
           }
         ]
       },
@@ -3416,7 +3416,7 @@
         {
           "tag": "Prerelease-alpha",
           "name": "Prerelease-alpha",
-          "publishedAt": "2026-12-20T11:35:44Z",
+          "publishedAt": "2026-12-24T13:23:27Z",
           "htmlUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha",
           "heuristic": false
         }
@@ -3531,12 +3531,12 @@
       "lastSyncedAt": "2026-11-07T16:04:25.410Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-12-12T23:29:38.800Z"
+      "lastChangeAt": "2026-12-24T15:43:17.278Z"
     },
     "nekobox": {
-      "etag": "W/\"d951548a05b937df6b6d3b4f0725177799dd323b163de93a406e877e2ec554f6\"",
-      "lastCheckedAt": "2026-12-24T08:11:37.695Z",
-      "lastCheckOkAt": "2026-12-24T08:11:37.695Z",
+      "etag": "W/\"87083919a6c485ee32bb2a141c4c9ba68e9e5069fd4e3557635a4567328b3645\"",
+      "lastCheckedAt": "2026-12-24T15:43:17.567Z",
+      "lastCheckOkAt": "2026-12-24T15:43:17.567Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3698,9 +3698,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"af4067c3030b4d37b2d865927dc3fc4627c518453dda35ed94d5c3f7afc022af\"",
-      "lastCheckedAt": "2026-12-24T08:11:38.608Z",
-      "lastCheckOkAt": "2026-12-24T08:11:38.608Z",
+      "etag": "W/\"0dcc0c5583a45f2a0a127e285cb6eea46921a5bfe11422859e73cfa652e611d8\"",
+      "lastCheckedAt": "2026-12-24T15:43:18.465Z",
+      "lastCheckOkAt": "2026-12-24T15:43:18.465Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5355,6 +5355,13 @@
       },
       "prereleases": [
         {
+          "tag": "v1.15.0-beta.6",
+          "name": "1.15.0-beta.6",
+          "publishedAt": "2026-12-24T10:39:25Z",
+          "htmlUrl": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.6",
+          "heuristic": false
+        },
+        {
           "tag": "v1.15.0-beta.5",
           "name": "1.15.0-beta.5",
           "publishedAt": "2026-12-23T10:08:42Z",
@@ -5366,13 +5373,6 @@
           "name": "1.15.0-beta.4",
           "publishedAt": "2026-12-19T15:55:27Z",
           "htmlUrl": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.4",
-          "heuristic": false
-        },
-        {
-          "tag": "v1.15.0-beta.3",
-          "name": "1.15.0-beta.3",
-          "publishedAt": "2026-12-19T04:42:40Z",
-          "htmlUrl": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.3",
           "heuristic": false
         }
       ],
@@ -5569,9 +5569,9 @@
       "lastChangeAt": "2026-12-23T16:53:48.185Z"
     },
     "hiddify": {
-      "etag": "W/\"cd35264c6931ce2b7b44d74ef6c9c53e1f1856a83d133fe5d5fe8dc8a8e2dab4\"",
-      "lastCheckedAt": "2026-12-24T08:11:38.955Z",
-      "lastCheckOkAt": "2026-12-24T08:11:38.955Z",
+      "etag": "W/\"213416f95943d014d0080a6ba86e17e945db923292464a6eb5258fa3997a8d62\"",
+      "lastCheckedAt": "2026-12-24T15:43:18.866Z",
+      "lastCheckOkAt": "2026-12-24T15:43:18.866Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5804,9 +5804,9 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"13d14bef8c3969aefdded76d06a6844bc4c3371ad77ac7d3775f9c00b61d103d\"",
-      "lastCheckedAt": "2026-12-24T08:11:39.322Z",
-      "lastCheckOkAt": "2026-12-24T08:11:39.322Z",
+      "etag": "W/\"a973840c900b1e47c103fe8142659ac25b6aa7e0e58883e395c7344996876c50\"",
+      "lastCheckedAt": "2026-12-24T15:43:19.265Z",
+      "lastCheckOkAt": "2026-12-24T15:43:19.265Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6096,29 +6096,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-18T03:08:58.583Z",
-      "finishedAt": "2026-12-18T03:09:04.540Z",
-      "durationMs": 5957,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-18T09:27:34.865Z",
@@ -6768,6 +6745,29 @@
       "startedAt": "2026-12-24T08:11:34.019Z",
       "finishedAt": "2026-12-24T08:11:39.335Z",
       "durationMs": 5316,
+      "projects": 11,
+      "collect": {
+        "ok": 11,
+        "failed": 0,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-24T15:43:13.599Z",
+      "finishedAt": "2026-12-24T15:43:19.275Z",
+      "durationMs": 5676,
       "projects": 11,
       "collect": {
         "ok": 11,
