@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-29T11:02:37.594Z",
+  "updatedAt": "2026-12-29T18:44:53.079Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"1ec2de9698b67151ce77d4c0ca86af6a50f1a84eb4c4c78b9a7f7c73ac9d45ed\"",
-      "lastCheckedAt": "2026-12-29T11:02:31.618Z",
-      "lastCheckOkAt": "2026-12-29T11:02:31.618Z",
+      "etag": "W/\"dfe32d6191734dfba322b8f9e6513f76169d0e358b29fddb35333bde8e300dcb\"",
+      "lastCheckedAt": "2026-12-29T18:44:47.648Z",
+      "lastCheckOkAt": "2026-12-29T18:44:47.648Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"bd4170d69598fa2839aaa032d16ddeb5c6a5c04674e5a37052fbe228990ee2e4\"",
-      "lastCheckedAt": "2026-12-29T11:02:32.477Z",
-      "lastCheckOkAt": "2026-12-29T11:02:32.477Z",
+      "etag": "W/\"fe29aee5705cf68101d822618fb0368827c826d18272e568a491ed327df86ab9\"",
+      "lastCheckedAt": "2026-12-29T18:44:48.221Z",
+      "lastCheckOkAt": "2026-12-29T18:44:48.221Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,9 +1444,9 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"e3cf19986f8717360cbd932dadeb7a4cf2b0118bdfdb250bb928914e31239b5c\"",
-      "lastCheckedAt": "2026-12-29T11:02:33.206Z",
-      "lastCheckOkAt": "2026-12-29T11:02:33.206Z",
+      "etag": "W/\"82c1ee469c7e307ec5f808045b55757ae33905f7f556f711ba0e583352775426\"",
+      "lastCheckedAt": "2026-12-29T18:44:48.793Z",
+      "lastCheckOkAt": "2026-12-29T18:44:48.793Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1838,9 +1838,9 @@
       "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"64e9fc190475f334bcc265f837f2c7e13f98cfab0ca316502deac3d6af4c51be\"",
-      "lastCheckedAt": "2026-12-29T11:02:33.766Z",
-      "lastCheckOkAt": "2026-12-29T11:02:33.766Z",
+      "etag": "W/\"9ab9b95afa24cd0db9cf822a127cf073cfec41c007967c624a04ee82a699c4c9\"",
+      "lastCheckedAt": "2026-12-29T18:44:49.362Z",
+      "lastCheckOkAt": "2026-12-29T18:44:49.362Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2415,9 +2415,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"c3d51a884c7d4e1ccd5b4f94bcdb27dd46990c90bbaa921d156c4d80ed46fdfc\"",
-      "lastCheckedAt": "2026-12-29T11:02:34.491Z",
-      "lastCheckOkAt": "2026-12-29T11:02:34.491Z",
+      "etag": "W/\"e215fce2dd305a6ce16c4ccb3a44caf7735cc664f32d3b50222ff2667f67cd8a\"",
+      "lastCheckedAt": "2026-12-29T18:44:50.077Z",
+      "lastCheckOkAt": "2026-12-29T18:44:50.077Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2997,7 +2997,7 @@
     },
     "v2rayng": {
       "etag": "W/\"1b1838d7df29db5c92ab30d197815ade5f62d9d34e7d4351f0f8f482ef81afac\"",
-      "lastCheckedAt": "2026-12-29T11:02:34.902Z",
+      "lastCheckedAt": "2026-12-29T18:44:50.595Z",
       "lastCheckOkAt": "2026-12-25T00:57:46.358Z",
       "checkError": "没有找到稳定版 Release",
       "syncError": null,
@@ -3332,14 +3332,14 @@
         }
       },
       "lastSyncedAt": "2026-11-07T16:04:02.087Z",
-      "consecutiveFailures": 18,
-      "nextRetryAt": "2026-12-29T11:17:34.902Z",
+      "consecutiveFailures": 19,
+      "nextRetryAt": "2026-12-29T18:59:50.595Z",
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"c0671d136feddf8bd084b3a86f5806c7de3ae0159b23a234cea05c300f25e845\"",
-      "lastCheckedAt": "2026-12-29T11:02:35.267Z",
-      "lastCheckOkAt": "2026-12-29T11:02:35.267Z",
+      "etag": "W/\"14bf5655b9bfdd4735882a3e649ed93d890fc4844e2e2a95e2807d721a9260b8\"",
+      "lastCheckedAt": "2026-12-29T18:44:50.893Z",
+      "lastCheckOkAt": "2026-12-29T18:44:50.893Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3534,9 +3534,9 @@
       "lastChangeAt": "2026-12-24T15:43:17.278Z"
     },
     "nekobox": {
-      "etag": "W/\"908bd72e03f4dbc3d606ae9c8237496c6a840613666d19546929cd7524838a95\"",
-      "lastCheckedAt": "2026-12-29T11:02:35.620Z",
-      "lastCheckOkAt": "2026-12-29T11:02:35.620Z",
+      "etag": "W/\"912fdec2d96949d02410f60525a955352d735a3a6e6ac8dc1e7b8254687f41bc\"",
+      "lastCheckedAt": "2026-12-29T18:44:51.211Z",
+      "lastCheckOkAt": "2026-12-29T18:44:51.211Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3698,9 +3698,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"0c802eb015ea7702d17b4630c89c6272cb7ac3261f033f1cac37b69b3dacdccc\"",
-      "lastCheckedAt": "2026-12-29T11:02:36.673Z",
-      "lastCheckOkAt": "2026-12-29T11:02:36.673Z",
+      "etag": "W/\"3b1f8214743af1d4ce8ac39740baf0c1aef1a0865c3bea8c8a2f5218c1f01723\"",
+      "lastCheckedAt": "2026-12-29T18:44:52.351Z",
+      "lastCheckOkAt": "2026-12-29T18:44:52.351Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5569,9 +5569,9 @@
       "lastChangeAt": "2026-12-28T20:44:42.133Z"
     },
     "hiddify": {
-      "etag": "W/\"39b2cb42a15c99f65f93538a8dcc54414fb3faf8570e1240d46f9d014d1ad679\"",
-      "lastCheckedAt": "2026-12-29T11:02:37.075Z",
-      "lastCheckOkAt": "2026-12-29T11:02:37.075Z",
+      "etag": "W/\"05d163813d90ea48983b12d5caf7495e3046434dfe5c2a6be22c21136827f0da\"",
+      "lastCheckedAt": "2026-12-29T18:44:52.698Z",
+      "lastCheckOkAt": "2026-12-29T18:44:52.698Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5804,158 +5804,148 @@
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"8af26619bf27c0757b51f7b65b4e3fb28d15db118be2ad17f4036ae83d70d107\"",
-      "lastCheckedAt": "2026-12-29T11:02:37.578Z",
-      "lastCheckOkAt": "2026-12-29T11:02:37.578Z",
+      "etag": "W/\"131ae2d45b7ff20ad4c378fd631308bef8079f3d77c18282284c565f7230c00c\"",
+      "lastCheckedAt": "2026-12-29T18:44:53.068Z",
+      "lastCheckOkAt": "2026-12-29T18:44:53.068Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 485818890,
-        "tag": "1.4.7",
-        "name": "1.4.7",
-        "publishedAt": "2026-12-17T04:05:17Z",
-        "htmlUrl": "https://github.com/throneproj/Throne/releases/tag/1.4.7",
+        "id": 502283637,
+        "tag": "1.5.0",
+        "name": "1.5.0",
+        "publishedAt": "2026-12-29T11:26:05Z",
+        "htmlUrl": "https://github.com/throneproj/Throne/releases/tag/1.5.0",
         "assets": [
           {
-            "id": 893901250,
-            "name": "Throne-1.4.7-debian-amd64.deb",
-            "size": 56239352,
+            "id": 964674073,
+            "name": "Throne-1.5.0-debian-amd64.deb",
+            "size": 55270188,
             "sizeExact": true,
-            "digest": "df9232a52878ab9313ec9b40fd317783cfd7f60f0ecd761e342ec59e1f0b4a18",
-            "updatedAt": "2026-12-17T04:05:05Z",
+            "digest": "cf4cd06f018dab9ca890835ea5653042fe68e8c8c54aa73879627d0663552bdd",
+            "updatedAt": "2026-12-29T11:25:40Z",
             "contentType": "application/vnd.debian.binary-package",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-amd64.deb"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-debian-amd64.deb"
           },
           {
-            "id": 893901633,
-            "name": "Throne-1.4.7-debian-arm64.deb",
-            "size": 50528816,
+            "id": 964674133,
+            "name": "Throne-1.5.0-debian-arm64.deb",
+            "size": 49682648,
             "sizeExact": true,
-            "digest": "e274b9f08b3d7cb89fa67eb654d8aea37680fdb84fc31dbf9f24151f9f412474",
-            "updatedAt": "2026-12-17T04:05:13Z",
+            "digest": "09f6b0466fa217aa4d33b01504965a520036a31bff3215f1cd98fe89fc8a5952",
+            "updatedAt": "2026-12-29T11:25:37Z",
             "contentType": "application/vnd.debian.binary-package",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-debian-arm64.deb"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-debian-arm64.deb"
           },
           {
-            "id": 893901249,
-            "name": "Throne-1.4.7-fedora-amd64.rpm",
-            "size": 59922923,
+            "id": 964673618,
+            "name": "Throne-1.5.0-fedora-amd64.rpm",
+            "size": 58934814,
             "sizeExact": true,
-            "digest": "c1136f443df93fbc7d398a6f3050e52cb115aacc62a55f98f2794284b9989b0d",
-            "updatedAt": "2026-12-17T04:05:06Z",
+            "digest": "ec80fbac8cbb2a19f02486e3434de62509775d080216c82dc5fc606c7df18ed1",
+            "updatedAt": "2026-12-29T11:25:30Z",
             "contentType": "application/x-rpm",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-amd64.rpm"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-fedora-amd64.rpm"
           },
           {
-            "id": 893901638,
-            "name": "Throne-1.4.7-fedora-arm64.rpm",
-            "size": 56335623,
+            "id": 964673614,
+            "name": "Throne-1.5.0-fedora-arm64.rpm",
+            "size": 55351477,
             "sizeExact": true,
-            "digest": "95e5b6e9b90f86fe6a68a1d25b10996d780fa527aabf494c37f8f4b6d2272f5e",
-            "updatedAt": "2026-12-17T04:05:13Z",
+            "digest": "6561653e2bd21e85c50beca6a59803c3d9e3c7eae2ce2dfc1d9b8fa9de46e489",
+            "updatedAt": "2026-12-29T11:25:40Z",
             "contentType": "application/x-rpm",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-fedora-arm64.rpm"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-fedora-arm64.rpm"
           },
           {
-            "id": 893901747,
-            "name": "Throne-1.4.7-linux-amd64.zip",
-            "size": 75035484,
+            "id": 964674165,
+            "name": "Throne-1.5.0-linux-amd64.zip",
+            "size": 73644661,
             "sizeExact": true,
-            "digest": "d249827be0b4636e80bd34a063d51c74fc1f71b775328893f957d473f034e442",
-            "updatedAt": "2026-12-17T04:05:16Z",
+            "digest": "879d08850f5f03607d9f393312991330190c7b01539d907e7525862f04111c2a",
+            "updatedAt": "2026-12-29T11:25:38Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-linux-amd64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-linux-amd64.zip"
           },
           {
-            "id": 893901252,
-            "name": "Throne-1.4.7-linux-arm64.zip",
-            "size": 70796193,
+            "id": 964673627,
+            "name": "Throne-1.5.0-linux-arm64.zip",
+            "size": 69532442,
             "sizeExact": true,
-            "digest": "3f33044dbf98cf2b980f54e249b7e85719fde63e51b72b17bb955e81ce86d281",
-            "updatedAt": "2026-12-17T04:05:06Z",
+            "digest": "ba44de8b6986e922c956d06ed72d39cf68d7f23a83033cc437bc2e3847c0109c",
+            "updatedAt": "2026-12-29T11:25:31Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-linux-arm64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-linux-arm64.zip"
           },
           {
-            "id": 893901407,
-            "name": "Throne-1.4.7-macos-amd64.zip",
-            "size": 63518247,
+            "id": 964675105,
+            "name": "Throne-1.5.0-macos-amd64.zip",
+            "size": 63514747,
             "sizeExact": true,
-            "digest": "e747532a88c7c7615cc9fcc0b6e2fa5a244cd2c440c58df31e7b3551e7438d32",
-            "updatedAt": "2026-12-17T04:05:09Z",
+            "digest": "ca28db1ba57afa78d2ad9a15548b1388536132ccbf3905c11e3259294daf2f27",
+            "updatedAt": "2026-12-29T11:25:42Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-amd64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-amd64.zip"
           },
           {
-            "id": 893901421,
-            "name": "Throne-1.4.7-macos-arm64.zip",
-            "size": 57114528,
+            "id": 964675291,
+            "name": "Throne-1.5.0-macos-arm64.zip",
+            "size": 57824825,
             "sizeExact": true,
-            "digest": "9f00f6c10a93bc08e850afb56d537998a5ff054f653f65d9c77e426575436e18",
-            "updatedAt": "2026-12-17T04:05:09Z",
+            "digest": "cb70e794fd964ab70341e1ce6eada8f7e4abc0af5f4bd30188892b6555a8c0cb",
+            "updatedAt": "2026-12-29T11:25:45Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macos-arm64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-macos-arm64.zip"
           },
           {
-            "id": 893901436,
-            "name": "Throne-1.4.7-macoslegacy-amd64.zip",
-            "size": 64295049,
+            "id": 964674992,
+            "name": "Throne-1.5.0-windows-arm64.zip",
+            "size": 52344100,
             "sizeExact": true,
-            "digest": "8f0e2d71dd2b1b5617cba735dd179fcb51a5493f2b59b99b9d8b3d625e0c0fef",
-            "updatedAt": "2026-12-17T04:05:09Z",
+            "digest": "7317fe6d3821c68138b32cc74e041287a26f466ab5fa9772aff99ac28e4a6fd6",
+            "updatedAt": "2026-12-29T11:25:40Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-macoslegacy-amd64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows-arm64.zip"
           },
           {
-            "id": 893901443,
-            "name": "Throne-1.4.7-windows-arm64.zip",
-            "size": 53419495,
+            "id": 964675304,
+            "name": "Throne-1.5.0-windows-universal-installer.exe",
+            "size": 114123759,
             "sizeExact": true,
-            "digest": "ced8fc25016a98a37834a33360b4bf3b492c18beca59c857cbe1a69876f3a3f9",
-            "updatedAt": "2026-12-17T04:05:09Z",
-            "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-arm64.zip"
-          },
-          {
-            "id": 893901597,
-            "name": "Throne-1.4.7-windows-universal-installer.exe",
-            "size": 155943896,
-            "sizeExact": true,
-            "digest": "2639fc2a118c875e1f18a2ebe7903981c48968f5930ee17d3ecfd4c9f938dd2a",
-            "updatedAt": "2026-12-17T04:05:16Z",
+            "digest": "8300f903e4b86390706c2366a856473bda0e9e25f58f435c4874ad6a5458bcb8",
+            "updatedAt": "2026-12-29T11:26:04Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows-universal-installer.exe"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows-universal-installer.exe"
           },
           {
-            "id": 893901602,
-            "name": "Throne-1.4.7-windows32.zip",
-            "size": 50895784,
+            "id": 964675293,
+            "name": "Throne-1.5.0-windows32.zip",
+            "size": 48768258,
             "sizeExact": true,
-            "digest": "d6ffadeb5ccd4899cc602899463da78f021915bdf168a4439a3f42dfb69a14c7",
-            "updatedAt": "2026-12-17T04:05:13Z",
+            "digest": "c491ccf4e1a0731814f18695ce8140017c57eb1d829ef86ede0d665dfe28d444",
+            "updatedAt": "2026-12-29T11:25:44Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows32.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows32.zip"
           },
           {
-            "id": 893901751,
-            "name": "Throne-1.4.7-windows64.zip",
-            "size": 58717384,
+            "id": 964675469,
+            "name": "Throne-1.5.0-windows64.zip",
+            "size": 56554725,
             "sizeExact": true,
-            "digest": "0d5934d6dcf7a380bcb7c27fdddc57203ef2617244396d6ff0ff2a790207d9d6",
-            "updatedAt": "2026-12-17T04:05:16Z",
+            "digest": "438e967c7dadbcd9e99af46d099fce8d674230f999af133ba9d8487c76aef820",
+            "updatedAt": "2026-12-29T11:25:46Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windows64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windows64.zip"
           },
           {
-            "id": 893901251,
-            "name": "Throne-1.4.7-windowslegacy64.zip",
-            "size": 54069921,
+            "id": 964673629,
+            "name": "Throne-1.5.0-windowslegacy64.zip",
+            "size": 56554725,
             "sizeExact": true,
-            "digest": "fd0d5d50a76bb40aaa8e1253d2729595faf1151026b9344a86e8f35684c72ef3",
-            "updatedAt": "2026-12-17T04:05:05Z",
+            "digest": "438e967c7dadbcd9e99af46d099fce8d674230f999af133ba9d8487c76aef820",
+            "updatedAt": "2026-12-29T11:25:31Z",
             "contentType": "application/zip",
-            "url": "https://github.com/throneproj/Throne/releases/download/1.4.7/Throne-1.4.7-windowslegacy64.zip"
+            "url": "https://github.com/throneproj/Throne/releases/download/1.5.0/Throne-1.5.0-windowslegacy64.zip"
           }
         ]
       },
@@ -6092,33 +6082,10 @@
       "lastSyncedAt": "2026-11-07T16:05:08.410Z",
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2026-12-17T10:14:28.479Z"
+      "lastChangeAt": "2026-12-29T18:44:53.068Z"
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-22T11:26:45.973Z",
-      "finishedAt": "2026-12-22T11:26:52.860Z",
-      "durationMs": 6887,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-22T18:06:02.740Z",
@@ -6768,6 +6735,29 @@
       "startedAt": "2026-12-29T11:02:30.871Z",
       "finishedAt": "2026-12-29T11:02:37.592Z",
       "durationMs": 6721,
+      "projects": 11,
+      "collect": {
+        "ok": 10,
+        "failed": 1,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-29T18:44:47.195Z",
+      "finishedAt": "2026-12-29T18:44:53.078Z",
+      "durationMs": 5883,
       "projects": 11,
       "collect": {
         "ok": 10,
