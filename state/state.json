@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2026-12-31T15:20:33.405Z",
+  "updatedAt": "2026-12-31T21:28:12.969Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"246a9170f745f54ae33c134f9e22ed0c929170a66f67bedffd412998585fb987\"",
-      "lastCheckedAt": "2026-12-31T15:20:27.372Z",
-      "lastCheckOkAt": "2026-12-31T15:20:27.372Z",
+      "etag": "W/\"b837207189e0a8d8fec15fe24f1d61ad4fd7aca9f30bc9a664fd529cba816e6b\"",
+      "lastCheckedAt": "2026-12-31T21:28:07.476Z",
+      "lastCheckOkAt": "2026-12-31T21:28:07.476Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"1ca22d25446f7f1bc8d6a32374b465b7b6e72d0e5214963dcc0a15f2b2a94b7b\"",
-      "lastCheckedAt": "2026-12-31T15:20:28.166Z",
-      "lastCheckOkAt": "2026-12-31T15:20:28.166Z",
+      "etag": "W/\"9e6b39158de7c3f806c0691731449b15217b2b70a6bda265cd43c1ca30efa134\"",
+      "lastCheckedAt": "2026-12-31T21:28:08.237Z",
+      "lastCheckOkAt": "2026-12-31T21:28:08.237Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,9 +1444,9 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"51dd16950225b9e509656d92e9999cf5e62b39fe8f3122a2b968f6c5e4ad201c\"",
-      "lastCheckedAt": "2026-12-31T15:20:29.016Z",
-      "lastCheckOkAt": "2026-12-31T15:20:29.016Z",
+      "etag": "W/\"7039a441eafcbf44579e2b936eb962e7a88e1d7b0d8ce135af1bcac5d13da051\"",
+      "lastCheckedAt": "2026-12-31T21:28:08.937Z",
+      "lastCheckOkAt": "2026-12-31T21:28:08.937Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1630,6 +1630,13 @@
         ]
       },
       "prereleases": [
+        {
+          "tag": "v0.9.8-pre.1+2",
+          "name": "v0.9.8-pre.1+2",
+          "publishedAt": "2026-12-31T16:02:18Z",
+          "htmlUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.8-pre.1%2B2",
+          "heuristic": false
+        },
         {
           "tag": "v0.9.5-rs.2+1",
           "name": "v0.9.5-rs.2+1",
@@ -1838,9 +1845,9 @@
       "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"75ab942138df70ea97e3cccb089fa783bc5c28d0d8c440bb3f3779f3e222441b\"",
-      "lastCheckedAt": "2026-12-31T15:20:29.569Z",
-      "lastCheckOkAt": "2026-12-31T15:20:29.569Z",
+      "etag": "W/\"d79e444ab42db64c70c24232e35ceb75448a6c90a893c59ba13e777d89f5c0d5\"",
+      "lastCheckedAt": "2026-12-31T21:28:09.448Z",
+      "lastCheckOkAt": "2026-12-31T21:28:09.448Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2415,9 +2422,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"faca0e6d77d51afcd9fe4933b9b8d841845e0d084c515169dc31d7727507c777\"",
-      "lastCheckedAt": "2026-12-31T15:20:30.285Z",
-      "lastCheckOkAt": "2026-12-31T15:20:30.285Z",
+      "etag": "W/\"6baa8779f6df7cd1bfa1116f6a191947928a7a9d453f2b4ff036277ea786fb92\"",
+      "lastCheckedAt": "2026-12-31T21:28:09.981Z",
+      "lastCheckOkAt": "2026-12-31T21:28:09.981Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2997,7 +3004,7 @@
     },
     "v2rayng": {
       "etag": "W/\"1b1838d7df29db5c92ab30d197815ade5f62d9d34e7d4351f0f8f482ef81afac\"",
-      "lastCheckedAt": "2026-12-31T15:20:30.788Z",
+      "lastCheckedAt": "2026-12-31T21:28:10.354Z",
       "lastCheckOkAt": "2026-12-25T00:57:46.358Z",
       "checkError": "没有找到稳定版 Release",
       "syncError": null,
@@ -3332,14 +3339,14 @@
         }
       },
       "lastSyncedAt": "2026-11-07T16:04:02.087Z",
-      "consecutiveFailures": 26,
-      "nextRetryAt": "2026-12-31T15:35:30.788Z",
+      "consecutiveFailures": 27,
+      "nextRetryAt": "2026-12-31T21:43:10.354Z",
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"05f80454496d17402ca8c16a1cac7511e32d5930d188bed4946be1097d398012\"",
-      "lastCheckedAt": "2026-12-31T15:20:31.113Z",
-      "lastCheckOkAt": "2026-12-31T15:20:31.113Z",
+      "etag": "W/\"2c9f20cccdc5ce3f539d325f65e12c980a41c0a009bd3c75c2d01505bd75b861\"",
+      "lastCheckedAt": "2026-12-31T21:28:10.648Z",
+      "lastCheckOkAt": "2026-12-31T21:28:10.648Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3534,9 +3541,9 @@
       "lastChangeAt": "2026-12-24T15:43:17.278Z"
     },
     "nekobox": {
-      "etag": "W/\"d43f763f9e830e3c3c60cfaa47d94a7c0d622dc439aa09c40d9b38b89aa90a41\"",
-      "lastCheckedAt": "2026-12-31T15:20:31.466Z",
-      "lastCheckOkAt": "2026-12-31T15:20:31.466Z",
+      "etag": "W/\"ea10b460f209ccf69336ecdfb7ac8aa1a50036c17011d524ccf227ceaa53bbbf\"",
+      "lastCheckedAt": "2026-12-31T21:28:10.948Z",
+      "lastCheckOkAt": "2026-12-31T21:28:10.948Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3698,9 +3705,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"2998a53f5f062776d028ce963a80bced31c668c26ba0dab1353ed63d43984076\"",
-      "lastCheckedAt": "2026-12-31T15:20:32.369Z",
-      "lastCheckOkAt": "2026-12-31T15:20:32.369Z",
+      "etag": "W/\"6b2a564bd2edfd092452b21725be1cdd72288539e0edf5eca2457d02fb20405b\"",
+      "lastCheckedAt": "2026-12-31T21:28:12.096Z",
+      "lastCheckOkAt": "2026-12-31T21:28:12.096Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5570,9 +5577,9 @@
     },
     "hiddify": {
       "etag": "W/\"5bccff62eb44bdf6d2cc8efdaa99ee970b0e379e3ee7fc3666be4d75d8aa91ef\"",
-      "lastCheckedAt": "2026-12-31T15:20:32.799Z",
+      "lastCheckedAt": "2026-12-31T21:28:12.470Z",
       "lastCheckOkAt": "2026-12-31T15:20:32.799Z",
-      "checkError": null,
+      "checkError": "没有找到稳定版 Release",
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
@@ -5799,14 +5806,14 @@
       ],
       "versions": {},
       "lastSyncedAt": null,
-      "consecutiveFailures": 0,
-      "nextRetryAt": null,
+      "consecutiveFailures": 1,
+      "nextRetryAt": "2026-12-31T21:29:12.470Z",
       "lastChangeAt": "2026-11-22T18:39:52.439Z"
     },
     "throne": {
-      "etag": "W/\"04f3bc10e9721431f90b572db36375c6ee5d7df592aca869d3a57b75503b671b\"",
-      "lastCheckedAt": "2026-12-31T15:20:33.395Z",
-      "lastCheckOkAt": "2026-12-31T15:20:33.395Z",
+      "etag": "W/\"12a59e3eb788858405cede5ac5810683b78b4727cdc97d32fd7f9217ed9f6aad\"",
+      "lastCheckedAt": "2026-12-31T21:28:12.957Z",
+      "lastCheckOkAt": "2026-12-31T21:28:12.957Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6086,29 +6093,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-24T08:11:34.019Z",
-      "finishedAt": "2026-12-24T08:11:39.335Z",
-      "durationMs": 5316,
-      "projects": 11,
-      "collect": {
-        "ok": 11,
-        "failed": 0,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-24T15:43:13.599Z",
@@ -6762,6 +6746,29 @@
       "collect": {
         "ok": 10,
         "failed": 1,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2026-12-31T21:28:06.974Z",
+      "finishedAt": "2026-12-31T21:28:12.968Z",
+      "durationMs": 5994,
+      "projects": 11,
+      "collect": {
+        "ok": 9,
+        "failed": 2,
         "notModified": 0,
         "degraded": 0
       },
