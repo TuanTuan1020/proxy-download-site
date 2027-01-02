@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-11-07T15:05:43.998Z",
-  "updatedAt": "2027-01-01T22:52:10.366Z",
+  "updatedAt": "2027-01-02T02:59:38.686Z",
   "sources": {
     "clash-verge-rev": {
-      "etag": "W/\"f49dcc48baf06921a45f8bb3ace7bb189e60dfaa8de41cce54f45987ef873929\"",
-      "lastCheckedAt": "2027-01-01T22:52:05.002Z",
-      "lastCheckOkAt": "2027-01-01T22:52:05.002Z",
+      "etag": "W/\"e9427e428e45e3da47b31d2681782fe1a15c54944d2d2f8634db89f8c553d91a\"",
+      "lastCheckedAt": "2027-01-02T02:59:33.365Z",
+      "lastCheckOkAt": "2027-01-02T02:59:33.365Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -405,9 +405,9 @@
       "lastChangeAt": "2026-12-15T13:02:13.967Z"
     },
     "clash-party": {
-      "etag": "W/\"8f49b789496383717a33933a2ce285bd04c2d074e6d4622a79deb5b81187dd87\"",
-      "lastCheckedAt": "2027-01-01T22:52:05.676Z",
-      "lastCheckOkAt": "2027-01-01T22:52:05.676Z",
+      "etag": "W/\"e4c1cc0e5cbd8ecc38e5baeba14455929e4c5e42d035ad83fa1fa1d9571d2a8e\"",
+      "lastCheckedAt": "2027-01-02T02:59:33.963Z",
+      "lastCheckOkAt": "2027-01-02T02:59:33.963Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1444,9 +1444,9 @@
       "lastChangeAt": "2026-12-20T10:26:45.721Z"
     },
     "flclash": {
-      "etag": "W/\"f47211da90c154f96043bfe03d74d7712c7cd67e00693e85353dd591522ae5a4\"",
-      "lastCheckedAt": "2027-01-01T22:52:06.359Z",
-      "lastCheckOkAt": "2027-01-01T22:52:06.359Z",
+      "etag": "W/\"3f43dee6f49ee4be18ac1b6bc3f4bdfacb595569f8463bde33f3a94053aee447\"",
+      "lastCheckedAt": "2027-01-02T02:59:34.572Z",
+      "lastCheckOkAt": "2027-01-02T02:59:34.572Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -1845,9 +1845,9 @@
       "lastChangeAt": "2026-12-20T19:36:39.884Z"
     },
     "clash-nyanpasu": {
-      "etag": "W/\"f55f6741e0b3061387da64966dba3071552cef8bfa0b9c350e4e83c1899ec42d\"",
-      "lastCheckedAt": "2027-01-01T22:52:06.849Z",
-      "lastCheckOkAt": "2027-01-01T22:52:06.849Z",
+      "etag": "W/\"21798be891dc14efd8c8f7d423128513a7e3572c251135807d631d39ba2970e2\"",
+      "lastCheckedAt": "2027-01-02T02:59:35.240Z",
+      "lastCheckOkAt": "2027-01-02T02:59:35.240Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -2422,9 +2422,9 @@
       "lastChangeAt": "2026-11-07T15:07:36.850Z"
     },
     "v2rayn": {
-      "etag": "W/\"e8ca86e046f97d35efcfc9b2e4046749986a5b653c3d446714e87a6df06b607e\"",
-      "lastCheckedAt": "2027-01-01T22:52:07.531Z",
-      "lastCheckOkAt": "2027-01-01T22:52:07.531Z",
+      "etag": "W/\"270b0c690614f1c044dc3535e7e51cfa3dab1602356bd9e04ce53012c5e7829d\"",
+      "lastCheckedAt": "2027-01-02T02:59:35.885Z",
+      "lastCheckOkAt": "2027-01-02T02:59:35.885Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3004,7 +3004,7 @@
     },
     "v2rayng": {
       "etag": "W/\"1b1838d7df29db5c92ab30d197815ade5f62d9d34e7d4351f0f8f482ef81afac\"",
-      "lastCheckedAt": "2027-01-01T22:52:07.928Z",
+      "lastCheckedAt": "2027-01-02T02:59:36.244Z",
       "lastCheckOkAt": "2026-12-25T00:57:46.358Z",
       "checkError": "没有找到稳定版 Release",
       "syncError": null,
@@ -3339,14 +3339,14 @@
         }
       },
       "lastSyncedAt": "2026-11-07T16:04:02.087Z",
-      "consecutiveFailures": 31,
-      "nextRetryAt": "2027-01-01T23:07:07.928Z",
+      "consecutiveFailures": 32,
+      "nextRetryAt": "2027-01-02T03:14:36.244Z",
       "lastChangeAt": "2026-11-07T15:07:40.745Z"
     },
     "clash-meta-for-android": {
-      "etag": "W/\"81826b9ad122f5af095a81bd4952aeb1c66be97f12b3a960fd47b8f74816ab67\"",
-      "lastCheckedAt": "2027-01-01T22:52:08.254Z",
-      "lastCheckOkAt": "2027-01-01T22:52:08.254Z",
+      "etag": "W/\"ba17ed67b40fe05626fe8ecbf2423c76119ec564199faac5fcee4f76eda933df\"",
+      "lastCheckedAt": "2027-01-02T02:59:36.543Z",
+      "lastCheckOkAt": "2027-01-02T02:59:36.543Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3541,9 +3541,9 @@
       "lastChangeAt": "2026-12-24T15:43:17.278Z"
     },
     "nekobox": {
-      "etag": "W/\"3e171f14cc0d912b3bda526a785ad89807ac753c95a654e9ba96796688d2554f\"",
-      "lastCheckedAt": "2027-01-01T22:52:08.494Z",
-      "lastCheckOkAt": "2027-01-01T22:52:08.494Z",
+      "etag": "W/\"5e748f84a334f21b287903fe29ebd744f248c0599d282e590ce823fb592d092e\"",
+      "lastCheckedAt": "2027-01-02T02:59:36.776Z",
+      "lastCheckOkAt": "2027-01-02T02:59:36.776Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -3705,9 +3705,9 @@
       "lastChangeAt": "2026-11-07T15:07:44.615Z"
     },
     "sing-box": {
-      "etag": "W/\"2a770574f1905ff93b1fce678eba73c4a8bdb97b305ca651fabcb76cb7299841\"",
-      "lastCheckedAt": "2027-01-01T22:52:09.619Z",
-      "lastCheckOkAt": "2027-01-01T22:52:09.619Z",
+      "etag": "W/\"1a66588a0b8e30fc2c13496bd955f7fd01a82ef72481d40a0ae919c3f45d3dc1\"",
+      "lastCheckedAt": "2027-01-02T02:59:37.909Z",
+      "lastCheckOkAt": "2027-01-02T02:59:37.909Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -5576,228 +5576,228 @@
       "lastChangeAt": "2026-12-31T15:20:32.369Z"
     },
     "hiddify": {
-      "etag": "W/\"c82f9e5c939d1bc5fcc6109b3f0d93082f38bc26ad5fc62d83ca3d78a53fee22\"",
-      "lastCheckedAt": "2027-01-01T22:52:09.980Z",
-      "lastCheckOkAt": "2027-01-01T22:52:09.980Z",
+      "etag": "W/\"dc1394decdf7ea752f23aa96e387b0a05bc697950ac39a6384e037a3e20810be\"",
+      "lastCheckedAt": "2027-01-02T02:59:38.292Z",
+      "lastCheckOkAt": "2027-01-02T02:59:38.292Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
       "release": {
-        "id": 505940149,
-        "tag": "v6.4.0",
-        "name": "v6.4.0",
-        "publishedAt": "2026-12-31T23:39:21Z",
-        "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.4.0",
+        "id": 507059205,
+        "tag": "v6.5.0",
+        "name": "v6.5.0",
+        "publishedAt": "2027-01-02T00:17:35Z",
+        "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.5.0",
         "assets": [
           {
-            "id": 980780800,
+            "id": 986662003,
             "name": "Hiddify-Android-arm64.apk",
-            "size": 68624564,
+            "size": 69075544,
             "sizeExact": true,
-            "digest": "14123f13a3c7943a4453965bd800da4c5d0337db5269fb0e87e29e6b5d6e620a",
-            "updatedAt": "2026-12-31T23:39:38Z",
+            "digest": "d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+            "updatedAt": "2027-01-02T00:17:42Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm64.apk"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-arm64.apk"
           },
           {
-            "id": 980780798,
+            "id": 986662005,
             "name": "Hiddify-Android-arm7.apk",
-            "size": 70055060,
+            "size": 70559772,
             "sizeExact": true,
-            "digest": "e7cfa7234db5f56b2efdbdcf686ee140634c85d05e5a189f61aed5c84fc44e23",
-            "updatedAt": "2026-12-31T23:39:27Z",
+            "digest": "96f2297cf6ed30500c32fb9bf1ba5f05d745186021ddee62e0850d655948dd50",
+            "updatedAt": "2027-01-02T00:17:54Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm7.apk"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-arm7.apk"
           },
           {
-            "id": 980780816,
+            "id": 986662024,
             "name": "Hiddify-Android-universal.apk",
-            "size": 192368318,
+            "size": 193801258,
             "sizeExact": true,
-            "digest": "1975f9855b0ccbbeea79813b288c495b546e48bfdf51b2dd0b3f9428a576a2e0",
-            "updatedAt": "2026-12-31T23:39:46Z",
+            "digest": "8cad4b692e36a8e57ca97c0fc6369d8b14dff40171b01646a77ee78dac869df8",
+            "updatedAt": "2027-01-02T00:17:54Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-universal.apk"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-universal.apk"
           },
           {
-            "id": 980780807,
+            "id": 986662026,
             "name": "Hiddify-Android-x86_64.apk",
-            "size": 72049970,
+            "size": 72529214,
             "sizeExact": true,
-            "digest": "0f030981eedd08c6332634e53bb5f1551734e80c337619adeb0e16fbcda8d8e6",
-            "updatedAt": "2026-12-31T23:39:38Z",
+            "digest": "7c4e6aa6ae4fa5aa52269eabc91928d2cde2d36f5491165b1eb70176c6b12818",
+            "updatedAt": "2027-01-02T00:17:52Z",
             "contentType": "application/vnd.android.package-archive",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-x86_64.apk"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-x86_64.apk"
           },
           {
-            "id": 980780822,
+            "id": 986662029,
             "name": "Hiddify-Debian-arm64.deb",
-            "size": 52724924,
+            "size": 53091106,
             "sizeExact": true,
-            "digest": "d100e426fe7faf5315eee40486cdcd8d282cb82f7c622d393a8eb350b7fe8673",
-            "updatedAt": "2026-12-31T23:39:44Z",
+            "digest": "32f6280a1888c2c3108041475a6be3c76698d0f67275eaff72713c53c725bf89",
+            "updatedAt": "2027-01-02T00:17:55Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-arm64.deb"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Debian-arm64.deb"
           },
           {
-            "id": 980780804,
+            "id": 986662004,
             "name": "Hiddify-Debian-x64.deb",
-            "size": 55910926,
+            "size": 56329506,
             "sizeExact": true,
-            "digest": "3b0c412422f2bcbf0d4ba1d56b277bbcc9ac5b30cc361ec90871f30f02e69c22",
-            "updatedAt": "2026-12-31T23:39:25Z",
+            "digest": "35d4773dd636c2543f777374186fcd5d48d3e83f29c0d82a2bdcd172a6034b8d",
+            "updatedAt": "2027-01-02T00:17:48Z",
             "contentType": "application/x-debian-package",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-x64.deb"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Debian-x64.deb"
           },
           {
-            "id": 980781709,
+            "id": 986663210,
             "name": "Hiddify-iOS.ipa",
-            "size": 129194803,
+            "size": 130091043,
             "sizeExact": true,
-            "digest": "e00a66f912059666d27f08d5471ebd4b5b48b0d1d4b1db856febecef06c63590",
-            "updatedAt": "2026-12-31T23:39:42Z",
+            "digest": "41e6e7e4de42a21ea28acd94ed9ecf0d45493f09fbfea950c0416c67469c4c67",
+            "updatedAt": "2027-01-02T00:17:58Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-iOS.ipa"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-iOS.ipa"
           },
           {
-            "id": 980780813,
+            "id": 986662027,
             "name": "Hiddify-Linux-arm64.AppImage",
-            "size": 69339656,
+            "size": 69794312,
             "sizeExact": true,
-            "digest": "0769b9427b60a2fbc31d365525c3f6e14f15875974d82c5bc85e3b65b7a1178b",
-            "updatedAt": "2026-12-31T23:39:25Z",
+            "digest": "89e6110d4d6bb61e6dffd2795492d502a82470c6cec4b9dd8fd52fe87a856dd3",
+            "updatedAt": "2027-01-02T00:17:40Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-arm64.AppImage"
           },
           {
-            "id": 980780799,
+            "id": 986662001,
             "name": "Hiddify-Linux-arm64.AppImage.tar.gz",
-            "size": 68748644,
+            "size": 69192550,
             "sizeExact": true,
-            "digest": "3ba9a85436d8f1e0107c36680f2c860e37f8f2ad0fd6604635797bf76112400d",
-            "updatedAt": "2026-12-31T23:39:28Z",
+            "digest": "de9402a6c4df93adf20aebc36407a03b9fb14b203388d23f1f07b5efcdcfd6b8",
+            "updatedAt": "2027-01-02T00:17:40Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage.tar.gz"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-arm64.AppImage.tar.gz"
           },
           {
-            "id": 980780991,
+            "id": 986662353,
             "name": "Hiddify-Linux-arm64.AppImage.zsync",
-            "size": 237233,
+            "size": 238787,
             "sizeExact": true,
-            "digest": "785c3a6544624bad9ba74873693f11f2b22fb5fb9601e13ce78f10f0247d66f3",
-            "updatedAt": "2026-12-31T23:39:26Z",
+            "digest": "6e3371aceb44e5b4c441a3c8d8460cffeb02b36e657187da0ad416dfea5adec4",
+            "updatedAt": "2027-01-02T00:17:41Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage.zsync"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-arm64.AppImage.zsync"
           },
           {
-            "id": 980781001,
+            "id": 986662373,
             "name": "Hiddify-Linux-x64.AppImage",
-            "size": 74164728,
+            "size": 74631672,
             "sizeExact": true,
-            "digest": "29bd8affd58707e97f6805c33f91b243c3255de5a72cd9dd9516d98781f9e292",
-            "updatedAt": "2026-12-31T23:39:34Z",
+            "digest": "a95988acceddf8b4134e82e6fa068aa02de4e5323fb9e0a68f283d6080faabe0",
+            "updatedAt": "2027-01-02T00:17:56Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-x64.AppImage"
           },
           {
-            "id": 980781038,
+            "id": 986662435,
             "name": "Hiddify-Linux-x64.AppImage.tar.gz",
-            "size": 73569795,
+            "size": 74034636,
             "sizeExact": true,
-            "digest": "a266fd9cfd657a23fa5e5db2fb5af33f68cacb68bc4af52d53456c7b52a96351",
-            "updatedAt": "2026-12-31T23:39:40Z",
+            "digest": "d5e26b6ce112de0752d4479ffcb5bf407aec8231ef67e20b80d72687a1efa417",
+            "updatedAt": "2027-01-02T00:17:45Z",
             "contentType": "application/gzip",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage.tar.gz"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-x64.AppImage.tar.gz"
           },
           {
-            "id": 980781093,
+            "id": 986662500,
             "name": "Hiddify-Linux-x64.AppImage.zsync",
-            "size": 253721,
+            "size": 255317,
             "sizeExact": true,
-            "digest": "521fa0c3cb110731b16c022cd655df6a237f839eaabbdfbbc9172e684592b991",
-            "updatedAt": "2026-12-31T23:39:28Z",
+            "digest": "081059fee649040e7ec104cb4cea5e545cda880eac5c8635c202e2e14e5b391b",
+            "updatedAt": "2027-01-02T00:17:43Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage.zsync"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-x64.AppImage.zsync"
           },
           {
-            "id": 980781134,
+            "id": 986662569,
             "name": "Hiddify-MacOS-Installer.pkg",
-            "size": 139302137,
+            "size": 140284223,
             "sizeExact": true,
-            "digest": "ddf9915cb9ff7690e3ddd6c3e80688df63e6b09a851d9a1a0816fa3e2d3c619a",
-            "updatedAt": "2026-12-31T23:39:33Z",
+            "digest": "00be1d178db61694a28f9b10a14d746ead7cd0e52e2f828bdf5d5d15bdba1c01",
+            "updatedAt": "2027-01-02T00:17:49Z",
             "contentType": "application/octet-stream",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS-Installer.pkg"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-MacOS-Installer.pkg"
           },
           {
-            "id": 980781138,
+            "id": 986662682,
             "name": "Hiddify-MacOS.dmg",
-            "size": 138736918,
+            "size": 139708650,
             "sizeExact": true,
-            "digest": "b2d8536fc79d781a5a833831f0c3a9ed13aabd3847f3ce86d02656361833cf47",
-            "updatedAt": "2026-12-31T23:39:42Z",
+            "digest": "988029ba998065bd16a5368001c3095401f50df9cde72aba6032dbebffb56a4a",
+            "updatedAt": "2027-01-02T00:18:04Z",
             "contentType": "application/x-apple-diskimage",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS.dmg"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-MacOS.dmg"
           },
           {
-            "id": 980781778,
+            "id": 986663269,
             "name": "Hiddify-rpm-arm64.rpm",
-            "size": 68410986,
+            "size": 68878560,
             "sizeExact": true,
-            "digest": "7b3a931a8808a1143bb5caaff126814f366728a4b670bbcc6c1cef98b35fe140",
-            "updatedAt": "2026-12-31T23:39:51Z",
+            "digest": "49aa111a0380f5033d8fc8bff9252188a8e5b74cd172f35925205995f4c14813",
+            "updatedAt": "2027-01-02T00:17:57Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-arm64.rpm"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-rpm-arm64.rpm"
           },
           {
-            "id": 980781792,
+            "id": 986663294,
             "name": "Hiddify-rpm-x64.rpm",
-            "size": 71719488,
+            "size": 72213805,
             "sizeExact": true,
-            "digest": "531cd618f111124afe442fc06458903ae92c4cf88c6c7b898abbb889d714e97f",
-            "updatedAt": "2026-12-31T23:39:52Z",
+            "digest": "f2bbd6139c109ec8bee12c1c03509c81a96a8f8e6f8d78abd1d0f6b90df5dc7f",
+            "updatedAt": "2027-01-02T00:18:12Z",
             "contentType": "application/x-redhat-package-manager",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-x64.rpm"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-rpm-x64.rpm"
           },
           {
-            "id": 980781414,
+            "id": 986662926,
             "name": "Hiddify-Windows-Portable-x64.zip",
-            "size": 72763931,
+            "size": 73260962,
             "sizeExact": true,
-            "digest": "109d20e85f72cc7539ffd6fcfbf1b30073b40767384e7f0f34d4f6e9cd72f233",
-            "updatedAt": "2026-12-31T23:39:36Z",
+            "digest": "0efbd6470a9b68316db2d4309e49e357f767244f2c0d62ab1963409c4da4347b",
+            "updatedAt": "2027-01-02T00:18:06Z",
             "contentType": "application/zip",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Portable-x64.zip"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Portable-x64.zip"
           },
           {
-            "id": 980781637,
+            "id": 986663171,
             "name": "Hiddify-Windows-Setup-x64.exe",
-            "size": 54793704,
+            "size": 55129304,
             "sizeExact": true,
-            "digest": "9db8fd54d7f09782ef0c847871546c0af2d76d0f5ae33828ad306a1e3320d356",
-            "updatedAt": "2026-12-31T23:39:55Z",
+            "digest": "ea0a8852a2397e9943c9c4604595aa0bad0d385e7e97c8de504d30d298e3775d",
+            "updatedAt": "2027-01-02T00:18:10Z",
             "contentType": "application/x-msdos-program",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.exe"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.exe"
           },
           {
-            "id": 980781457,
+            "id": 986662952,
             "name": "Hiddify-Windows-Setup-x64.Msix",
-            "size": 77574535,
+            "size": 78103419,
             "sizeExact": true,
-            "digest": "147c5a11acec1ee03940b4e16e6173df78f0bb80ec6ba6d7ab3f819faa8006bb",
-            "updatedAt": "2026-12-31T23:39:37Z",
+            "digest": "1ef6bb2c9c3cfa27958820f669d1fe84a7e9de028b0158a7706bc6f24d700bee",
+            "updatedAt": "2027-01-02T00:17:53Z",
             "contentType": "application/msix",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.Msix"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.Msix"
           },
           {
-            "id": 980781947,
+            "id": 986663307,
             "name": "install.sh",
             "size": 21143,
             "sizeExact": true,
-            "digest": "e7afd31865a950cea9cba4a1eeacfee84a5cc8775eac282cc0c7c8a9d5259a2a",
-            "updatedAt": "2026-12-31T23:39:41Z",
+            "digest": "df413dc6541334e0d977f461baa78c58b716110dbf4b596522fbd7eaec915dd2",
+            "updatedAt": "2027-01-02T00:17:56Z",
             "contentType": "application/x-sh",
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/install.sh"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/install.sh"
           }
         ]
       },
@@ -5805,7 +5805,7 @@
         {
           "tag": "draft",
           "name": "draft",
-          "publishedAt": "2026-12-31T23:40:43Z",
+          "publishedAt": "2027-01-02T00:18:45Z",
           "htmlUrl": "https://github.com/hiddify/hiddify-app/releases/tag/draft",
           "heuristic": false
         },
@@ -5828,12 +5828,12 @@
       "lastSyncedAt": null,
       "consecutiveFailures": 0,
       "nextRetryAt": null,
-      "lastChangeAt": "2027-01-01T01:58:52.966Z"
+      "lastChangeAt": "2027-01-02T02:59:38.292Z"
     },
     "throne": {
-      "etag": "W/\"a90928b6c401dae9d1e209d0967770a17078995fec93ba70ca7aa3959f0b365f\"",
-      "lastCheckedAt": "2027-01-01T22:52:10.354Z",
-      "lastCheckOkAt": "2027-01-01T22:52:10.354Z",
+      "etag": "W/\"d565db0575aee80ec4e5a7deaeb5aeb58ef01346537445ec6d11075cf5051767\"",
+      "lastCheckedAt": "2027-01-02T02:59:38.675Z",
+      "lastCheckOkAt": "2027-01-02T02:59:38.675Z",
       "checkError": null,
       "syncError": null,
       "dataSource": "github-rest",
@@ -6096,29 +6096,6 @@
     }
   },
   "runs": [
-    {
-      "reason": "github-actions",
-      "startedAt": "2026-12-25T14:57:56.001Z",
-      "finishedAt": "2026-12-25T14:58:03.021Z",
-      "durationMs": 7020,
-      "projects": 11,
-      "collect": {
-        "ok": 10,
-        "failed": 1,
-        "notModified": 0,
-        "degraded": 0
-      },
-      "sync": {
-        "files": 0,
-        "skipped": 0,
-        "failed": 0
-      },
-      "storage": "unconfigured",
-      "warnings": [
-        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
-      ],
-      "triggeredBy": "github-actions"
-    },
     {
       "reason": "github-actions",
       "startedAt": "2026-12-25T20:23:55.440Z",
@@ -6768,6 +6745,29 @@
       "startedAt": "2027-01-01T22:52:04.282Z",
       "finishedAt": "2027-01-01T22:52:10.364Z",
       "durationMs": 6082,
+      "projects": 11,
+      "collect": {
+        "ok": 10,
+        "failed": 1,
+        "notModified": 0,
+        "degraded": 0
+      },
+      "sync": {
+        "files": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "storage": "unconfigured",
+      "warnings": [
+        "本站尚未配置安装包存储（S3_* 或本地目录），因此不提供镜像下载，仅展示官方 GitHub 入口。"
+      ],
+      "triggeredBy": "github-actions"
+    },
+    {
+      "reason": "github-actions",
+      "startedAt": "2027-01-02T02:59:32.856Z",
+      "finishedAt": "2027-01-02T02:59:38.685Z",
+      "durationMs": 5829,
       "projects": 11,
       "collect": {
         "ok": 10,
