@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:59:38.680Z",
+  "generatedAt": "2027-01-02T09:57:36.780Z",
   "dataSource": "github-rest",
   "site": {
     "name": "代理客户端下载站",
@@ -108,8 +108,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:33.365Z",
-      "checkOkAt": "2027-01-02T02:59:33.365Z",
+      "checkedAt": "2027-01-02T09:57:31.338Z",
+      "checkOkAt": "2027-01-02T09:57:31.338Z",
       "syncedAt": "2026-11-07T16:01:23.574Z",
       "checkError": null,
       "syncError": null,
@@ -308,8 +308,8 @@
         "isPrereleaseTag": false
       },
       "prereleases": [],
-      "checkedAt": "2027-01-02T02:59:33.963Z",
-      "checkOkAt": "2027-01-02T02:59:33.963Z",
+      "checkedAt": "2027-01-02T09:57:31.977Z",
+      "checkOkAt": "2027-01-02T09:57:31.977Z",
       "syncedAt": "2026-11-07T16:01:43.452Z",
       "checkError": null,
       "syncError": null,
@@ -530,8 +530,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:34.572Z",
-      "checkOkAt": "2027-01-02T02:59:34.572Z",
+      "checkedAt": "2027-01-02T09:57:32.662Z",
+      "checkOkAt": "2027-01-02T09:57:32.662Z",
       "syncedAt": "2026-11-07T16:02:26.426Z",
       "checkError": null,
       "syncError": null,
@@ -694,8 +694,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:35.240Z",
-      "checkOkAt": "2027-01-02T02:59:35.240Z",
+      "checkedAt": "2027-01-02T09:57:33.207Z",
+      "checkOkAt": "2027-01-02T09:57:33.207Z",
       "syncedAt": "2026-11-07T16:03:41.451Z",
       "checkError": null,
       "syncError": null,
@@ -962,8 +962,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:35.885Z",
-      "checkOkAt": "2027-01-02T02:59:35.885Z",
+      "checkedAt": "2027-01-02T09:57:33.751Z",
+      "checkOkAt": "2027-01-02T09:57:33.751Z",
       "syncedAt": "2026-11-07T16:03:58.120Z",
       "checkError": null,
       "syncError": null,
@@ -1182,14 +1182,14 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:36.244Z",
+      "checkedAt": "2027-01-02T09:57:34.221Z",
       "checkOkAt": "2026-12-25T00:57:46.358Z",
       "syncedAt": "2026-11-07T16:04:02.087Z",
       "checkError": "没有找到稳定版 Release",
       "syncError": null,
       "dataSource": "github-rest",
       "dataSourceNote": "",
-      "nextRetryAt": "2027-01-02T03:14:36.244Z",
+      "nextRetryAt": "2027-01-02T10:12:34.221Z",
       "ignoredFiles": 17,
       "downloads": {
         "android": {
@@ -1338,8 +1338,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:36.543Z",
-      "checkOkAt": "2027-01-02T02:59:36.543Z",
+      "checkedAt": "2027-01-02T09:57:34.537Z",
+      "checkOkAt": "2027-01-02T09:57:34.537Z",
       "syncedAt": "2026-11-07T16:04:25.410Z",
       "checkError": null,
       "syncError": null,
@@ -1524,8 +1524,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:36.776Z",
-      "checkOkAt": "2027-01-02T02:59:36.776Z",
+      "checkedAt": "2027-01-02T09:57:34.906Z",
+      "checkOkAt": "2027-01-02T09:57:34.906Z",
       "syncedAt": "2026-11-07T16:04:09.285Z",
       "checkError": null,
       "syncError": null,
@@ -1697,8 +1697,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:37.909Z",
-      "checkOkAt": "2027-01-02T02:59:37.909Z",
+      "checkedAt": "2027-01-02T09:57:36.059Z",
+      "checkOkAt": "2027-01-02T09:57:36.059Z",
       "syncedAt": "2026-11-07T16:05:13.266Z",
       "checkError": null,
       "syncError": null,
@@ -1993,8 +1993,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:38.292Z",
-      "checkOkAt": "2027-01-02T02:59:38.292Z",
+      "checkedAt": "2027-01-02T09:57:36.411Z",
+      "checkOkAt": "2027-01-02T09:57:36.411Z",
       "syncedAt": null,
       "checkError": null,
       "syncError": null,
@@ -2258,8 +2258,8 @@
           "heuristic": false
         }
       ],
-      "checkedAt": "2027-01-02T02:59:38.675Z",
-      "checkOkAt": "2027-01-02T02:59:38.675Z",
+      "checkedAt": "2027-01-02T09:57:36.775Z",
+      "checkOkAt": "2027-01-02T09:57:36.775Z",
       "syncedAt": "2026-11-07T16:05:08.410Z",
       "checkError": null,
       "syncError": null,
